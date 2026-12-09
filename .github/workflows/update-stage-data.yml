@@ -1,0 +1,74 @@
+name: Update Stage Analysis Data
+
+on:
+  # Run every Friday at 22:00 UTC (after US market close)
+  schedule:
+    - cron: '0 22 * * 5'
+
+  # Allow manual trigger from GitHub Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install yfinance numpy pandas
+
+      - name: Create data directories
+        run: |
+          mkdir -p data/tickers
+
+      - name: Generate Market Stage Distribution (Tier 1)
+        run: |
+          python scripts/fetch_stage_data.py --sector-scan 1 > data/market.json || echo '{"error": "market scan failed"}' > data/market.json
+
+      - name: Generate Sector ETFs (Tier 2)
+        run: |
+          python scripts/fetch_stage_data.py XLK XLF XLE XLV XLI XLB XLC XLP XLRE XLU XLY > data/sectors.json || echo '[]' > data/sectors.json
+
+      - name: Generate popular individual tickers
+        run: |
+          # Core tech / AI / major names
+          for ticker in AAPL MSFT NVDA TSLA AMZN GOOGL META AMD AVGO ORCL CRM NFLX INTC MU QCOM; do
+            echo "Fetching $ticker ..."
+            python scripts/fetch_stage_data.py $ticker > data/tickers/${ticker}.json || echo "{\"ticker\": \"$ticker\", \"error\": \"failed\"}" > data/tickers/${ticker}.json
+            sleep 1
+          done
+
+      - name: Generate extra watchlist tickers (optional)
+        run: |
+          for ticker in CRWD PANW SNOW MDB BE RKLB DELL MRVL IBM; do
+            echo "Fetching $ticker ..."
+            python scripts/fetch_stage_data.py $ticker > data/tickers/${ticker}.json || true
+            sleep 1
+          done
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add data/
+          
+          if git diff --staged --quiet; then
+            echo "No data changes to commit"
+          else
+            git commit -m "Auto-update stage analysis data $(date -u +%Y-%m-%d)"
+            git push
+          fi
