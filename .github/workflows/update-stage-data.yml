@@ -1,11 +1,11 @@
 name: Update Stage Analysis Data
 
 on:
-  # Run every Friday at 22:00 UTC (after US market close)
+  # Every Friday after US market close (22:00 UTC)
   schedule:
     - cron: '0 22 * * 5'
 
-  # Allow manual trigger from GitHub Actions tab
+  # Manual trigger
   workflow_dispatch:
 
 permissions:
@@ -14,6 +14,7 @@ permissions:
 jobs:
   update-data:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
 
     steps:
       - name: Checkout repository
@@ -23,7 +24,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-          # cache removed to avoid requiring requirements.txt
 
       - name: Install dependencies
         run: |
@@ -34,38 +34,65 @@ jobs:
         run: |
           mkdir -p data/tickers
 
-      - name: Generate Market Stage Distribution (Tier 1)
+      - name: Generate Sector ETFs (always keep these)
         run: |
-          python scripts/fetch_stage_data.py --sector-scan 1 > data/market.json || echo '{"error": "market scan failed"}' > data/market.json
+          python scripts/fetch_stage_data.py XLK XLF XLE XLV XLI XLB XLC XLP XLRE XLU XLY > data/sectors.json || echo '{}' > data/sectors.json
 
-      - name: Generate Sector ETFs (Tier 2)
+      - name: Generate Market breadth (11 sector ETFs)
         run: |
-          python scripts/fetch_stage_data.py XLK XLF XLE XLV XLI XLB XLC XLP XLRE XLU XLY > data/sectors.json || echo '[]' > data/sectors.json
+          python scripts/fetch_stage_data.py --sector-scan 1 > data/market.json || echo '{}' > data/market.json
 
-      - name: Generate popular individual tickers
+      - name: Generate core liquid tickers (high priority)
         run: |
-          # Core tech / AI / major names
-          for ticker in AAPL MSFT NVDA TSLA AMZN GOOGL META AMD AVGO ORCL CRM NFLX INTC MU QCOM; do
-            echo "Fetching $ticker ..."
-            python scripts/fetch_stage_data.py $ticker > data/tickers/${ticker}.json || echo "{\"ticker\": \"$ticker\", \"error\": \"failed\"}" > data/tickers/${ticker}.json
-            sleep 1
+          CORE="AAPL MSFT NVDA TSLA AMZN GOOGL META AMD AVGO ORCL CRM NFLX INTC MU QCOM CRWD PANW SNOW MDB BE RKLB DELL MRVL IBM JPM V MA UNH XOM JNJ PG HD COST WMT"
+          for ticker in $CORE; do
+            echo ">>> $ticker"
+            python scripts/fetch_stage_data.py $ticker > data/tickers/${ticker}.json 2>/dev/null || echo "{\"ticker\": \"$ticker\", \"error\": true}" > data/tickers/${ticker}.json
+            sleep 1.5
           done
 
-      - name: Generate extra watchlist tickers (optional)
+      - name: Generate extended universe (batched)
         run: |
-          for ticker in CRWD PANW SNOW MDB BE RKLB DELL MRVL IBM; do
-            echo "Fetching $ticker ..."
-            python scripts/fetch_stage_data.py $ticker > data/tickers/${ticker}.json || true
-            sleep 1
+          if [ -f scripts/universe_clean.txt ]; then
+            TICKERS=$(cat scripts/universe_clean.txt)
+          else
+            TICKERS="AAPL MSFT NVDA AMZN GOOGL META TSLA BRK-B UNH XOM JNJ JPM V PG MA HD CVX MRK ABBV PEP KO COST AVGO WMT MCD CSCO ACN TMO ABT DHR LIN TXN NEE PM BMY UPS RTX HON QCOM LOW IBM AMGN SBUX GE CAT BA SPGI AXP DE AMD INTC GILD ADI ISRG BKNG SYK VRTX REGN LRCX MU PANW CRWD KLAC SNPS CDNS ORCL NOW INTU ADBE CRM NFLX CMCSA DIS T VZ TMUS AMAT NXPI MCHP ON SWKS MPWR FTNT ZS DDOG SNOW MDB NET TEAM WDAY SHOP COIN HOOD PLTR SMCI ARM DELL HPQ"
+          fi
+
+          count=0
+          for ticker in $TICKERS; do
+            if [ -f "data/tickers/${ticker}.json" ]; then
+              continue
+            fi
+            echo ">>> [$count] $ticker"
+            python scripts/fetch_stage_data.py $ticker > data/tickers/${ticker}.json 2>/dev/null || true
+            count=$((count+1))
+            sleep 1.2
+            if [ $count -ge 120 ]; then
+              echo "Reached batch limit"
+              break
+            fi
           done
+
+      - name: Aggregate stage distribution
+        run: |
+          python scripts/aggregate_stages.py
+
+      - name: Show summary
+        run: |
+          echo "===== Distribution ====="
+          cat data/distribution.json || true
+          echo ""
+          echo "===== Ticker files ====="
+          ls data/tickers/ | wc -l
 
       - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          git add data/
-          
+          git add data/ scripts/ || true
+
           if git diff --staged --quiet; then
             echo "No data changes to commit"
           else
