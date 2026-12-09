@@ -1,0 +1,40 @@
+{
+  "CRM": {
+    "ticker": "CRM",
+    "date": "2026-12-07",
+    "price": 183.38,
+    "moving_averages": {
+      "ema_30w": 207.8021,
+      "ema_10w": 203.6602,
+      "ema_20d": 195.901,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -11.75,
+      "dist_from_10w_pct": -9.96,
+      "slope_30w_pct": -3.17,
+      "slope_10w_pct": -9.99,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 17926902,
+      "ema_60w": 52302525,
+      "ratio_vs_60w": 0.34,
+      "quality": "light"
+    },
+    "ppo": -11.75,
+    "high_low_52w": {
+      "high": 267.7989,
+      "low": 146.063,
+      "pct_from_high": -31.52,
+      "pct_from_low": 25.55
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

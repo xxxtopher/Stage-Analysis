@@ -1,0 +1,43 @@
+{
+  "TSLA": {
+    "ticker": "TSLA",
+    "date": "2026-12-07",
+    "price": 364.7,
+    "moving_averages": {
+      "ema_30w": 376.9457,
+      "ema_10w": 377.829,
+      "ema_20d": 391.0318,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -3.25,
+      "dist_from_10w_pct": -3.47,
+      "slope_30w_pct": 0.31,
+      "slope_10w_pct": 1.2,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 154852737,
+      "ema_60w": 244708922,
+      "ratio_vs_60w": 0.63,
+      "quality": "light"
+    },
+    "ppo": -3.25,
+    "high_low_52w": {
+      "high": 498.83,
+      "low": 297.38,
+      "pct_from_high": -26.89,
+      "pct_from_low": 22.64
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "hammer",
+      "gap_down"
+    ],
+    "stage": {
+      "current": 1,
+      "detail": "Stage 1/transition: 30w EMA turning up but price hasn't crossed above yet"
+    }
+  }
+}

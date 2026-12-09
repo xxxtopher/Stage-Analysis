@@ -1,0 +1,40 @@
+{
+  "GOOGL": {
+    "ticker": "GOOGL",
+    "date": "2026-12-07",
+    "price": 284.55,
+    "moving_averages": {
+      "ema_30w": 317.1255,
+      "ema_10w": 295.8836,
+      "ema_20d": 288.4285,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -10.27,
+      "dist_from_10w_pct": -3.83,
+      "slope_30w_pct": -3.64,
+      "slope_10w_pct": -6.55,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 88141720,
+      "ema_60w": 153022380,
+      "ratio_vs_60w": 0.58,
+      "quality": "light"
+    },
+    "ppo": -10.27,
+    "high_low_52w": {
+      "high": 407.7892,
+      "low": 262.5275,
+      "pct_from_high": -30.22,
+      "pct_from_low": 8.39
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

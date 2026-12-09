@@ -1,0 +1,40 @@
+{
+  "META": {
+    "ticker": "META",
+    "date": "2026-12-07",
+    "price": 660.62,
+    "moving_averages": {
+      "ema_30w": 633.7743,
+      "ema_10w": 636.1583,
+      "ema_20d": 631.5717,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 4.24,
+      "dist_from_10w_pct": 3.85,
+      "slope_30w_pct": -0.59,
+      "slope_10w_pct": -1.89,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 49423572,
+      "ema_60w": 83998206,
+      "ratio_vs_60w": 0.59,
+      "quality": "light"
+    },
+    "ppo": 4.24,
+    "high_low_52w": {
+      "high": 779.82,
+      "low": 519.3684,
+      "pct_from_high": -15.29,
+      "pct_from_low": 27.2
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 3,
+      "detail": "Stage 3/transition: price above 30w EMA but slope still declining (potential Stage 1\u21922)"
+    }
+  }
+}

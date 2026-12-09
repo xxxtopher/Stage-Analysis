@@ -1,0 +1,42 @@
+{
+  "INTC": {
+    "ticker": "INTC",
+    "date": "2026-12-07",
+    "price": 55.35,
+    "moving_averages": {
+      "ema_30w": 80.2927,
+      "ema_10w": 67.7778,
+      "ema_20d": 60.5233,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -31.06,
+      "dist_from_10w_pct": -18.34,
+      "slope_30w_pct": -8.55,
+      "slope_10w_pct": -17.73,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 219720710,
+      "ema_60w": 534622790,
+      "ratio_vs_60w": 0.41,
+      "quality": "light"
+    },
+    "ppo": -31.06,
+    "high_low_52w": {
+      "high": 142.35,
+      "low": 34.95,
+      "pct_from_high": -61.12,
+      "pct_from_low": 58.37
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "gap_down"
+    ],
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

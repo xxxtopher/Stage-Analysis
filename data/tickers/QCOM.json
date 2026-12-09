@@ -1,0 +1,42 @@
+{
+  "QCOM": {
+    "ticker": "QCOM",
+    "date": "2026-12-07",
+    "price": 156.7,
+    "moving_averages": {
+      "ema_30w": 170.0892,
+      "ema_10w": 166.2884,
+      "ema_20d": 165.5094,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -7.87,
+      "dist_from_10w_pct": -5.77,
+      "slope_30w_pct": -1.51,
+      "slope_10w_pct": -3.42,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 23599223,
+      "ema_60w": 63163956,
+      "ratio_vs_60w": 0.37,
+      "quality": "light"
+    },
+    "ppo": -7.87,
+    "high_low_52w": {
+      "high": 256.1395,
+      "low": 120.2156,
+      "pct_from_high": -38.82,
+      "pct_from_low": 30.35
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "gap_down"
+    ],
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}
