@@ -1,0 +1,38 @@
+{
+  "ticker": "GPN",
+  "date": "2026-12-07",
+  "price": 92.43,
+  "moving_averages": {
+    "ema_30w": 85.8189,
+    "ema_10w": 91.6882,
+    "ema_20d": 92.9716,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 7.7,
+    "dist_from_10w_pct": 0.81,
+    "slope_30w_pct": 2.99,
+    "slope_10w_pct": 3.08,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 5381330,
+    "ema_60w": 14400539,
+    "ratio_vs_60w": 0.37,
+    "quality": "light"
+  },
+  "ppo": 7.7,
+  "high_low_52w": {
+    "high": 102.91,
+    "low": 60.9873,
+    "pct_from_high": -10.18,
+    "pct_from_low": 51.56
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}

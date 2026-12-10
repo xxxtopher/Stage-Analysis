@@ -1,0 +1,38 @@
+{
+  "ticker": "XLC",
+  "date": "2026-12-07",
+  "price": 111.34,
+  "moving_averages": {
+    "ema_30w": 109.1932,
+    "ema_10w": 107.6343,
+    "ema_20d": 108.0415,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 1.97,
+    "dist_from_10w_pct": 3.44,
+    "slope_30w_pct": -0.61,
+    "slope_10w_pct": -0.09,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "flat"
+  },
+  "volume": {
+    "current_week": 21681720,
+    "ema_60w": 29377935,
+    "ratio_vs_60w": 0.74,
+    "quality": "normal"
+  },
+  "ppo": 1.97,
+  "high_low_52w": {
+    "high": 119.3173,
+    "low": 99.325,
+    "pct_from_high": -6.69,
+    "pct_from_low": 12.1
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 3,
+    "detail": "Stage 3/transition: price above 30w EMA but slope still declining (potential Stage 1\u21922)"
+  }
+}

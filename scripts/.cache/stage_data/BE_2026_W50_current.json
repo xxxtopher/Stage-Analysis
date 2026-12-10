@@ -1,0 +1,38 @@
+{
+  "ticker": "BE",
+  "date": "2026-12-07",
+  "price": 193.59,
+  "moving_averages": {
+    "ema_30w": 211.0479,
+    "ema_10w": 199.2612,
+    "ema_20d": 194.8123,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -8.27,
+    "dist_from_10w_pct": -2.85,
+    "slope_30w_pct": -4.26,
+    "slope_10w_pct": -8.87,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 37749295,
+    "ema_60w": 66053443,
+    "ratio_vs_60w": 0.57,
+    "quality": "light"
+  },
+  "ppo": -8.27,
+  "high_low_52w": {
+    "high": 351.28,
+    "low": 75.7,
+    "pct_from_high": -44.89,
+    "pct_from_low": 155.73
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

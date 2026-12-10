@@ -1,0 +1,40 @@
+{
+  "BAC": {
+    "ticker": "BAC",
+    "date": "2026-12-07",
+    "price": 46.44,
+    "moving_averages": {
+      "ema_30w": 52.7884,
+      "ema_10w": 49.6604,
+      "ema_20d": 48.0931,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -12.03,
+      "dist_from_10w_pct": -6.48,
+      "slope_30w_pct": -3.16,
+      "slope_10w_pct": -5.98,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 146990319,
+      "ema_60w": 173907303,
+      "ratio_vs_60w": 0.85,
+      "quality": "normal"
+    },
+    "ppo": -12.03,
+    "high_low_52w": {
+      "high": 64.4616,
+      "low": 45.3411,
+      "pct_from_high": -27.96,
+      "pct_from_low": 2.42
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}

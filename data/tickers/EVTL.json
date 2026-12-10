@@ -1,0 +1,40 @@
+{
+  "EVTL": {
+    "ticker": "EVTL",
+    "date": "2026-12-07",
+    "price": 0.2871,
+    "moving_averages": {
+      "ema_30w": 1.1394,
+      "ema_10w": 0.4088,
+      "ema_20d": 0.3257,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -74.8,
+      "dist_from_10w_pct": -29.77,
+      "slope_30w_pct": -18.37,
+      "slope_10w_pct": -24.44,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 4883940,
+      "ema_60w": 16268619,
+      "ratio_vs_60w": 0.3,
+      "quality": "light"
+    },
+    "ppo": -74.8,
+    "high_low_52w": {
+      "high": 6.85,
+      "low": 0.245,
+      "pct_from_high": -95.81,
+      "pct_from_low": 17.18
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

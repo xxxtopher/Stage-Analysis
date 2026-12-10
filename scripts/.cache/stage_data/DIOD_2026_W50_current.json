@@ -1,0 +1,38 @@
+{
+  "ticker": "DIOD",
+  "date": "2026-12-07",
+  "price": 79.94,
+  "moving_averages": {
+    "ema_30w": 86.1331,
+    "ema_10w": 83.0709,
+    "ema_20d": 82.5215,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -7.19,
+    "dist_from_10w_pct": -3.77,
+    "slope_30w_pct": -2.33,
+    "slope_10w_pct": -4.65,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 1178982,
+    "ema_60w": 2520832,
+    "ratio_vs_60w": 0.47,
+    "quality": "light"
+  },
+  "ppo": -7.19,
+  "high_low_52w": {
+    "high": 125.99,
+    "low": 49.13,
+    "pct_from_high": -36.55,
+    "pct_from_low": 62.71
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

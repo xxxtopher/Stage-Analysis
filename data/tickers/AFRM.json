@@ -1,0 +1,40 @@
+{
+  "AFRM": {
+    "ticker": "AFRM",
+    "date": "2026-12-07",
+    "price": 62.4,
+    "moving_averages": {
+      "ema_30w": 68.3443,
+      "ema_10w": 65.4889,
+      "ema_20d": 63.6926,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -8.7,
+      "dist_from_10w_pct": -4.72,
+      "slope_30w_pct": -3.39,
+      "slope_10w_pct": -7.94,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 11183353,
+      "ema_60w": 23697595,
+      "ratio_vs_60w": 0.47,
+      "quality": "light"
+    },
+    "ppo": -8.7,
+    "high_low_52w": {
+      "high": 90.44,
+      "low": 42.095,
+      "pct_from_high": -31.0,
+      "pct_from_low": 48.24
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

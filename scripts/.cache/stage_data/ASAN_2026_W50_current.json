@@ -1,0 +1,38 @@
+{
+  "ticker": "ASAN",
+  "date": "2026-12-07",
+  "price": 8.73,
+  "moving_averages": {
+    "ema_30w": 9.2678,
+    "ema_10w": 9.5338,
+    "ema_20d": 9.4206,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -5.8,
+    "dist_from_10w_pct": -8.43,
+    "slope_30w_pct": -0.36,
+    "slope_10w_pct": -4.93,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 10790117,
+    "ema_60w": 25361313,
+    "ratio_vs_60w": 0.43,
+    "quality": "light"
+  },
+  "ppo": -5.8,
+  "high_low_52w": {
+    "high": 15.095,
+    "low": 5.38,
+    "pct_from_high": -42.17,
+    "pct_from_low": 62.27
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

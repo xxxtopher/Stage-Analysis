@@ -1,0 +1,38 @@
+{
+  "ticker": "JNJ",
+  "date": "2026-12-07",
+  "price": 266.58,
+  "moving_averages": {
+    "ema_30w": 257.5883,
+    "ema_10w": 268.9808,
+    "ema_20d": 269.7891,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 3.49,
+    "dist_from_10w_pct": -0.89,
+    "slope_30w_pct": 1.46,
+    "slope_10w_pct": 0.22,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "flat"
+  },
+  "volume": {
+    "current_week": 19715484,
+    "ema_60w": 37211334,
+    "ratio_vs_60w": 0.53,
+    "quality": "light"
+  },
+  "ppo": 3.49,
+  "high_low_52w": {
+    "high": 288.8098,
+    "low": 196.7485,
+    "pct_from_high": -7.7,
+    "pct_from_low": 35.49
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

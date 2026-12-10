@@ -1,0 +1,40 @@
+{
+  "BLNK": {
+    "ticker": "BLNK",
+    "date": "2026-12-07",
+    "price": 0.2081,
+    "moving_averages": {
+      "ema_30w": 0.5099,
+      "ema_10w": 0.3568,
+      "ema_20d": 0.3034,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -59.19,
+      "dist_from_10w_pct": -41.68,
+      "slope_30w_pct": -12.85,
+      "slope_10w_pct": -25.49,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 6307617,
+      "ema_60w": 11043444,
+      "ratio_vs_60w": 0.57,
+      "quality": "light"
+    },
+    "ppo": -59.19,
+    "high_low_52w": {
+      "high": 1.035,
+      "low": 0.2038,
+      "pct_from_high": -79.89,
+      "pct_from_low": 2.11
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

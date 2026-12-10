@@ -1,0 +1,40 @@
+{
+  "APPF": {
+    "ticker": "APPF",
+    "date": "2026-12-07",
+    "price": 213.77,
+    "moving_averages": {
+      "ema_30w": 204.0521,
+      "ema_10w": 213.8145,
+      "ema_20d": 214.4839,
+      "price_above_30w": true,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": 4.76,
+      "dist_from_10w_pct": -0.02,
+      "slope_30w_pct": 1.4,
+      "slope_10w_pct": -0.05,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "flat"
+    },
+    "volume": {
+      "current_week": 618581,
+      "ema_60w": 1607294,
+      "ratio_vs_60w": 0.38,
+      "quality": "light"
+    },
+    "ppo": 4.76,
+    "high_low_52w": {
+      "high": 241.49,
+      "low": 142.56,
+      "pct_from_high": -11.48,
+      "pct_from_low": 49.95
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+    }
+  }
+}

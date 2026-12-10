@@ -1,0 +1,38 @@
+{
+  "ticker": "HPQ",
+  "date": "2026-12-07",
+  "price": 31.11,
+  "moving_averages": {
+    "ema_30w": 28.5684,
+    "ema_10w": 30.5481,
+    "ema_20d": 30.4818,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 8.9,
+    "dist_from_10w_pct": 1.84,
+    "slope_30w_pct": 2.39,
+    "slope_10w_pct": 1.34,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 35875155,
+    "ema_60w": 70595293,
+    "ratio_vs_60w": 0.51,
+    "quality": "light"
+  },
+  "ppo": 8.9,
+  "high_low_52w": {
+    "high": 36.23,
+    "low": 16.9075,
+    "pct_from_high": -14.13,
+    "pct_from_low": 84.0
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}

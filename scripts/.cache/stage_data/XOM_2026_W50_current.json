@@ -1,0 +1,40 @@
+{
+  "ticker": "XOM",
+  "date": "2026-12-07",
+  "price": 163.31,
+  "moving_averages": {
+    "ema_30w": 158.7341,
+    "ema_10w": 165.1396,
+    "ema_20d": 163.3285,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 2.88,
+    "dist_from_10w_pct": -1.11,
+    "slope_30w_pct": 0.54,
+    "slope_10w_pct": -2.47,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 30897368,
+    "ema_60w": 74236003,
+    "ratio_vs_60w": 0.42,
+    "quality": "light"
+  },
+  "ppo": 2.88,
+  "high_low_52w": {
+    "high": 187.3177,
+    "low": 111.6513,
+    "pct_from_high": -12.82,
+    "pct_from_low": 46.27
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "doji"
+  ],
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

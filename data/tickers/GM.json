@@ -1,0 +1,40 @@
+{
+  "GM": {
+    "ticker": "GM",
+    "date": "2026-12-07",
+    "price": 83.08,
+    "moving_averages": {
+      "ema_30w": 81.7458,
+      "ema_10w": 83.3459,
+      "ema_20d": 83.6289,
+      "price_above_30w": true,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": 1.63,
+      "dist_from_10w_pct": -0.32,
+      "slope_30w_pct": 0.42,
+      "slope_10w_pct": -0.45,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 14420946,
+      "ema_60w": 35837891,
+      "ratio_vs_60w": 0.4,
+      "quality": "light"
+    },
+    "ppo": 1.63,
+    "high_low_52w": {
+      "high": 93.4933,
+      "low": 69.9779,
+      "pct_from_high": -11.14,
+      "pct_from_low": 18.72
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+    }
+  }
+}

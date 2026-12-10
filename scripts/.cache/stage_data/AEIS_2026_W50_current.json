@@ -1,0 +1,40 @@
+{
+  "ticker": "AEIS",
+  "date": "2026-12-07",
+  "price": 210.93,
+  "moving_averages": {
+    "ema_30w": 258.3895,
+    "ema_10w": 224.7929,
+    "ema_20d": 217.4086,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -18.37,
+    "dist_from_10w_pct": -6.17,
+    "slope_30w_pct": -5.62,
+    "slope_10w_pct": -7.87,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 1520173,
+    "ema_60w": 3022817,
+    "ratio_vs_60w": 0.5,
+    "quality": "light"
+  },
+  "ppo": -18.37,
+  "high_low_52w": {
+    "high": 396.9694,
+    "low": 178.2762,
+    "pct_from_high": -46.86,
+    "pct_from_low": 18.32
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "hammer"
+  ],
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

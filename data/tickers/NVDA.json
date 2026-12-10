@@ -2,37 +2,36 @@
   "NVDA": {
     "ticker": "NVDA",
     "date": "2026-12-07",
-    "price": 129.86,
+    "price": 132.82,
     "moving_averages": {
-      "ema_30w": 188.9141,
-      "ema_10w": 165.5908,
-      "ema_20d": 154.9138,
+      "ema_30w": 189.1051,
+      "ema_10w": 166.129,
+      "ema_20d": 152.8097,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": false,
-      "dist_from_30w_pct": -31.26,
-      "dist_from_10w_pct": -21.58,
-      "slope_30w_pct": -7.88,
-      "slope_10w_pct": -18.06,
+      "dist_from_30w_pct": -29.76,
+      "dist_from_10w_pct": -20.05,
+      "slope_30w_pct": -7.79,
+      "slope_10w_pct": -17.8,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 791022405,
-      "ema_60w": 860170319,
-      "ratio_vs_60w": 0.92,
+      "current_week": 821169284,
+      "ema_60w": 861158742,
+      "ratio_vs_60w": 0.95,
       "quality": "normal"
     },
-    "ppo": -31.26,
+    "ppo": -29.76,
     "high_low_52w": {
       "high": 242.9816,
       "low": 124.3013,
-      "pct_from_high": -46.56,
-      "pct_from_low": 4.47
+      "pct_from_high": -45.34,
+      "pct_from_low": 6.85
     },
     "relative_strength": null,
     "candle_patterns": [
-      "doji",
       "gap_down"
     ],
     "stage": {

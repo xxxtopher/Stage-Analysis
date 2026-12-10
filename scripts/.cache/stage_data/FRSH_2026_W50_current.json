@@ -1,0 +1,38 @@
+{
+  "ticker": "FRSH",
+  "date": "2026-12-07",
+  "price": 12.43,
+  "moving_averages": {
+    "ema_30w": 12.1312,
+    "ema_10w": 12.8225,
+    "ema_20d": 12.7689,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 2.46,
+    "dist_from_10w_pct": -3.06,
+    "slope_30w_pct": 1.07,
+    "slope_10w_pct": -2.47,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 10485893,
+    "ema_60w": 36522661,
+    "ratio_vs_60w": 0.29,
+    "quality": "light"
+  },
+  "ppo": 2.46,
+  "high_low_52w": {
+    "high": 15.51,
+    "low": 6.79,
+    "pct_from_high": -19.86,
+    "pct_from_low": 83.06
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

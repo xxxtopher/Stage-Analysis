@@ -1,0 +1,38 @@
+{
+  "ticker": "JD",
+  "date": "2026-12-07",
+  "price": 26.54,
+  "moving_averages": {
+    "ema_30w": 27.6096,
+    "ema_10w": 26.6486,
+    "ema_20d": 26.1837,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -3.87,
+    "dist_from_10w_pct": -0.41,
+    "slope_30w_pct": -1.75,
+    "slope_10w_pct": -2.71,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 19874474,
+    "ema_60w": 44116800,
+    "ratio_vs_60w": 0.45,
+    "quality": "light"
+  },
+  "ppo": -3.87,
+  "high_low_52w": {
+    "high": 34.3,
+    "low": 23.6643,
+    "pct_from_high": -22.62,
+    "pct_from_low": 12.15
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+  }
+}

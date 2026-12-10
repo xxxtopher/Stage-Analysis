@@ -1,0 +1,40 @@
+{
+  "ACHR": {
+    "ticker": "ACHR",
+    "date": "2026-12-07",
+    "price": 3.21,
+    "moving_averages": {
+      "ema_30w": 4.8425,
+      "ema_10w": 3.8244,
+      "ema_20d": 3.4718,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -33.71,
+      "dist_from_10w_pct": -16.07,
+      "slope_30w_pct": -9.45,
+      "slope_10w_pct": -16.65,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 61327640,
+      "ema_60w": 157017091,
+      "ratio_vs_60w": 0.39,
+      "quality": "light"
+    },
+    "ppo": -33.71,
+    "high_low_52w": {
+      "high": 9.29,
+      "low": 2.67,
+      "pct_from_high": -65.45,
+      "pct_from_low": 20.22
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

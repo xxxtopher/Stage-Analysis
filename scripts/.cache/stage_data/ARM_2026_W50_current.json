@@ -1,0 +1,38 @@
+{
+  "ticker": "ARM",
+  "date": "2026-12-07",
+  "price": 161.14,
+  "moving_averages": {
+    "ema_30w": 221.5659,
+    "ema_10w": 191.2535,
+    "ema_20d": 174.1745,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -27.27,
+    "dist_from_10w_pct": -15.75,
+    "slope_30w_pct": -7.63,
+    "slope_10w_pct": -15.9,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 12479042,
+    "ema_60w": 30203942,
+    "ratio_vs_60w": 0.41,
+    "quality": "light"
+  },
+  "ppo": -27.27,
+  "high_low_52w": {
+    "high": 452.7,
+    "low": 100.02,
+    "pct_from_high": -64.4,
+    "pct_from_low": 61.11
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

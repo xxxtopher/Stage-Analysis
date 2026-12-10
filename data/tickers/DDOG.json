@@ -1,0 +1,42 @@
+{
+  "DDOG": {
+    "ticker": "DDOG",
+    "date": "2026-12-07",
+    "price": 184.83,
+    "moving_averages": {
+      "ema_30w": 210.2362,
+      "ema_10w": 199.8216,
+      "ema_20d": 184.6419,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": true,
+      "dist_from_30w_pct": -12.08,
+      "dist_from_10w_pct": -7.5,
+      "slope_30w_pct": -4.94,
+      "slope_10w_pct": -12.74,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 16297959,
+      "ema_60w": 22449031,
+      "ratio_vs_60w": 0.73,
+      "quality": "normal"
+    },
+    "ppo": -12.08,
+    "high_low_52w": {
+      "high": 300.68,
+      "low": 98.01,
+      "pct_from_high": -38.53,
+      "pct_from_low": 88.58
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "doji"
+    ],
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

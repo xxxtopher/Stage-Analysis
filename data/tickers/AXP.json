@@ -1,0 +1,40 @@
+{
+  "AXP": {
+    "ticker": "AXP",
+    "date": "2026-12-07",
+    "price": 311.72,
+    "moving_averages": {
+      "ema_30w": 319.6776,
+      "ema_10w": 313.8017,
+      "ema_20d": 313.6074,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -2.49,
+      "dist_from_10w_pct": -0.66,
+      "slope_30w_pct": -0.93,
+      "slope_10w_pct": -1.39,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 7116141,
+      "ema_60w": 13872794,
+      "ratio_vs_60w": 0.51,
+      "quality": "light"
+    },
+    "ppo": -2.49,
+    "high_low_52w": {
+      "high": 382.8076,
+      "low": 288.3693,
+      "pct_from_high": -18.57,
+      "pct_from_low": 8.1
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}

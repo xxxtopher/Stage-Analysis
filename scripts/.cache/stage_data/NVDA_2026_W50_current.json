@@ -1,0 +1,40 @@
+{
+  "ticker": "NVDA",
+  "date": "2026-12-07",
+  "price": 132.82,
+  "moving_averages": {
+    "ema_30w": 189.1051,
+    "ema_10w": 166.129,
+    "ema_20d": 152.8097,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -29.76,
+    "dist_from_10w_pct": -20.05,
+    "slope_30w_pct": -7.79,
+    "slope_10w_pct": -17.8,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 821169284,
+    "ema_60w": 861158742,
+    "ratio_vs_60w": 0.95,
+    "quality": "normal"
+  },
+  "ppo": -29.76,
+  "high_low_52w": {
+    "high": 242.9816,
+    "low": 124.3013,
+    "pct_from_high": -45.34,
+    "pct_from_low": 6.85
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "gap_down"
+  ],
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "AMGN": {
+    "ticker": "AMGN",
+    "date": "2026-12-07",
+    "price": 481.92,
+    "moving_averages": {
+      "ema_30w": 414.3024,
+      "ema_10w": 455.4835,
+      "ema_20d": 468.2732,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 16.32,
+      "dist_from_10w_pct": 5.8,
+      "slope_30w_pct": 4.32,
+      "slope_10w_pct": 4.9,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 6315622,
+      "ema_60w": 12816937,
+      "ratio_vs_60w": 0.49,
+      "quality": "light"
+    },
+    "ppo": 16.32,
+    "high_low_52w": {
+      "high": 488.53,
+      "low": 310.0386,
+      "pct_from_high": -1.35,
+      "pct_from_low": 55.44
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: strong uptrend, near 52w high"
+    }
+  }
+}

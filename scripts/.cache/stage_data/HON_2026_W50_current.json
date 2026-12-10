@@ -1,0 +1,38 @@
+{
+  "ticker": "HON",
+  "date": "2026-12-07",
+  "price": 235.83,
+  "moving_averages": {
+    "ema_30w": 222.8051,
+    "ema_10w": 223.9219,
+    "ema_20d": 227.9737,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 5.85,
+    "dist_from_10w_pct": 5.32,
+    "slope_30w_pct": 0.72,
+    "slope_10w_pct": 2.98,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 5604391,
+    "ema_60w": 16402911,
+    "ratio_vs_60w": 0.34,
+    "quality": "light"
+  },
+  "ppo": 5.85,
+  "high_low_52w": {
+    "high": 257.2776,
+    "low": 196.3629,
+    "pct_from_high": -8.34,
+    "pct_from_low": 20.1
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}

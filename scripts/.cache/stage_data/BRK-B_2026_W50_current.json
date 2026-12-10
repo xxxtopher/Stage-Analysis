@@ -1,0 +1,40 @@
+{
+  "ticker": "BRK-B",
+  "date": "2026-12-07",
+  "price": 571.49,
+  "moving_averages": {
+    "ema_30w": 529.8759,
+    "ema_10w": 560.7086,
+    "ema_20d": 573.7793,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 7.85,
+    "dist_from_10w_pct": 1.92,
+    "slope_30w_pct": 2.74,
+    "slope_10w_pct": 3.5,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 9829501,
+    "ema_60w": 21894663,
+    "ratio_vs_60w": 0.45,
+    "quality": "light"
+  },
+  "ppo": 7.85,
+  "high_low_52w": {
+    "high": 596.92,
+    "low": 464.01,
+    "pct_from_high": -4.26,
+    "pct_from_low": 23.16
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "bearish_engulfing"
+  ],
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: strong uptrend, near 52w high"
+  }
+}

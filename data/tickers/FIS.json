@@ -1,0 +1,40 @@
+{
+  "FIS": {
+    "ticker": "FIS",
+    "date": "2026-12-07",
+    "price": 24.7,
+    "moving_averages": {
+      "ema_30w": 36.6702,
+      "ema_10w": 29.953,
+      "ema_20d": 27.5021,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -32.64,
+      "dist_from_10w_pct": -17.54,
+      "slope_30w_pct": -8.0,
+      "slope_10w_pct": -13.57,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 38394522,
+      "ema_60w": 30007364,
+      "ratio_vs_60w": 1.28,
+      "quality": "normal"
+    },
+    "ppo": -32.64,
+    "high_low_52w": {
+      "high": 66.2563,
+      "low": 24.445,
+      "pct_from_high": -62.72,
+      "pct_from_low": 1.04
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

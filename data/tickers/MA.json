@@ -1,0 +1,42 @@
+{
+  "MA": {
+    "ticker": "MA",
+    "date": "2026-12-07",
+    "price": 676.7,
+    "moving_averages": {
+      "ema_30w": 593.2233,
+      "ema_10w": 641.4429,
+      "ema_20d": 659.0434,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 14.07,
+      "dist_from_10w_pct": 5.5,
+      "slope_30w_pct": 3.6,
+      "slope_10w_pct": 4.32,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 6737938,
+      "ema_60w": 14841817,
+      "ratio_vs_60w": 0.45,
+      "quality": "light"
+    },
+    "ppo": 14.07,
+    "high_low_52w": {
+      "high": 682.16,
+      "low": 463.0406,
+      "pct_from_high": -0.8,
+      "pct_from_low": 46.14
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "doji"
+    ],
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: strong uptrend, near 52w high"
+    }
+  }
+}

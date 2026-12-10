@@ -1,0 +1,38 @@
+{
+  "ticker": "COHR",
+  "date": "2026-12-07",
+  "price": 240.76,
+  "moving_averages": {
+    "ema_30w": 263.284,
+    "ema_10w": 237.2009,
+    "ema_20d": 232.74,
+    "price_above_30w": false,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -8.56,
+    "dist_from_10w_pct": 1.5,
+    "slope_30w_pct": -4.2,
+    "slope_10w_pct": -4.41,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 18006232,
+    "ema_60w": 31392845,
+    "ratio_vs_60w": 0.57,
+    "quality": "light"
+  },
+  "ppo": -8.56,
+  "high_low_52w": {
+    "high": 440.0,
+    "low": 160.23,
+    "pct_from_high": -45.28,
+    "pct_from_low": 50.26
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

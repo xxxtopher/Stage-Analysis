@@ -1,0 +1,38 @@
+{
+  "ticker": "DOCN",
+  "date": "2026-12-07",
+  "price": 80.69,
+  "moving_averages": {
+    "ema_30w": 101.6283,
+    "ema_10w": 88.1863,
+    "ema_20d": 81.0872,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -20.6,
+    "dist_from_10w_pct": -8.5,
+    "slope_30w_pct": -7.19,
+    "slope_10w_pct": -13.89,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 4918979,
+    "ema_60w": 14522841,
+    "ratio_vs_60w": 0.34,
+    "quality": "light"
+  },
+  "ppo": -20.6,
+  "high_low_52w": {
+    "high": 187.5,
+    "low": 43.81,
+    "pct_from_high": -56.97,
+    "pct_from_low": 84.18
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

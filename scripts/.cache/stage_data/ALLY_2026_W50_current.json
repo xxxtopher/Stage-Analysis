@@ -1,0 +1,38 @@
+{
+  "ticker": "ALLY",
+  "date": "2026-12-07",
+  "price": 36.95,
+  "moving_averages": {
+    "ema_30w": 39.6685,
+    "ema_10w": 37.9626,
+    "ema_20d": 37.4579,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -6.85,
+    "dist_from_10w_pct": -2.67,
+    "slope_30w_pct": -1.85,
+    "slope_10w_pct": -2.38,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 10053065,
+    "ema_60w": 16646487,
+    "ratio_vs_60w": 0.6,
+    "quality": "light"
+  },
+  "ppo": -6.85,
+  "high_low_52w": {
+    "high": 46.5331,
+    "low": 35.1062,
+    "pct_from_high": -20.59,
+    "pct_from_low": 5.25
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+  }
+}

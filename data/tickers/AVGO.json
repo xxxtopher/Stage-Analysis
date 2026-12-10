@@ -2,33 +2,33 @@
   "AVGO": {
     "ticker": "AVGO",
     "date": "2026-12-07",
-    "price": 312.04,
+    "price": 316.37,
     "moving_averages": {
-      "ema_30w": 345.6772,
-      "ema_10w": 324.3229,
-      "ema_20d": 325.5325,
+      "ema_30w": 345.9566,
+      "ema_10w": 325.1102,
+      "ema_20d": 324.6599,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": false,
-      "dist_from_30w_pct": -9.73,
-      "dist_from_10w_pct": -3.79,
-      "slope_30w_pct": -2.92,
-      "slope_10w_pct": -4.43,
+      "dist_from_30w_pct": -8.55,
+      "dist_from_10w_pct": -2.69,
+      "slope_30w_pct": -2.84,
+      "slope_10w_pct": -4.2,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 69734035,
-      "ema_60w": 119942805,
-      "ratio_vs_60w": 0.58,
+      "current_week": 80751460,
+      "ema_60w": 120304032,
+      "ratio_vs_60w": 0.67,
       "quality": "light"
     },
-    "ppo": -9.73,
+    "ppo": -8.55,
     "high_low_52w": {
       "high": 493.3195,
       "low": 278.0,
-      "pct_from_high": -36.75,
-      "pct_from_low": 12.24
+      "pct_from_high": -35.87,
+      "pct_from_low": 13.8
     },
     "relative_strength": null,
     "candle_patterns": null,

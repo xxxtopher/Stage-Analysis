@@ -1,0 +1,40 @@
+{
+  "BX": {
+    "ticker": "BX",
+    "date": "2026-12-07",
+    "price": 118.93,
+    "moving_averages": {
+      "ema_30w": 121.7816,
+      "ema_10w": 119.0188,
+      "ema_20d": 119.5914,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -2.34,
+      "dist_from_10w_pct": -0.07,
+      "slope_30w_pct": -0.8,
+      "slope_10w_pct": -0.1,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "flat"
+    },
+    "volume": {
+      "current_week": 9349376,
+      "ema_60w": 23935232,
+      "ratio_vs_60w": 0.39,
+      "quality": "light"
+    },
+    "ppo": -2.34,
+    "high_low_52w": {
+      "high": 158.5976,
+      "low": 98.8352,
+      "pct_from_high": -25.01,
+      "pct_from_low": 20.33
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}

@@ -2,42 +2,41 @@
   "TSLA": {
     "ticker": "TSLA",
     "date": "2026-12-07",
-    "price": 364.7,
+    "price": 349.02,
     "moving_averages": {
-      "ema_30w": 376.9457,
-      "ema_10w": 377.829,
-      "ema_20d": 391.0318,
+      "ema_30w": 375.9341,
+      "ema_10w": 374.978,
+      "ema_20d": 387.0307,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": false,
-      "dist_from_30w_pct": -3.25,
-      "dist_from_10w_pct": -3.47,
-      "slope_30w_pct": 0.31,
-      "slope_10w_pct": 1.2,
-      "slope_30w_direction": "rising",
+      "dist_from_30w_pct": -7.16,
+      "dist_from_10w_pct": -6.92,
+      "slope_30w_pct": 0.04,
+      "slope_10w_pct": 0.44,
+      "slope_30w_direction": "flat",
       "slope_10w_direction": "rising"
     },
     "volume": {
-      "current_week": 154852737,
-      "ema_60w": 244708922,
+      "current_week": 152923255,
+      "ema_60w": 244645661,
       "ratio_vs_60w": 0.63,
       "quality": "light"
     },
-    "ppo": -3.25,
+    "ppo": -7.16,
     "high_low_52w": {
       "high": 498.83,
       "low": 297.38,
-      "pct_from_high": -26.89,
-      "pct_from_low": 22.64
+      "pct_from_high": -30.03,
+      "pct_from_low": 17.36
     },
     "relative_strength": null,
     "candle_patterns": [
-      "hammer",
       "gap_down"
     ],
     "stage": {
       "current": 1,
-      "detail": "Stage 1/transition: 30w EMA turning up but price hasn't crossed above yet"
+      "detail": "Stage 1 base: price consolidating around flat 30w EMA after decline"
     }
   }
 }

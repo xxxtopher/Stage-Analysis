@@ -1,0 +1,40 @@
+{
+  "IONQ": {
+    "ticker": "IONQ",
+    "date": "2026-12-07",
+    "price": 32.17,
+    "moving_averages": {
+      "ema_30w": 37.0231,
+      "ema_10w": 31.1367,
+      "ema_20d": 29.0974,
+      "price_above_30w": false,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": -13.11,
+      "dist_from_10w_pct": 3.32,
+      "slope_30w_pct": -7.26,
+      "slope_10w_pct": -10.41,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 111999658,
+      "ema_60w": 117801883,
+      "ratio_vs_60w": 0.95,
+      "quality": "normal"
+    },
+    "ppo": -13.11,
+    "high_low_52w": {
+      "high": 73.65,
+      "low": 20.28,
+      "pct_from_high": -56.32,
+      "pct_from_low": 58.63
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

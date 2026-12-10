@@ -2,33 +2,33 @@
   "CRWD": {
     "ticker": "CRWD",
     "date": "2026-12-07",
-    "price": 257.23,
+    "price": 246.37,
     "moving_averages": {
-      "ema_30w": 212.7578,
-      "ema_10w": 240.704,
-      "ema_20d": 239.5648,
+      "ema_30w": 212.0571,
+      "ema_10w": 238.7294,
+      "ema_20d": 240.2129,
       "price_above_30w": true,
       "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 20.9,
-      "dist_from_10w_pct": 6.87,
-      "slope_30w_pct": 4.69,
-      "slope_10w_pct": 2.84,
+      "dist_from_30w_pct": 16.18,
+      "dist_from_10w_pct": 3.2,
+      "slope_30w_pct": 4.34,
+      "slope_10w_pct": 2.0,
       "slope_30w_direction": "rising",
       "slope_10w_direction": "rising"
     },
     "volume": {
-      "current_week": 40584419,
-      "ema_60w": 55506816,
-      "ratio_vs_60w": 0.73,
-      "quality": "normal"
+      "current_week": 36146643,
+      "ema_60w": 55361315,
+      "ratio_vs_60w": 0.65,
+      "quality": "light"
     },
-    "ppo": 20.9,
+    "ppo": 16.18,
     "high_low_52w": {
       "high": 286.99,
       "low": 85.68,
-      "pct_from_high": -10.37,
-      "pct_from_low": 200.22
+      "pct_from_high": -14.15,
+      "pct_from_low": 187.55
     },
     "relative_strength": null,
     "candle_patterns": null,

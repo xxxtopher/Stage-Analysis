@@ -1,0 +1,40 @@
+{
+  "ticker": "BILL",
+  "date": "2026-12-07",
+  "price": 61.95,
+  "moving_averages": {
+    "ema_30w": 49.7258,
+    "ema_10w": 56.0904,
+    "ema_20d": 60.005,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 24.58,
+    "dist_from_10w_pct": 10.45,
+    "slope_30w_pct": 8.01,
+    "slope_10w_pct": 14.39,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 9812840,
+    "ema_60w": 12692270,
+    "ratio_vs_60w": 0.77,
+    "quality": "normal"
+  },
+  "ppo": 24.58,
+  "high_low_52w": {
+    "high": 66.58,
+    "low": 31.41,
+    "pct_from_high": -6.95,
+    "pct_from_low": 97.23
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "doji"
+  ],
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}

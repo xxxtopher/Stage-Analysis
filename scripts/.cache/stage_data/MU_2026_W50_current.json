@@ -1,0 +1,38 @@
+{
+  "ticker": "MU",
+  "date": "2026-12-07",
+  "price": 739.08,
+  "moving_averages": {
+    "ema_30w": 796.4779,
+    "ema_10w": 774.0,
+    "ema_20d": 720.2413,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -7.21,
+    "dist_from_10w_pct": -4.51,
+    "slope_30w_pct": -4.24,
+    "slope_10w_pct": -11.86,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 105506419,
+    "ema_60w": 166180610,
+    "ratio_vs_60w": 0.63,
+    "quality": "light"
+  },
+  "ppo": -7.21,
+  "high_low_52w": {
+    "high": 1254.6095,
+    "low": 221.4385,
+    "pct_from_high": -41.09,
+    "pct_from_low": 233.76
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

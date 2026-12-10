@@ -1,0 +1,40 @@
+{
+  "CSCO": {
+    "ticker": "CSCO",
+    "date": "2026-12-07",
+    "price": 120.57,
+    "moving_averages": {
+      "ema_30w": 104.4423,
+      "ema_10w": 105.8892,
+      "ema_20d": 104.7473,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 15.44,
+      "dist_from_10w_pct": 13.86,
+      "slope_30w_pct": 0.25,
+      "slope_10w_pct": 1.29,
+      "slope_30w_direction": "flat",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 87418212,
+      "ema_60w": 99956973,
+      "ratio_vs_60w": 0.87,
+      "quality": "normal"
+    },
+    "ppo": 15.44,
+    "high_low_52w": {
+      "high": 129.3825,
+      "low": 71.8592,
+      "pct_from_high": -6.81,
+      "pct_from_low": 67.79
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 3,
+      "detail": "Stage 3 top: 30w EMA losing slope, watch for rollover"
+    }
+  }
+}

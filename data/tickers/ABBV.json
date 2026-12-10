@@ -1,0 +1,40 @@
+{
+  "ABBV": {
+    "ticker": "ABBV",
+    "date": "2026-12-07",
+    "price": 291.54,
+    "moving_averages": {
+      "ema_30w": 263.6705,
+      "ema_10w": 285.3796,
+      "ema_20d": 289.517,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 10.57,
+      "dist_from_10w_pct": 2.16,
+      "slope_30w_pct": 3.14,
+      "slope_10w_pct": 2.09,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 14492209,
+      "ema_60w": 27574921,
+      "ratio_vs_60w": 0.53,
+      "quality": "light"
+    },
+    "ppo": 10.57,
+    "high_low_52w": {
+      "high": 302.98,
+      "low": 188.246,
+      "pct_from_high": -3.78,
+      "pct_from_low": 54.87
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: strong uptrend, near 52w high"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "COIN": {
+    "ticker": "COIN",
+    "date": "2026-12-07",
+    "price": 107.39,
+    "moving_averages": {
+      "ema_30w": 156.8048,
+      "ema_10w": 126.6289,
+      "ema_20d": 111.6087,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -31.51,
+      "dist_from_10w_pct": -15.19,
+      "slope_30w_pct": -9.66,
+      "slope_10w_pct": -19.32,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 38537338,
+      "ema_60w": 45450127,
+      "ratio_vs_60w": 0.85,
+      "quality": "normal"
+    },
+    "ppo": -31.51,
+    "high_low_52w": {
+      "high": 268.58,
+      "low": 90.32,
+      "pct_from_high": -60.02,
+      "pct_from_low": 18.9
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "bullish_engulfing"
+    ],
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

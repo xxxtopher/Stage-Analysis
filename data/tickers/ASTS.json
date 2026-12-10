@@ -1,0 +1,40 @@
+{
+  "ASTS": {
+    "ticker": "ASTS",
+    "date": "2026-12-07",
+    "price": 26.92,
+    "moving_averages": {
+      "ema_30w": 52.3787,
+      "ema_10w": 34.9557,
+      "ema_20d": 29.4429,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -48.61,
+      "dist_from_10w_pct": -22.99,
+      "slope_30w_pct": -13.19,
+      "slope_10w_pct": -22.91,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 30683147,
+      "ema_60w": 74079333,
+      "ratio_vs_60w": 0.41,
+      "quality": "light"
+    },
+    "ppo": -48.61,
+    "high_low_52w": {
+      "high": 133.86,
+      "low": 22.5,
+      "pct_from_high": -79.89,
+      "pct_from_low": 19.64
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

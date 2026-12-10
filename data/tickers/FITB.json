@@ -1,0 +1,40 @@
+{
+  "FITB": {
+    "ticker": "FITB",
+    "date": "2026-12-07",
+    "price": 48.86,
+    "moving_averages": {
+      "ema_30w": 51.7029,
+      "ema_10w": 51.3171,
+      "ema_20d": 50.912,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -5.5,
+      "dist_from_10w_pct": -4.79,
+      "slope_30w_pct": -1.03,
+      "slope_10w_pct": -3.38,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 27200344,
+      "ema_60w": 32699311,
+      "ratio_vs_60w": 0.83,
+      "quality": "normal"
+    },
+    "ppo": -5.5,
+    "high_low_52w": {
+      "high": 59.0097,
+      "low": 41.9076,
+      "pct_from_high": -17.2,
+      "pct_from_low": 16.59
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}

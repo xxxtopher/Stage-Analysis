@@ -1,0 +1,38 @@
+{
+  "ticker": "HOOD",
+  "date": "2026-12-07",
+  "price": 74.35,
+  "moving_averages": {
+    "ema_30w": 90.6746,
+    "ema_10w": 80.5426,
+    "ema_20d": 73.5079,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -18.0,
+    "dist_from_10w_pct": -7.69,
+    "slope_30w_pct": -6.9,
+    "slope_10w_pct": -14.66,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 59719445,
+    "ema_60w": 120044314,
+    "ratio_vs_60w": 0.5,
+    "quality": "light"
+  },
+  "ppo": -18.0,
+  "high_low_52w": {
+    "high": 126.74,
+    "low": 61.26,
+    "pct_from_high": -41.34,
+    "pct_from_low": 21.37
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

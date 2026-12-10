@@ -1,0 +1,38 @@
+{
+  "ticker": "ALGM",
+  "date": "2026-12-07",
+  "price": 30.04,
+  "moving_averages": {
+    "ema_30w": 35.5182,
+    "ema_10w": 30.9343,
+    "ema_20d": 30.0234,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -15.42,
+    "dist_from_10w_pct": -2.89,
+    "slope_30w_pct": -5.46,
+    "slope_10w_pct": -6.98,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 5046113,
+    "ema_60w": 12192248,
+    "ratio_vs_60w": 0.41,
+    "quality": "light"
+  },
+  "ppo": -15.42,
+  "high_low_52w": {
+    "high": 71.77,
+    "low": 25.03,
+    "pct_from_high": -58.14,
+    "pct_from_low": 20.02
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

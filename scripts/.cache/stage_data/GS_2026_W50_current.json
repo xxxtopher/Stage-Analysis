@@ -1,0 +1,38 @@
+{
+  "ticker": "GS",
+  "date": "2026-12-07",
+  "price": 816.21,
+  "moving_averages": {
+    "ema_30w": 905.8331,
+    "ema_10w": 855.7281,
+    "ema_20d": 837.076,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -9.89,
+    "dist_from_10w_pct": -4.62,
+    "slope_30w_pct": -3.19,
+    "slope_10w_pct": -6.19,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 6794985,
+    "ema_60w": 10314241,
+    "ratio_vs_60w": 0.66,
+    "quality": "light"
+  },
+  "ppo": -9.89,
+  "high_low_52w": {
+    "high": 1141.6028,
+    "low": 768.1892,
+    "pct_from_high": -28.5,
+    "pct_from_low": 6.25
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+  }
+}

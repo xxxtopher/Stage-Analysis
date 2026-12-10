@@ -1,0 +1,43 @@
+{
+  "ADI": {
+    "ticker": "ADI",
+    "date": "2026-12-07",
+    "price": 345.51,
+    "moving_averages": {
+      "ema_30w": 369.064,
+      "ema_10w": 365.8411,
+      "ema_20d": 359.7678,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -6.38,
+      "dist_from_10w_pct": -5.56,
+      "slope_30w_pct": -1.87,
+      "slope_10w_pct": -6.2,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 10960533,
+      "ema_60w": 19813250,
+      "ratio_vs_60w": 0.55,
+      "quality": "light"
+    },
+    "ppo": -6.38,
+    "high_low_52w": {
+      "high": 443.1587,
+      "low": 266.9042,
+      "pct_from_high": -22.03,
+      "pct_from_low": 29.45
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "hammer",
+      "gap_down"
+    ],
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}

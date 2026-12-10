@@ -1,0 +1,42 @@
+{
+  "FSLR": {
+    "ticker": "FSLR",
+    "date": "2026-12-07",
+    "price": 146.32,
+    "moving_averages": {
+      "ema_30w": 190.2594,
+      "ema_10w": 164.0185,
+      "ema_20d": 154.9192,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -23.09,
+      "dist_from_10w_pct": -10.79,
+      "slope_30w_pct": -6.63,
+      "slope_10w_pct": -11.68,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 7173343,
+      "ema_60w": 11993095,
+      "ratio_vs_60w": 0.6,
+      "quality": "light"
+    },
+    "ppo": -23.09,
+    "high_low_52w": {
+      "high": 320.95,
+      "low": 136.71,
+      "pct_from_high": -54.41,
+      "pct_from_low": 7.03
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "doji"
+    ],
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

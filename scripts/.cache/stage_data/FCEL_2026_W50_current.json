@@ -1,0 +1,38 @@
+{
+  "ticker": "FCEL",
+  "date": "2026-12-07",
+  "price": 8.91,
+  "moving_averages": {
+    "ema_30w": 13.5977,
+    "ema_10w": 10.81,
+    "ema_20d": 9.4685,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -34.47,
+    "dist_from_10w_pct": -17.58,
+    "slope_30w_pct": -10.2,
+    "slope_10w_pct": -19.52,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 15688066,
+    "ema_60w": 30220230,
+    "ratio_vs_60w": 0.52,
+    "quality": "light"
+  },
+  "ppo": -34.47,
+  "high_low_52w": {
+    "high": 37.88,
+    "low": 6.18,
+    "pct_from_high": -76.48,
+    "pct_from_low": 44.17
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

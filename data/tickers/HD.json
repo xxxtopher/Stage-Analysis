@@ -1,0 +1,40 @@
+{
+  "HD": {
+    "ticker": "HD",
+    "date": "2026-12-07",
+    "price": 350.62,
+    "moving_averages": {
+      "ema_30w": 330.5406,
+      "ema_10w": 338.5407,
+      "ema_20d": 347.4205,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 6.07,
+      "dist_from_10w_pct": 3.57,
+      "slope_30w_pct": 1.96,
+      "slope_10w_pct": 5.07,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 11790696,
+      "ema_60w": 20918808,
+      "ratio_vs_60w": 0.56,
+      "quality": "light"
+    },
+    "ppo": 6.07,
+    "high_low_52w": {
+      "high": 386.6359,
+      "low": 275.3377,
+      "pct_from_high": -9.32,
+      "pct_from_low": 27.34
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+    }
+  }
+}

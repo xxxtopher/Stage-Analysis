@@ -1,0 +1,38 @@
+{
+  "ticker": "FOUR",
+  "date": "2026-12-07",
+  "price": 41.68,
+  "moving_averages": {
+    "ema_30w": 44.6893,
+    "ema_10w": 42.2898,
+    "ema_20d": 42.3611,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -6.73,
+    "dist_from_10w_pct": -1.44,
+    "slope_30w_pct": -1.51,
+    "slope_10w_pct": 0.76,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 4487077,
+    "ema_60w": 9198437,
+    "ratio_vs_60w": 0.49,
+    "quality": "light"
+  },
+  "ppo": -6.73,
+  "high_low_52w": {
+    "high": 69.085,
+    "low": 34.56,
+    "pct_from_high": -39.67,
+    "pct_from_low": 20.6
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ticker": "V",
+  "date": "2026-12-07",
+  "price": 439.72,
+  "moving_averages": {
+    "ema_30w": 382.5191,
+    "ema_10w": 414.9328,
+    "ema_20d": 425.2761,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 14.95,
+    "dist_from_10w_pct": 5.97,
+    "slope_30w_pct": 3.64,
+    "slope_10w_pct": 4.13,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 14576106,
+    "ema_60w": 32775066,
+    "ratio_vs_60w": 0.44,
+    "quality": "light"
+  },
+  "ppo": 14.95,
+  "high_low_52w": {
+    "high": 441.49,
+    "low": 292.1973,
+    "pct_from_high": -0.4,
+    "pct_from_low": 50.49
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: strong uptrend, near 52w high"
+  }
+}

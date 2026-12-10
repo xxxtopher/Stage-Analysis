@@ -1,0 +1,38 @@
+{
+  "ticker": "AMD",
+  "date": "2026-12-07",
+  "price": 437.85,
+  "moving_averages": {
+    "ema_30w": 466.5763,
+    "ema_10w": 475.4725,
+    "ema_20d": 461.6729,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -6.16,
+    "dist_from_10w_pct": -7.91,
+    "slope_30w_pct": -2.03,
+    "slope_10w_pct": -9.26,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 65745723,
+    "ema_60w": 161275253,
+    "ratio_vs_60w": 0.41,
+    "quality": "light"
+  },
+  "ppo": -6.16,
+  "high_low_52w": {
+    "high": 658.52,
+    "low": 188.22,
+    "pct_from_high": -33.51,
+    "pct_from_low": 132.63
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

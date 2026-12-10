@@ -1,0 +1,38 @@
+{
+  "ticker": "BKSY",
+  "date": "2026-12-07",
+  "price": 16.81,
+  "moving_averages": {
+    "ema_30w": 22.3259,
+    "ema_10w": 18.7725,
+    "ema_20d": 17.9082,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -24.71,
+    "dist_from_10w_pct": -10.45,
+    "slope_30w_pct": -7.19,
+    "slope_10w_pct": -12.15,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 2985804,
+    "ema_60w": 6609604,
+    "ratio_vs_60w": 0.45,
+    "quality": "light"
+  },
+  "ppo": -24.71,
+  "high_low_52w": {
+    "high": 52.88,
+    "low": 14.62,
+    "pct_from_high": -68.21,
+    "pct_from_low": 14.98
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

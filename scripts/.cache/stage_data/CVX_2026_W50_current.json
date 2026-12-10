@@ -1,0 +1,38 @@
+{
+  "ticker": "CVX",
+  "date": "2026-12-07",
+  "price": 212.37,
+  "moving_averages": {
+    "ema_30w": 202.1232,
+    "ema_10w": 213.0891,
+    "ema_20d": 212.7389,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 5.07,
+    "dist_from_10w_pct": -0.34,
+    "slope_30w_pct": 1.43,
+    "slope_10w_pct": -0.83,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 18203200,
+    "ema_60w": 42524566,
+    "ratio_vs_60w": 0.43,
+    "quality": "light"
+  },
+  "ppo": 5.07,
+  "high_low_52w": {
+    "high": 234.5324,
+    "low": 141.3368,
+    "pct_from_high": -9.45,
+    "pct_from_low": 50.26
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

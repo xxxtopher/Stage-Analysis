@@ -1,0 +1,38 @@
+{
+  "ticker": "DOCU",
+  "date": "2026-12-07",
+  "price": 84.32,
+  "moving_averages": {
+    "ema_30w": 69.0633,
+    "ema_10w": 79.1896,
+    "ema_20d": 81.3217,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 22.09,
+    "dist_from_10w_pct": 6.48,
+    "slope_30w_pct": 6.21,
+    "slope_10w_pct": 6.0,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 10964755,
+    "ema_60w": 15692185,
+    "ratio_vs_60w": 0.7,
+    "quality": "light"
+  },
+  "ppo": 22.09,
+  "high_low_52w": {
+    "high": 93.34,
+    "low": 40.16,
+    "pct_from_high": -9.66,
+    "pct_from_low": 109.96
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "AMAT": {
+    "ticker": "AMAT",
+    "date": "2026-12-07",
+    "price": 325.98,
+    "moving_averages": {
+      "ema_30w": 409.9413,
+      "ema_10w": 363.124,
+      "ema_20d": 339.2061,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -20.48,
+      "dist_from_10w_pct": -10.23,
+      "slope_30w_pct": -6.38,
+      "slope_10w_pct": -12.83,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 16956259,
+      "ema_60w": 36579767,
+      "ratio_vs_60w": 0.46,
+      "quality": "light"
+    },
+    "ppo": -20.48,
+    "high_low_52w": {
+      "high": 737.7683,
+      "low": 245.673,
+      "pct_from_high": -55.82,
+      "pct_from_low": 32.69
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

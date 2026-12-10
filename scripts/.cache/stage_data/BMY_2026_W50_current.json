@@ -1,0 +1,38 @@
+{
+  "ticker": "BMY",
+  "date": "2026-12-07",
+  "price": 62.35,
+  "moving_averages": {
+    "ema_30w": 60.6291,
+    "ema_10w": 62.0949,
+    "ema_20d": 62.2432,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 2.84,
+    "dist_from_10w_pct": 0.41,
+    "slope_30w_pct": 0.65,
+    "slope_10w_pct": 0.05,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "flat"
+  },
+  "volume": {
+    "current_week": 37163862,
+    "ema_60w": 56487946,
+    "ratio_vs_60w": 0.66,
+    "quality": "light"
+  },
+  "ppo": 2.84,
+  "high_low_52w": {
+    "high": 67.9364,
+    "low": 50.4312,
+    "pct_from_high": -8.22,
+    "pct_from_low": 23.63
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}

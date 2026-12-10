@@ -1,0 +1,38 @@
+{
+  "ticker": "HPE",
+  "date": "2026-12-07",
+  "price": 47.15,
+  "moving_averages": {
+    "ema_30w": 47.8627,
+    "ema_10w": 49.1773,
+    "ema_20d": 46.7938,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -1.49,
+    "dist_from_10w_pct": -4.12,
+    "slope_30w_pct": -2.14,
+    "slope_10w_pct": -9.87,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 60029482,
+    "ema_60w": 100269831,
+    "ratio_vs_60w": 0.6,
+    "quality": "light"
+  },
+  "ppo": -1.49,
+  "high_low_52w": {
+    "high": 73.56,
+    "low": 19.6058,
+    "pct_from_high": -35.9,
+    "pct_from_low": 140.49
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

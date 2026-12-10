@@ -1,0 +1,40 @@
+{
+  "CHPT": {
+    "ticker": "CHPT",
+    "date": "2026-12-07",
+    "price": 7.93,
+    "moving_averages": {
+      "ema_30w": 8.257,
+      "ema_10w": 9.0045,
+      "ema_20d": 8.9923,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -3.96,
+      "dist_from_10w_pct": -11.93,
+      "slope_30w_pct": 1.8,
+      "slope_10w_pct": -4.05,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 5727556,
+      "ema_60w": 5132804,
+      "ratio_vs_60w": 1.12,
+      "quality": "normal"
+    },
+    "ppo": -3.96,
+    "high_low_52w": {
+      "high": 13.03,
+      "low": 4.44,
+      "pct_from_high": -39.14,
+      "pct_from_low": 78.6
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 1,
+      "detail": "Stage 1/transition: 30w EMA turning up but price hasn't crossed above yet"
+    }
+  }
+}

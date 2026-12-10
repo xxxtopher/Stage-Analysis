@@ -1,0 +1,40 @@
+{
+  "ISRG": {
+    "ticker": "ISRG",
+    "date": "2026-12-07",
+    "price": 412.63,
+    "moving_averages": {
+      "ema_30w": 420.8825,
+      "ema_10w": 420.1667,
+      "ema_20d": 424.9282,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -1.96,
+      "dist_from_10w_pct": -1.79,
+      "slope_30w_pct": -0.34,
+      "slope_10w_pct": -1.07,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 5170446,
+      "ema_60w": 11100865,
+      "ratio_vs_60w": 0.47,
+      "quality": "light"
+    },
+    "ppo": -1.96,
+    "high_low_52w": {
+      "high": 603.88,
+      "low": 328.57,
+      "pct_from_high": -31.67,
+      "pct_from_low": 25.58
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

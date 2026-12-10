@@ -1,0 +1,40 @@
+{
+  "IPGP": {
+    "ticker": "IPGP",
+    "date": "2026-12-07",
+    "price": 68.09,
+    "moving_averages": {
+      "ema_30w": 81.0417,
+      "ema_10w": 69.2429,
+      "ema_20d": 66.9551,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": true,
+      "dist_from_30w_pct": -15.98,
+      "dist_from_10w_pct": -1.67,
+      "slope_30w_pct": -5.76,
+      "slope_10w_pct": -6.48,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 1119088,
+      "ema_60w": 2016599,
+      "ratio_vs_60w": 0.55,
+      "quality": "light"
+    },
+    "ppo": -15.98,
+    "high_low_52w": {
+      "high": 155.82,
+      "low": 56.55,
+      "pct_from_high": -56.3,
+      "pct_from_low": 20.41
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

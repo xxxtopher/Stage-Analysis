@@ -1,0 +1,40 @@
+{
+  "BA": {
+    "ticker": "BA",
+    "date": "2026-12-07",
+    "price": 162.4,
+    "moving_averages": {
+      "ema_30w": 194.0568,
+      "ema_10w": 174.4345,
+      "ema_20d": 168.4406,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -16.31,
+      "dist_from_10w_pct": -6.9,
+      "slope_30w_pct": -4.53,
+      "slope_10w_pct": -6.74,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 19778760,
+      "ema_60w": 34324232,
+      "ratio_vs_60w": 0.58,
+      "quality": "light"
+    },
+    "ppo": -16.31,
+    "high_low_52w": {
+      "high": 254.35,
+      "low": 155.56,
+      "pct_from_high": -36.15,
+      "pct_from_low": 4.4
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

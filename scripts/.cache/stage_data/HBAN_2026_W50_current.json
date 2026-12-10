@@ -1,0 +1,38 @@
+{
+  "ticker": "HBAN",
+  "date": "2026-12-07",
+  "price": 14.02,
+  "moving_averages": {
+    "ema_30w": 15.7906,
+    "ema_10w": 15.0252,
+    "ema_20d": 14.7216,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -11.21,
+    "dist_from_10w_pct": -6.69,
+    "slope_30w_pct": -2.63,
+    "slope_10w_pct": -5.12,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 74118772,
+    "ema_60w": 116300322,
+    "ratio_vs_60w": 0.64,
+    "quality": "light"
+  },
+  "ppo": -11.21,
+  "high_low_52w": {
+    "high": 18.9046,
+    "low": 13.78,
+    "pct_from_high": -25.84,
+    "pct_from_low": 1.74
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+  }
+}

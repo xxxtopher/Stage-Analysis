@@ -1,0 +1,40 @@
+{
+  "ESTC": {
+    "ticker": "ESTC",
+    "date": "2026-12-07",
+    "price": 83.66,
+    "moving_averages": {
+      "ema_30w": 80.211,
+      "ema_10w": 85.2445,
+      "ema_20d": 83.757,
+      "price_above_30w": true,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": 4.3,
+      "dist_from_10w_pct": -1.86,
+      "slope_30w_pct": 0.26,
+      "slope_10w_pct": -5.49,
+      "slope_30w_direction": "flat",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 9985266,
+      "ema_60w": 9840546,
+      "ratio_vs_60w": 1.01,
+      "quality": "normal"
+    },
+    "ppo": 4.3,
+    "high_low_52w": {
+      "high": 108.0,
+      "low": 42.05,
+      "pct_from_high": -22.54,
+      "pct_from_low": 98.95
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 3,
+      "detail": "Stage 3 top: price broke below 10w EMA, 30w EMA flattening"
+    }
+  }
+}

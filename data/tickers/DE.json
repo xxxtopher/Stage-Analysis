@@ -1,0 +1,42 @@
+{
+  "DE": {
+    "ticker": "DE",
+    "date": "2026-12-07",
+    "price": 663.88,
+    "moving_averages": {
+      "ema_30w": 631.6175,
+      "ema_10w": 656.5069,
+      "ema_20d": 654.7146,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 5.11,
+      "dist_from_10w_pct": 1.12,
+      "slope_30w_pct": 0.94,
+      "slope_10w_pct": -0.54,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 2613536,
+      "ema_60w": 6088364,
+      "ratio_vs_60w": 0.43,
+      "quality": "light"
+    },
+    "ppo": 5.11,
+    "high_low_52w": {
+      "high": 719.503,
+      "low": 455.3122,
+      "pct_from_high": -7.73,
+      "pct_from_low": 45.81
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "doji"
+    ],
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+    }
+  }
+}

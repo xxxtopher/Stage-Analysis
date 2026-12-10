@@ -1,0 +1,40 @@
+{
+  "DT": {
+    "ticker": "DT",
+    "date": "2026-12-07",
+    "price": 48.73,
+    "moving_averages": {
+      "ema_30w": 49.1111,
+      "ema_10w": 50.1128,
+      "ema_20d": 48.4858,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": true,
+      "dist_from_30w_pct": -0.78,
+      "dist_from_10w_pct": -2.76,
+      "slope_30w_pct": -1.01,
+      "slope_10w_pct": -5.49,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 12872060,
+      "ema_60w": 28175903,
+      "ratio_vs_60w": 0.46,
+      "quality": "light"
+    },
+    "ppo": -0.78,
+    "high_low_52w": {
+      "high": 66.3,
+      "low": 31.635,
+      "pct_from_high": -26.5,
+      "pct_from_low": 54.04
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}

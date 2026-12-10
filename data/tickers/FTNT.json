@@ -1,0 +1,40 @@
+{
+  "FTNT": {
+    "ticker": "FTNT",
+    "date": "2026-12-07",
+    "price": 175.81,
+    "moving_averages": {
+      "ema_30w": 147.0687,
+      "ema_10w": 155.6902,
+      "ema_20d": 152.8655,
+      "price_above_30w": true,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": 19.54,
+      "dist_from_10w_pct": 12.92,
+      "slope_30w_pct": 1.92,
+      "slope_10w_pct": 2.86,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 24464454,
+      "ema_60w": 26255006,
+      "ratio_vs_60w": 0.93,
+      "quality": "normal"
+    },
+    "ppo": 19.54,
+    "high_low_52w": {
+      "high": 197.13,
+      "low": 73.55,
+      "pct_from_high": -10.82,
+      "pct_from_low": 139.03
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+    }
+  }
+}
