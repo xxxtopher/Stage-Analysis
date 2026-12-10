@@ -1,9 +1,9 @@
 name: Update Stage Analysis Data
 
 on:
-  # Every Friday after US market close (22:00 UTC)
+  # Daily after US market close (22:00 UTC) – builds history over time
   schedule:
-    - cron: '0 22 * * 5'
+    - cron: '0 22 * * 1-5'
 
   # Manual trigger
   workflow_dispatch:
@@ -78,10 +78,17 @@ jobs:
         run: |
           python scripts/aggregate_stages.py
 
+      - name: Update history (one entry per day)
+        run: |
+          python scripts/update_history.py
+
       - name: Show summary
         run: |
           echo "===== Distribution ====="
           cat data/distribution.json || true
+          echo ""
+          echo "===== History (last 5) ====="
+          tail -c 800 data/history.json || true
           echo ""
           echo "===== Ticker files ====="
           ls data/tickers/ | wc -l
