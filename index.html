@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Weinstein Stage Analysis Dashboard</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script>
     tailwind.config = {
       theme: {
@@ -32,24 +33,22 @@
     <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
       <div>
         <h1 class="text-xl font-bold tracking-tight">Weinstein Stage Analysis</h1>
-        <p class="text-sm text-slate-400">Stages 1–4 · Broad Universe Scan · Sector Breadth</p>
+        <p class="text-sm text-slate-400">Stages 1–4 · History · Sector Breadth</p>
       </div>
       <div class="flex items-center gap-3 text-sm">
         <span id="lastUpdated" class="text-slate-500">Last updated: —</span>
-        <button onclick="loadAllData()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm transition">
-          Refresh
-        </button>
+        <button onclick="loadAllData()" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 rounded-lg text-sm transition">Refresh</button>
       </div>
     </div>
   </header>
 
   <main class="max-w-7xl mx-auto px-4 py-8 space-y-10">
 
-    <!-- STAGE DISTRIBUTION -->
+    <!-- CURRENT DISTRIBUTION -->
     <section>
       <h2 class="text-lg font-semibold mb-1 flex items-center gap-2">
         <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-        Market Stage Distribution
+        Current Market Stage Distribution
       </h2>
       <p id="distSource" class="text-xs text-slate-500 mb-4">Loading…</p>
 
@@ -82,29 +81,27 @@
         <div id="bar-s3" class="stage-bar bg-stage3" style="width:0%"></div>
         <div id="bar-s4" class="stage-bar bg-stage4" style="width:0%"></div>
       </div>
-      <div class="flex justify-between text-xs text-slate-500 mt-2">
-        <span>Stage 1</span><span>Stage 2</span><span>Stage 3</span><span>Stage 4</span>
+    </section>
+
+    <!-- HISTORY CHART -->
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+      <h2 class="text-lg font-semibold mb-1">Stage Distribution History + S&P 500</h2>
+      <p class="text-xs text-slate-500 mb-4">Stacked area = % of stocks in each stage · White line = SPY (right axis). History builds daily after each workflow run.</p>
+      <div class="relative h-80">
+        <canvas id="historyChart"></canvas>
       </div>
+      <p id="chartNote" class="text-xs text-slate-500 mt-3">No history yet. Run the workflow to start collecting daily points.</p>
     </section>
 
     <!-- TICKER INPUT -->
     <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
       <h2 class="text-lg font-semibold mb-4">Single Stock Analysis</h2>
       <div class="flex flex-col sm:flex-row gap-3">
-        <input
-          id="tickerInput"
-          type="text"
-          placeholder="Enter ticker (e.g. AAPL, NVDA, MSFT)"
+        <input id="tickerInput" type="text" placeholder="Enter ticker (e.g. AAPL, NVDA)"
           class="flex-1 bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-lg focus:outline-none focus:ring-2 focus:ring-emerald-500/50 uppercase"
-          onkeydown="if(event.key==='Enter') analyzeTicker()"
-        />
-        <button onclick="analyzeTicker()" class="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 rounded-xl font-medium transition">
-          Analyze
-        </button>
+          onkeydown="if(event.key==='Enter') analyzeTicker()" />
+        <button onclick="analyzeTicker()" class="px-6 py-3 bg-emerald-600 hover:bg-emerald-500 rounded-xl font-medium transition">Analyze</button>
       </div>
-      <p class="text-xs text-slate-500 mt-2">
-        Type any ticker that exists in <code class="bg-slate-800 px-1 rounded">data/tickers/</code>
-      </p>
     </section>
 
     <!-- SINGLE TICKER RESULT -->
@@ -133,7 +130,7 @@
       </div>
     </section>
 
-    <!-- SECTOR ETF TABLE -->
+    <!-- SECTOR TABLE -->
     <section>
       <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
         <span class="w-2 h-2 rounded-full bg-blue-400"></span>
@@ -166,12 +163,13 @@
   </main>
 
   <footer class="border-t border-slate-800 mt-16 py-6 text-center text-sm text-slate-500">
-    Stan Weinstein Stage Analysis · Broad universe scan · Auto-updated via GitHub Actions
+    Stan Weinstein Stage Analysis · History builds one point per day · Auto-updated via GitHub Actions
   </footer>
 
   <script>
     const DATA = {
       distribution: 'data/distribution.json',
+      history: 'data/history.json',
       sectors: 'data/sectors.json',
       tickers: 'data/tickers/'
     };
@@ -182,9 +180,11 @@
       XLRE: 'Real Estate', XLU: 'Utilities', XLY: 'Consumer Discretionary'
     };
 
+    let historyChart = null;
+
     function stageBadge(s) {
       const colors = {1:'bg-slate-600', 2:'bg-emerald-600', 3:'bg-orange-500', 4:'bg-red-600'};
-      return `<span class="inline-flex items-center justify-center w-7 h-7 rounded-full ${colors[s]||'bg-slate-700'} text-xs font-bold">${s || '?'}</span>`;
+      return `<span class="inline-flex items-center justify-center w-7 h-7 rounded-full ${colors[s]||'bg-slate-700'} text-xs font-bold">${s||'?'}</span>`;
     }
     function masString(mas) {
       if (!mas) return '—';
@@ -195,52 +195,159 @@
       const d = mas.slope_30w_direction;
       return d === 'rising' ? '^^^' : d === 'falling' ? 'vvv' : '->-';
     }
-    function volEmoji(q) {
-      return q === 'strong' ? '**' : q === 'above_avg' ? '*' : q === 'light' ? '.' : '=';
-    }
-    function signalFromStage(s) {
-      return s === 2 ? 'HOLD' : s === 3 ? 'WARN' : s === 4 ? 'EXIT' : 'WAIT';
-    }
+    function volEmoji(q) { return q==='strong'?'**':q==='above_avg'?'*':q==='light'?'.':'='; }
+    function signalFromStage(s) { return s===2?'HOLD':s===3?'WARN':s===4?'EXIT':'WAIT'; }
     function signalClass(sig) {
-      return sig === 'HOLD' ? 'bg-emerald-900 text-emerald-300'
-           : sig === 'WARN' ? 'bg-orange-900 text-orange-300'
-           : sig === 'EXIT' ? 'bg-red-900 text-red-300'
-           : 'bg-slate-700 text-slate-300';
+      return sig==='HOLD'?'bg-emerald-900 text-emerald-300':sig==='WARN'?'bg-orange-900 text-orange-300':sig==='EXIT'?'bg-red-900 text-red-300':'bg-slate-700 text-slate-300';
     }
     function unwrapTicker(raw, symbol) {
       if (!raw) return null;
       if (raw.ticker && raw.stage) return raw;
       if (raw[symbol]) return raw[symbol];
       const keys = Object.keys(raw);
-      if (keys.length === 1 && raw[keys[0]]?.ticker) return raw[keys[0]];
+      if (keys.length===1 && raw[keys[0]]?.ticker) return raw[keys[0]];
       return raw;
     }
 
     function renderDistribution(d) {
-      const total = d.total || (d.stage1 + d.stage2 + d.stage3 + d.stage4) || 1;
-      const pct = n => ((n / total) * 100).toFixed(1);
+      const total = d.total || (d.stage1+d.stage2+d.stage3+d.stage4) || 1;
+      const pct = n => ((n/total)*100).toFixed(1);
+      document.getElementById('count-s1').textContent = (d.stage1||0).toLocaleString();
+      document.getElementById('count-s2').textContent = (d.stage2||0).toLocaleString();
+      document.getElementById('count-s3').textContent = (d.stage3||0).toLocaleString();
+      document.getElementById('count-s4').textContent = (d.stage4||0).toLocaleString();
+      document.getElementById('pct-s1').textContent = pct(d.stage1||0)+'%';
+      document.getElementById('pct-s2').textContent = pct(d.stage2||0)+'%';
+      document.getElementById('pct-s3').textContent = pct(d.stage3||0)+'%';
+      document.getElementById('pct-s4').textContent = pct(d.stage4||0)+'%';
+      document.getElementById('bar-s1').style.width = pct(d.stage1||0)+'%';
+      document.getElementById('bar-s2').style.width = pct(d.stage2||0)+'%';
+      document.getElementById('bar-s3').style.width = pct(d.stage3||0)+'%';
+      document.getElementById('bar-s4').style.width = pct(d.stage4||0)+'%';
+      document.getElementById('distSource').textContent = d.total
+        ? `Based on ${d.total} stocks · ${d.date||''} · ${d.source||'universe scan'}`
+        : 'Limited data';
+    }
 
-      document.getElementById('count-s1').textContent = (d.stage1 || 0).toLocaleString();
-      document.getElementById('count-s2').textContent = (d.stage2 || 0).toLocaleString();
-      document.getElementById('count-s3').textContent = (d.stage3 || 0).toLocaleString();
-      document.getElementById('count-s4').textContent = (d.stage4 || 0).toLocaleString();
-
-      document.getElementById('pct-s1').textContent = pct(d.stage1 || 0) + '%';
-      document.getElementById('pct-s2').textContent = pct(d.stage2 || 0) + '%';
-      document.getElementById('pct-s3').textContent = pct(d.stage3 || 0) + '%';
-      document.getElementById('pct-s4').textContent = pct(d.stage4 || 0) + '%';
-
-      document.getElementById('bar-s1').style.width = pct(d.stage1 || 0) + '%';
-      document.getElementById('bar-s2').style.width = pct(d.stage2 || 0) + '%';
-      document.getElementById('bar-s3').style.width = pct(d.stage3 || 0) + '%';
-      document.getElementById('bar-s4').style.width = pct(d.stage4 || 0) + '%';
-
-      const src = document.getElementById('distSource');
-      if (d.total) {
-        src.textContent = `Based on ${d.total} stocks · ${d.date || ''} · ${d.source || 'universe scan'}`;
-      } else {
-        src.textContent = 'Limited data – run the full workflow to populate distribution.json';
+    function renderHistoryChart(history) {
+      const note = document.getElementById('chartNote');
+      if (!history || history.length === 0) {
+        note.textContent = 'No history yet. Run the GitHub Action to start collecting daily points.';
+        return;
       }
+      note.textContent = `${history.length} daily point(s) · one entry per day (latest overwrites same-day)`;
+
+      const labels = history.map(h => h.date);
+      const total = h => (h.stage1+h.stage2+h.stage3+h.stage4) || 1;
+      const p1 = history.map(h => +(h.stage1/total(h)*100).toFixed(1));
+      const p2 = history.map(h => +(h.stage2/total(h)*100).toFixed(1));
+      const p3 = history.map(h => +(h.stage3/total(h)*100).toFixed(1));
+      const p4 = history.map(h => +(h.stage4/total(h)*100).toFixed(1));
+      const spy = history.map(h => h.spy);
+
+      if (historyChart) historyChart.destroy();
+
+      const ctx = document.getElementById('historyChart').getContext('2d');
+      historyChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [
+            {
+              label: 'Stage 1 %',
+              data: p1,
+              backgroundColor: 'rgba(148,163,184,0.7)',
+              borderColor: 'rgba(148,163,184,0.9)',
+              fill: true,
+              stack: 'stages',
+              tension: 0.3,
+              pointRadius: history.length < 30 ? 3 : 0,
+              yAxisID: 'y'
+            },
+            {
+              label: 'Stage 2 %',
+              data: p2,
+              backgroundColor: 'rgba(34,197,94,0.7)',
+              borderColor: 'rgba(34,197,94,0.9)',
+              fill: true,
+              stack: 'stages',
+              tension: 0.3,
+              pointRadius: history.length < 30 ? 3 : 0,
+              yAxisID: 'y'
+            },
+            {
+              label: 'Stage 3 %',
+              data: p3,
+              backgroundColor: 'rgba(249,115,22,0.7)',
+              borderColor: 'rgba(249,115,22,0.9)',
+              fill: true,
+              stack: 'stages',
+              tension: 0.3,
+              pointRadius: history.length < 30 ? 3 : 0,
+              yAxisID: 'y'
+            },
+            {
+              label: 'Stage 4 %',
+              data: p4,
+              backgroundColor: 'rgba(239,68,68,0.7)',
+              borderColor: 'rgba(239,68,68,0.9)',
+              fill: true,
+              stack: 'stages',
+              tension: 0.3,
+              pointRadius: history.length < 30 ? 3 : 0,
+              yAxisID: 'y'
+            },
+            {
+              label: 'SPY',
+              data: spy,
+              borderColor: '#f8fafc',
+              backgroundColor: 'transparent',
+              borderWidth: 2,
+              fill: false,
+              tension: 0.2,
+              pointRadius: history.length < 30 ? 3 : 0,
+              yAxisID: 'y1'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: { labels: { color: '#94a3b8' } },
+            tooltip: {
+              callbacks: {
+                afterBody: (items) => {
+                  const i = items[0].dataIndex;
+                  const h = history[i];
+                  return `Total stocks: ${h.total}`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              ticks: { color: '#64748b', maxTicksLimit: 12 },
+              grid: { color: 'rgba(51,65,85,0.5)' }
+            },
+            y: {
+              stacked: true,
+              min: 0,
+              max: 100,
+              title: { display: true, text: 'Stage %', color: '#94a3b8' },
+              ticks: { color: '#64748b', callback: v => v + '%' },
+              grid: { color: 'rgba(51,65,85,0.5)' }
+            },
+            y1: {
+              position: 'right',
+              title: { display: true, text: 'SPY', color: '#94a3b8' },
+              ticks: { color: '#64748b' },
+              grid: { drawOnChartArea: false }
+            }
+          }
+        }
+      });
     }
 
     function renderSectorTable(sectorsObj) {
@@ -250,7 +357,7 @@
         tbody.innerHTML = `<tr><td colspan="9" class="px-4 py-8 text-center text-slate-500">No sector data</td></tr>`;
         return;
       }
-      rows.sort((a,b) => (a.stage?.current||9) - (b.stage?.current||9) || a.ticker.localeCompare(b.ticker));
+      rows.sort((a,b) => (a.stage?.current||9)-(b.stage?.current||9) || a.ticker.localeCompare(b.ticker));
       tbody.innerHTML = rows.map(r => {
         const s = r.stage?.current;
         const mas = r.moving_averages || {};
@@ -264,7 +371,7 @@
           <td class="px-4 py-3 font-mono text-xs">${masString(mas)}</td>
           <td class="px-4 py-3 font-mono">${slopeString(mas)}</td>
           <td class="px-4 py-3">${volEmoji(vol.quality)}</td>
-          <td class="px-4 py-3">${r.ppo != null ? r.ppo.toFixed(1) : '—'}</td>
+          <td class="px-4 py-3">${r.ppo!=null?r.ppo.toFixed(1):'—'}</td>
           <td class="px-4 py-3"><span class="px-2 py-0.5 rounded text-xs font-medium ${signalClass(sig)}">${sig}</span></td>
         </tr>`;
       }).join('');
@@ -279,7 +386,6 @@
       const vol = data.volume || {};
       const hl = data.high_low_52w || {};
       const sig = signalFromStage(s);
-
       document.getElementById('tickerTableBody').innerHTML = `
         <tr class="border-t border-slate-800">
           <td class="px-4 py-3 font-bold">${data.ticker}</td>
@@ -288,11 +394,10 @@
           <td class="px-4 py-3 font-mono text-xs">${masString(mas)}</td>
           <td class="px-4 py-3 font-mono">${slopeString(mas)}</td>
           <td class="px-4 py-3">${volEmoji(vol.quality)}</td>
-          <td class="px-4 py-3">${data.ppo != null ? data.ppo.toFixed(1) : '—'}</td>
-          <td class="px-4 py-3">${hl.pct_from_high != null ? hl.pct_from_high.toFixed(1)+'%' : '—'}</td>
+          <td class="px-4 py-3">${data.ppo!=null?data.ppo.toFixed(1):'—'}</td>
+          <td class="px-4 py-3">${hl.pct_from_high!=null?hl.pct_from_high.toFixed(1)+'%':'—'}</td>
           <td class="px-4 py-3"><span class="px-2 py-0.5 rounded text-xs font-medium ${signalClass(sig)}">${sig}</span></td>
         </tr>`;
-
       document.getElementById('tickerDetails').innerHTML = `
         <div><div class="text-slate-500 text-xs">30w EMA</div><div class="font-medium">$${mas.ema_30w?.toFixed(2)??'—'}</div></div>
         <div><div class="text-slate-500 text-xs">10w EMA</div><div class="font-medium">$${mas.ema_10w?.toFixed(2)??'—'}</div></div>
@@ -322,16 +427,14 @@
       const data = await loadJSON(DATA.tickers + raw + '.json');
       const unwrapped = unwrapTicker(data, raw);
       if (unwrapped && !unwrapped.error) renderTicker(unwrapped);
-      else alert(`No pre-generated data for ${raw}.\nFile missing: data/tickers/${raw}.json`);
+      else alert(`No data for ${raw}. File missing: data/tickers/${raw}.json`);
     }
 
     async function loadAllData() {
-      // Prefer real distribution.json from broad scan
       const dist = await loadJSON(DATA.distribution);
       if (dist && (dist.total || dist.stage1 !== undefined)) {
         renderDistribution(dist);
       } else {
-        // Fallback: count from sectors
         const sectors = await loadJSON(DATA.sectors);
         if (sectors) {
           const counts = {1:0,2:0,3:0,4:0};
@@ -340,12 +443,15 @@
             if (s>=1 && s<=4) counts[s]++;
           });
           renderDistribution({
-            stage1: counts[1], stage2: counts[2], stage3: counts[3], stage4: counts[4],
+            stage1:counts[1], stage2:counts[2], stage3:counts[3], stage4:counts[4],
             total: counts[1]+counts[2]+counts[3]+counts[4],
-            source: '11 sector ETFs only (run full workflow for broad scan)'
+            source: '11 sector ETFs only'
           });
         }
       }
+
+      const history = await loadJSON(DATA.history);
+      renderHistoryChart(history || []);
 
       const sectors = await loadJSON(DATA.sectors);
       if (sectors) renderSectorTable(sectors);
