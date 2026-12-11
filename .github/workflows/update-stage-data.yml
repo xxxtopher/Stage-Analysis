@@ -30,11 +30,14 @@ jobs:
           python -m pip install --upgrade pip
           pip install yfinance numpy pandas
 
-      - name: Create data directories
+      - name: Create data directories + force clean cache
         run: |
           mkdir -p data/tickers
+          # Force fresh data – remove any local yfinance / script caches
+          rm -rf scripts/.cache .cache __pycache__ scripts/__pycache__ 2>/dev/null || true
+          find . -type d -name ".cache" -exec rm -rf {} + 2>/dev/null || true
 
-      - name: Generate Sector ETFs (always keep these)
+      - name: Generate Sector ETFs (force fresh)
         run: |
           python scripts/fetch_stage_data.py XLK XLF XLE XLV XLI XLB XLC XLP XLRE XLU XLY > data/sectors.json || echo '{}' > data/sectors.json
 
