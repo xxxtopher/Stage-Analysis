@@ -147,13 +147,14 @@
                 <th class="px-4 py-3 text-left">Price</th>
                 <th class="px-4 py-3 text-left">MAs</th>
                 <th class="px-4 py-3 text-left">Slope 30w</th>
+                <th class="px-4 py-3 text-left">20d ST</th>
                 <th class="px-4 py-3 text-left">Vol</th>
                 <th class="px-4 py-3 text-left">PPO</th>
                 <th class="px-4 py-3 text-left">Signal</th>
               </tr>
             </thead>
             <tbody id="sectorTableBody">
-              <tr><td colspan="9" class="px-4 py-8 text-center text-slate-500">Loading…</td></tr>
+              <tr><td colspan="10" class="px-4 py-8 text-center text-slate-500">Loading…</td></tr>
             </tbody>
           </table>
         </div>
@@ -350,11 +351,20 @@
       });
     }
 
+    function shortTermFlag(mas) {
+      // Leading indicator: price vs 20-day EMA
+      if (!mas || mas.price_above_20d === undefined) return '—';
+      if (mas.price_above_20d) {
+        return '<span class="text-emerald-400 font-medium">↑ Above</span>';
+      }
+      return '<span class="text-red-400 font-medium">↓ Below</span>';
+    }
+
     function renderSectorTable(sectorsObj) {
       const tbody = document.getElementById('sectorTableBody');
       const rows = Object.values(sectorsObj || {});
       if (!rows.length) {
-        tbody.innerHTML = `<tr><td colspan="9" class="px-4 py-8 text-center text-slate-500">No sector data</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="10" class="px-4 py-8 text-center text-slate-500">No sector data</td></tr>`;
         return;
       }
       rows.sort((a,b) => (a.stage?.current||9)-(b.stage?.current||9) || a.ticker.localeCompare(b.ticker));
@@ -370,6 +380,7 @@
           <td class="px-4 py-3">$${Number(r.price).toFixed(2)}</td>
           <td class="px-4 py-3 font-mono text-xs">${masString(mas)}</td>
           <td class="px-4 py-3 font-mono">${slopeString(mas)}</td>
+          <td class="px-4 py-3 text-xs">${shortTermFlag(mas)}</td>
           <td class="px-4 py-3">${volEmoji(vol.quality)}</td>
           <td class="px-4 py-3">${r.ppo!=null?r.ppo.toFixed(1):'—'}</td>
           <td class="px-4 py-3"><span class="px-2 py-0.5 rounded text-xs font-medium ${signalClass(sig)}">${sig}</span></td>
