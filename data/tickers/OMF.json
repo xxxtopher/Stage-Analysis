@@ -1,0 +1,40 @@
+{
+  "OMF": {
+    "ticker": "OMF",
+    "date": "2026-12-07",
+    "price": 52.81,
+    "moving_averages": {
+      "ema_30w": 56.437,
+      "ema_10w": 55.6144,
+      "ema_20d": 55.6119,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -6.43,
+      "dist_from_10w_pct": -5.04,
+      "slope_30w_pct": -0.65,
+      "slope_10w_pct": -1.18,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 7203209,
+      "ema_60w": 5367678,
+      "ratio_vs_60w": 1.34,
+      "quality": "above_avg"
+    },
+    "ppo": -6.43,
+    "high_low_52w": {
+      "high": 66.8852,
+      "low": 43.3694,
+      "pct_from_high": -21.04,
+      "pct_from_low": 21.77
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}

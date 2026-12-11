@@ -1,0 +1,42 @@
+{
+  "OKTA": {
+    "ticker": "OKTA",
+    "date": "2026-12-07",
+    "price": 196.28,
+    "moving_averages": {
+      "ema_30w": 168.2743,
+      "ema_10w": 197.8547,
+      "ema_20d": 206.0979,
+      "price_above_30w": true,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": 16.64,
+      "dist_from_10w_pct": -0.8,
+      "slope_30w_pct": 7.39,
+      "slope_10w_pct": 5.71,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 21164341,
+      "ema_60w": 17865754,
+      "ratio_vs_60w": 1.18,
+      "quality": "normal"
+    },
+    "ppo": 16.64,
+    "high_low_52w": {
+      "high": 244.99,
+      "low": 62.66,
+      "pct_from_high": -19.88,
+      "pct_from_low": 213.25
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "bearish_engulfing"
+    ],
+    "stage": {
+      "current": 2,
+      "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+    }
+  }
+}

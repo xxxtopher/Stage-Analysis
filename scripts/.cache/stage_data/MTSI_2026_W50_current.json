@@ -1,0 +1,40 @@
+{
+  "ticker": "MTSI",
+  "date": "2026-12-07",
+  "price": 217.4,
+  "moving_averages": {
+    "ema_30w": 257.6048,
+    "ema_10w": 233.0048,
+    "ema_20d": 226.2688,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -15.61,
+    "dist_from_10w_pct": -6.7,
+    "slope_30w_pct": -5.06,
+    "slope_10w_pct": -9.12,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 5983162,
+    "ema_60w": 6739464,
+    "ratio_vs_60w": 0.89,
+    "quality": "normal"
+  },
+  "ppo": -15.61,
+  "high_low_52w": {
+    "high": 418.9,
+    "low": 162.94,
+    "pct_from_high": -48.1,
+    "pct_from_low": 33.42
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "doji"
+  ],
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

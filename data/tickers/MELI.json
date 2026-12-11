@@ -1,0 +1,40 @@
+{
+  "MELI": {
+    "ticker": "MELI",
+    "date": "2026-12-07",
+    "price": 1420.0,
+    "moving_averages": {
+      "ema_30w": 1701.2962,
+      "ema_10w": 1558.4577,
+      "ema_20d": 1495.4754,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -16.53,
+      "dist_from_10w_pct": -8.88,
+      "slope_30w_pct": -4.36,
+      "slope_10w_pct": -7.95,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 2433673,
+      "ema_60w": 2560866,
+      "ratio_vs_60w": 0.95,
+      "quality": "normal"
+    },
+    "ppo": -16.53,
+    "high_low_52w": {
+      "high": 2342.0,
+      "low": 1333.54,
+      "pct_from_high": -39.37,
+      "pct_from_low": 6.48
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

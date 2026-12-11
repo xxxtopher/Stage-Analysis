@@ -1,0 +1,40 @@
+{
+  "KLAC": {
+    "ticker": "KLAC",
+    "date": "2026-12-07",
+    "price": 136.25,
+    "moving_averages": {
+      "ema_30w": 167.3387,
+      "ema_10w": 150.6826,
+      "ema_20d": 144.9076,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -18.58,
+      "dist_from_10w_pct": -9.58,
+      "slope_30w_pct": -5.14,
+      "slope_10w_pct": -9.32,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 51007638,
+      "ema_60w": 54129681,
+      "ratio_vs_60w": 0.94,
+      "quality": "normal"
+    },
+    "ppo": -18.58,
+    "high_low_52w": {
+      "high": 306.5594,
+      "low": 116.3308,
+      "pct_from_high": -55.56,
+      "pct_from_low": 17.12
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

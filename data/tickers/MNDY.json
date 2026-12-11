@@ -1,0 +1,40 @@
+{
+  "MNDY": {
+    "ticker": "MNDY",
+    "date": "2026-12-07",
+    "price": 64.73,
+    "moving_averages": {
+      "ema_30w": 86.4486,
+      "ema_10w": 78.1739,
+      "ema_20d": 73.8707,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -25.12,
+      "dist_from_10w_pct": -17.2,
+      "slope_30w_pct": -5.36,
+      "slope_10w_pct": -11.54,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 4649517,
+      "ema_60w": 6496026,
+      "ratio_vs_60w": 0.72,
+      "quality": "normal"
+    },
+    "ppo": -25.12,
+    "high_low_52w": {
+      "high": 156.9,
+      "low": 57.5,
+      "pct_from_high": -58.74,
+      "pct_from_low": 12.57
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

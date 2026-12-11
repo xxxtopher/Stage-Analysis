@@ -1,0 +1,38 @@
+{
+  "ticker": "NOW",
+  "date": "2026-12-07",
+  "price": 79.95,
+  "moving_averages": {
+    "ema_30w": 114.3558,
+    "ema_10w": 101.9017,
+    "ema_20d": 92.1544,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -30.09,
+    "dist_from_10w_pct": -21.54,
+    "slope_30w_pct": -7.06,
+    "slope_10w_pct": -16.64,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 88566131,
+    "ema_60w": 84965032,
+    "ratio_vs_60w": 1.04,
+    "quality": "normal"
+  },
+  "ppo": -30.09,
+  "high_low_52w": {
+    "high": 161.932,
+    "low": 79.79,
+    "pct_from_high": -50.63,
+    "pct_from_low": 0.2
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

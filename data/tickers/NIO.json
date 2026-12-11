@@ -1,0 +1,40 @@
+{
+  "NIO": {
+    "ticker": "NIO",
+    "date": "2026-12-07",
+    "price": 2.48,
+    "moving_averages": {
+      "ema_30w": 3.8254,
+      "ema_10w": 2.9537,
+      "ema_20d": 2.6476,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -35.17,
+      "dist_from_10w_pct": -16.04,
+      "slope_30w_pct": -9.3,
+      "slope_10w_pct": -14.87,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 343874518,
+      "ema_60w": 199650006,
+      "ratio_vs_60w": 1.72,
+      "quality": "above_avg"
+    },
+    "ppo": -35.17,
+    "high_low_52w": {
+      "high": 7.0,
+      "low": 2.25,
+      "pct_from_high": -64.57,
+      "pct_from_low": 10.22
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "ticker": "LYFT",
+  "date": "2026-12-07",
+  "price": 15.22,
+  "moving_averages": {
+    "ema_30w": 16.1154,
+    "ema_10w": 16.4588,
+    "ema_20d": 16.5654,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -5.56,
+    "dist_from_10w_pct": -7.53,
+    "slope_30w_pct": 0.84,
+    "slope_10w_pct": 0.02,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "flat"
+  },
+  "volume": {
+    "current_week": 68007790,
+    "ema_60w": 62733175,
+    "ratio_vs_60w": 1.08,
+    "quality": "normal"
+  },
+  "ppo": -5.56,
+  "high_low_52w": {
+    "high": 20.515,
+    "low": 12.46,
+    "pct_from_high": -25.81,
+    "pct_from_low": 22.15
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 1,
+    "detail": "Stage 1/transition: 30w EMA turning up but price hasn't crossed above yet"
+  }
+}

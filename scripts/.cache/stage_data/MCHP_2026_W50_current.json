@@ -1,0 +1,38 @@
+{
+  "ticker": "MCHP",
+  "date": "2026-12-07",
+  "price": 57.2,
+  "moving_averages": {
+    "ema_30w": 71.1156,
+    "ema_10w": 64.1505,
+    "ema_20d": 61.6915,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -19.57,
+    "dist_from_10w_pct": -10.83,
+    "slope_30w_pct": -5.02,
+    "slope_10w_pct": -9.11,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 64430260,
+    "ema_60w": 52983691,
+    "ratio_vs_60w": 1.22,
+    "quality": "normal"
+  },
+  "ppo": -19.57,
+  "high_low_52w": {
+    "high": 103.8912,
+    "low": 53.42,
+    "pct_from_high": -44.94,
+    "pct_from_low": 7.08
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

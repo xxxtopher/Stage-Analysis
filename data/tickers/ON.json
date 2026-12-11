@@ -1,0 +1,42 @@
+{
+  "ON": {
+    "ticker": "ON",
+    "date": "2026-12-07",
+    "price": 61.67,
+    "moving_averages": {
+      "ema_30w": 74.8064,
+      "ema_10w": 68.0544,
+      "ema_20d": 66.6679,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -17.56,
+      "dist_from_10w_pct": -9.38,
+      "slope_30w_pct": -4.3,
+      "slope_10w_pct": -7.15,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 46708256,
+      "ema_60w": 49267173,
+      "ratio_vs_60w": 0.95,
+      "quality": "normal"
+    },
+    "ppo": -17.56,
+    "high_low_52w": {
+      "high": 134.92,
+      "low": 53.1,
+      "pct_from_high": -54.29,
+      "pct_from_low": 16.14
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "gap_down"
+    ],
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    }
+  }
+}

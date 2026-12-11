@@ -1,0 +1,42 @@
+{
+  "NEE": {
+    "ticker": "NEE",
+    "date": "2026-12-07",
+    "price": 82.43,
+    "moving_averages": {
+      "ema_30w": 83.4299,
+      "ema_10w": 83.4374,
+      "ema_20d": 84.887,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -1.2,
+      "dist_from_10w_pct": -1.21,
+      "slope_30w_pct": 0.36,
+      "slope_10w_pct": 1.46,
+      "slope_30w_direction": "rising",
+      "slope_10w_direction": "rising"
+    },
+    "volume": {
+      "current_week": 54363269,
+      "ema_60w": 52977807,
+      "ratio_vs_60w": 1.03,
+      "quality": "normal"
+    },
+    "ppo": -1.2,
+    "high_low_52w": {
+      "high": 96.5906,
+      "low": 73.8672,
+      "pct_from_high": -14.66,
+      "pct_from_low": 11.59
+    },
+    "relative_strength": null,
+    "candle_patterns": [
+      "bearish_engulfing"
+    ],
+    "stage": {
+      "current": 1,
+      "detail": "Stage 1/transition: 30w EMA turning up but price hasn't crossed above yet"
+    }
+  }
+}

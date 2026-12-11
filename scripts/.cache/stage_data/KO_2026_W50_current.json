@@ -1,0 +1,38 @@
+{
+  "ticker": "KO",
+  "date": "2026-12-07",
+  "price": 95.18,
+  "moving_averages": {
+    "ema_30w": 88.2067,
+    "ema_10w": 94.1504,
+    "ema_20d": 95.6953,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 7.91,
+    "dist_from_10w_pct": 1.09,
+    "slope_30w_pct": 2.78,
+    "slope_10w_pct": 2.38,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 88940323,
+    "ema_60w": 81484228,
+    "ratio_vs_60w": 1.09,
+    "quality": "normal"
+  },
+  "ppo": 7.91,
+  "high_low_52w": {
+    "high": 100.0045,
+    "low": 65.6237,
+    "pct_from_high": -4.82,
+    "pct_from_low": 45.04
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: strong uptrend, near 52w high"
+  }
+}

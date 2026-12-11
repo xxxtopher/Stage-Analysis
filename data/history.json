@@ -7,5 +7,14 @@
     "stage4": 85,
     "total": 145,
     "spy": null
+  },
+  {
+    "date": "2026-12-11",
+    "stage1": 5,
+    "stage2": 60,
+    "stage3": 8,
+    "stage4": 107,
+    "total": 180,
+    "spy": 703.5
   }
 ]

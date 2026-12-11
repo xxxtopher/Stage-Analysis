@@ -1,0 +1,40 @@
+{
+  "NTAP": {
+    "ticker": "NTAP",
+    "date": "2026-12-07",
+    "price": 172.75,
+    "moving_averages": {
+      "ema_30w": 174.1945,
+      "ema_10w": 181.0442,
+      "ema_20d": 176.1499,
+      "price_above_30w": false,
+      "price_above_10w": false,
+      "price_above_20d": false,
+      "dist_from_30w_pct": -0.83,
+      "dist_from_10w_pct": -4.58,
+      "slope_30w_pct": -0.86,
+      "slope_10w_pct": -7.04,
+      "slope_30w_direction": "falling",
+      "slope_10w_direction": "falling"
+    },
+    "volume": {
+      "current_week": 9007461,
+      "ema_60w": 11425440,
+      "ratio_vs_60w": 0.79,
+      "quality": "normal"
+    },
+    "ppo": -0.83,
+    "high_low_52w": {
+      "high": 240.87,
+      "low": 92.7212,
+      "pct_from_high": -28.28,
+      "pct_from_low": 86.31
+    },
+    "relative_strength": null,
+    "candle_patterns": null,
+    "stage": {
+      "current": 4,
+      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+    }
+  }
+}
