@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 Update data/history.json with today's stage distribution + SPY close.
-Keeps only ONE entry per calendar day (latest overwrites any previous entry for the same day).
+- One entry per calendar day (latest overwrites same-day duplicates)
+- Skips non-trading days (weekends + US market holidays)
 """
 import json
 from pathlib import Path
@@ -16,17 +17,31 @@ DIST_FILE = Path("data/distribution.json")
 HISTORY_FILE = Path("data/history.json")
 
 
-def get_spy_close():
+def get_latest_trading_day_and_spy():
+    """
+    Return (date_str, spy_close) for the most recent US trading day.
+    Returns (None, None) if unavailable.
+    """
     if yf is None:
-        return None
+        return None, None
     try:
         t = yf.Ticker("SPY")
-        hist = t.history(period="5d")
-        if hist is not None and not hist.empty:
-            return round(float(hist["Close"].iloc[-1]), 2)
+        hist = t.history(period="10d")
+        if hist is None or hist.empty:
+            return None, None
+
+        last = hist.iloc[-1]
+        ts = hist.index[-1]
+        try:
+            ts = ts.tz_convert("America/New_York")
+        except Exception:
+            pass
+        date_str = ts.strftime("%Y-%m-%d")
+        spy_close = round(float(last["Close"]), 2)
+        return date_str, spy_close
     except Exception as e:
         print(f"SPY fetch failed: {e}")
-    return None
+        return None, None
 
 
 def main():
@@ -37,11 +52,14 @@ def main():
     with open(DIST_FILE) as f:
         dist = json.load(f)
 
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    spy = get_spy_close()
+    trade_date, spy = get_latest_trading_day_and_spy()
+
+    if trade_date is None:
+        print("Could not determine latest trading day – skipping history update")
+        return
 
     entry = {
-        "date": today,
+        "date": trade_date,
         "stage1": dist.get("stage1", 0),
         "stage2": dist.get("stage2", 0),
         "stage3": dist.get("stage3", 0),
@@ -50,7 +68,6 @@ def main():
         "spy": spy,
     }
 
-    # Load existing history
     history = []
     if HISTORY_FILE.exists():
         try:
@@ -61,18 +78,16 @@ def main():
         except Exception:
             history = []
 
-    # Remove any existing entry for the same day, then append the new one
-    history = [h for h in history if h.get("date") != today]
+    # One entry per trading day only
+    history = [h for h in history if h.get("date") != trade_date]
     history.append(entry)
-
-    # Keep sorted by date
     history.sort(key=lambda x: x.get("date", ""))
 
     HISTORY_FILE.parent.mkdir(parents=True, exist_ok=True)
     with open(HISTORY_FILE, "w") as f:
         json.dump(history, f, indent=2)
 
-    print(f"History updated for {today}: {entry}")
+    print(f"History updated for trading day {trade_date}: {entry}")
     print(f"Total history points: {len(history)}")
 
 
