@@ -1,37 +1,36 @@
 {
   "ticker": "QCOM",
   "date": "2026-12-07",
-  "price": 160.97,
+  "price": 155.65,
   "moving_averages": {
-    "ema_30w": 170.3647,
-    "ema_10w": 167.0647,
-    "ema_20d": 165.0771,
+    "ema_30w": 170.0307,
+    "ema_10w": 166.0975,
+    "ema_20d": 163.049,
     "price_above_30w": false,
     "price_above_10w": false,
     "price_above_20d": false,
-    "dist_from_30w_pct": -5.51,
-    "dist_from_10w_pct": -3.65,
-    "slope_30w_pct": -1.35,
-    "slope_10w_pct": -2.97,
+    "dist_from_30w_pct": -8.46,
+    "dist_from_10w_pct": -6.29,
+    "slope_30w_pct": -1.55,
+    "slope_10w_pct": -3.53,
     "slope_30w_direction": "falling",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 24509489,
-    "ema_60w": 63193801,
-    "ratio_vs_60w": 0.39,
-    "quality": "light"
+    "current_week": 49764486,
+    "ema_60w": 64834696,
+    "ratio_vs_60w": 0.77,
+    "quality": "normal"
   },
-  "ppo": -5.51,
+  "ppo": -8.46,
   "high_low_52w": {
     "high": 256.1395,
     "low": 120.2156,
-    "pct_from_high": -37.16,
-    "pct_from_low": 33.9
+    "pct_from_high": -39.23,
+    "pct_from_low": 29.48
   },
   "relative_strength": null,
   "candle_patterns": [
-    "hammer",
     "gap_down"
   ],
   "stage": {

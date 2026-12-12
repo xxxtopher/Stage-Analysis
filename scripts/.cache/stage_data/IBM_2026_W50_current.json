@@ -1,33 +1,33 @@
 {
   "ticker": "IBM",
   "date": "2026-12-07",
-  "price": 283.59,
+  "price": 275.3,
   "moving_averages": {
-    "ema_30w": 246.4039,
-    "ema_10w": 252.1977,
-    "ema_20d": 255.729,
+    "ema_30w": 245.8752,
+    "ema_10w": 250.6904,
+    "ema_20d": 259.5447,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 15.09,
-    "dist_from_10w_pct": 12.45,
-    "slope_30w_pct": 1.5,
-    "slope_10w_pct": 4.8,
+    "dist_from_30w_pct": 11.97,
+    "dist_from_10w_pct": 9.82,
+    "slope_30w_pct": 1.28,
+    "slope_10w_pct": 4.18,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 22180709,
-    "ema_60w": 30576939,
-    "ratio_vs_60w": 0.73,
-    "quality": "normal"
+    "current_week": 48884654,
+    "ema_60w": 31908953,
+    "ratio_vs_60w": 1.53,
+    "quality": "above_avg"
   },
-  "ppo": 15.09,
+  "ppo": 11.97,
   "high_low_52w": {
     "high": 327.8254,
     "low": 196.4132,
-    "pct_from_high": -13.49,
-    "pct_from_low": 44.38
+    "pct_from_high": -16.02,
+    "pct_from_low": 40.16
   },
   "relative_strength": null,
   "candle_patterns": null,

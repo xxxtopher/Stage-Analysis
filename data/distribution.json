@@ -1,10 +1,10 @@
 {
   "stage1": 5,
-  "stage2": 60,
-  "stage3": 8,
+  "stage2": 59,
+  "stage3": 9,
   "stage4": 107,
   "total": 180,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "universe scan",
   "note": "Counts from individual ticker analyses in data/tickers/"
 }

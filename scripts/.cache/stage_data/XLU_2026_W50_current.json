@@ -1,38 +1,38 @@
 {
   "ticker": "XLU",
   "date": "2026-12-07",
-  "price": 43.72,
+  "price": 41.81,
   "moving_averages": {
-    "ema_30w": 43.1922,
-    "ema_10w": 43.2601,
-    "ema_20d": 43.7184,
-    "price_above_30w": true,
-    "price_above_10w": true,
-    "price_above_20d": true,
-    "dist_from_30w_pct": 1.22,
-    "dist_from_10w_pct": 1.06,
-    "slope_30w_pct": 0.34,
-    "slope_10w_pct": 1.33,
-    "slope_30w_direction": "rising",
+    "ema_30w": 43.071,
+    "ema_10w": 42.9129,
+    "ema_20d": 43.4644,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -2.93,
+    "dist_from_10w_pct": -2.57,
+    "slope_30w_pct": 0.05,
+    "slope_10w_pct": 0.52,
+    "slope_30w_direction": "flat",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 65495621,
-    "ema_60w": 111664953,
-    "ratio_vs_60w": 0.59,
-    "quality": "light"
+    "current_week": 144717720,
+    "ema_60w": 116150682,
+    "ratio_vs_60w": 1.25,
+    "quality": "normal"
   },
-  "ppo": 1.22,
+  "ppo": -2.93,
   "high_low_52w": {
     "high": 47.0612,
     "low": 39.03,
-    "pct_from_high": -7.1,
-    "pct_from_low": 12.02
+    "pct_from_high": -11.16,
+    "pct_from_low": 7.12
   },
   "relative_strength": null,
   "candle_patterns": null,
   "stage": {
-    "current": 2,
-    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+    "current": 3,
+    "detail": "Stage 3 top: price slipped below flat 30w EMA, watching for breakdown"
   }
 }

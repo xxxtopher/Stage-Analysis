@@ -1,38 +1,40 @@
 {
   "ticker": "AVGO",
   "date": "2026-12-07",
-  "price": 316.37,
+  "price": 350.8,
   "moving_averages": {
-    "ema_30w": 345.9566,
-    "ema_10w": 325.1102,
-    "ema_20d": 324.6599,
-    "price_above_30w": false,
-    "price_above_10w": false,
-    "price_above_20d": false,
-    "dist_from_30w_pct": -8.55,
-    "dist_from_10w_pct": -2.69,
-    "slope_30w_pct": -2.84,
-    "slope_10w_pct": -4.2,
+    "ema_30w": 348.1943,
+    "ema_10w": 331.3702,
+    "ema_20d": 326.9771,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 0.75,
+    "dist_from_10w_pct": 5.86,
+    "slope_30w_pct": -2.22,
+    "slope_10w_pct": -2.35,
     "slope_30w_direction": "falling",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 80751460,
-    "ema_60w": 120304032,
-    "ratio_vs_60w": 0.67,
-    "quality": "light"
+    "current_week": 258970513,
+    "ema_60w": 128847281,
+    "ratio_vs_60w": 2.01,
+    "quality": "strong"
   },
-  "ppo": -8.55,
+  "ppo": 0.75,
   "high_low_52w": {
     "high": 493.3195,
     "low": 278.0,
-    "pct_from_high": -35.87,
-    "pct_from_low": 13.8
+    "pct_from_high": -28.89,
+    "pct_from_low": 26.19
   },
   "relative_strength": null,
-  "candle_patterns": null,
+  "candle_patterns": [
+    "bullish_engulfing"
+  ],
   "stage": {
-    "current": 4,
-    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+    "current": 3,
+    "detail": "Stage 3/transition: price above 30w EMA but slope still declining (potential Stage 1\u21922)"
   }
 }

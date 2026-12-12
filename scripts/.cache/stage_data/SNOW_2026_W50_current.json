@@ -1,40 +1,38 @@
 {
   "ticker": "SNOW",
   "date": "2026-12-07",
-  "price": 292.24,
+  "price": 265.0,
   "moving_averages": {
-    "ema_30w": 282.3132,
-    "ema_10w": 294.3893,
-    "ema_20d": 288.9433,
-    "price_above_30w": true,
+    "ema_30w": 280.5663,
+    "ema_10w": 289.4366,
+    "ema_20d": 285.8398,
+    "price_above_30w": false,
     "price_above_10w": false,
-    "price_above_20d": true,
-    "dist_from_30w_pct": 3.52,
-    "dist_from_10w_pct": -0.73,
-    "slope_30w_pct": -0.23,
-    "slope_10w_pct": -4.84,
-    "slope_30w_direction": "flat",
+    "price_above_20d": false,
+    "dist_from_30w_pct": -5.55,
+    "dist_from_10w_pct": -8.44,
+    "slope_30w_pct": -0.85,
+    "slope_10w_pct": -6.44,
+    "slope_30w_direction": "falling",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 14326697,
-    "ema_60w": 27078137,
-    "ratio_vs_60w": 0.53,
-    "quality": "light"
+    "current_week": 66491077,
+    "ema_60w": 29324124,
+    "ratio_vs_60w": 2.27,
+    "quality": "strong"
   },
-  "ppo": 3.52,
+  "ppo": -5.55,
   "high_low_52w": {
     "high": 384.56,
     "low": 118.3,
-    "pct_from_high": -24.01,
-    "pct_from_low": 147.03
+    "pct_from_high": -31.09,
+    "pct_from_low": 124.01
   },
   "relative_strength": null,
-  "candle_patterns": [
-    "doji"
-  ],
+  "candle_patterns": null,
   "stage": {
-    "current": 3,
-    "detail": "Stage 3 top: price broke below 10w EMA, 30w EMA flattening"
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
   }
 }

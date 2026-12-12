@@ -1,33 +1,33 @@
 {
   "ticker": "PANW",
   "date": "2026-12-07",
-  "price": 455.87,
+  "price": 439.82,
   "moving_averages": {
-    "ema_30w": 340.8362,
-    "ema_10w": 388.4367,
-    "ema_20d": 401.2855,
+    "ema_30w": 339.8054,
+    "ema_10w": 385.5185,
+    "ema_20d": 408.2156,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 33.75,
-    "dist_from_10w_pct": 17.36,
-    "slope_30w_pct": 6.79,
-    "slope_10w_pct": 10.65,
+    "dist_from_30w_pct": 29.43,
+    "dist_from_10w_pct": 14.09,
+    "slope_30w_pct": 6.47,
+    "slope_10w_pct": 9.82,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 27375461,
-    "ema_60w": 34849840,
-    "ratio_vs_60w": 0.79,
-    "quality": "normal"
+    "current_week": 50638920,
+    "ema_60w": 36162378,
+    "ratio_vs_60w": 1.4,
+    "quality": "above_avg"
   },
-  "ppo": 33.75,
+  "ppo": 29.43,
   "high_low_52w": {
     "high": 481.24,
     "low": 139.57,
-    "pct_from_high": -5.27,
-    "pct_from_low": 226.62
+    "pct_from_high": -8.61,
+    "pct_from_low": 215.13
   },
   "relative_strength": null,
   "candle_patterns": null,
