@@ -1,0 +1,38 @@
+{
+  "ticker": "RKLB",
+  "date": "2026-12-14",
+  "price": 60.02,
+  "moving_averages": {
+    "ema_30w": 65.7657,
+    "ema_10w": 57.2943,
+    "ema_20d": 56.1518,
+    "price_above_30w": false,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -8.74,
+    "dist_from_10w_pct": 4.76,
+    "slope_30w_pct": -4.39,
+    "slope_10w_pct": -2.01,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 21443523,
+    "ema_60w": 97628250,
+    "ratio_vs_60w": 0.22,
+    "quality": "light"
+  },
+  "ppo": -8.74,
+  "high_low_52w": {
+    "high": 151.0,
+    "low": 42.12,
+    "pct_from_high": -60.25,
+    "pct_from_low": 42.5
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

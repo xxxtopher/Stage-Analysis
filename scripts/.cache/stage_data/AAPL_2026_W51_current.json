@@ -1,0 +1,38 @@
+{
+  "ticker": "AAPL",
+  "date": "2026-12-14",
+  "price": 328.955,
+  "moving_averages": {
+    "ema_30w": 324.7902,
+    "ema_10w": 340.6172,
+    "ema_20d": 345.2035,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 1.28,
+    "dist_from_10w_pct": -3.42,
+    "slope_30w_pct": 1.67,
+    "slope_10w_pct": 0.01,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "flat"
+  },
+  "volume": {
+    "current_week": 56185943,
+    "ema_60w": 224761968,
+    "ratio_vs_60w": 0.25,
+    "quality": "light"
+  },
+  "ppo": 1.28,
+  "high_low_52w": {
+    "high": 360.83,
+    "low": 242.5749,
+    "pct_from_high": -8.83,
+    "pct_from_low": 35.61
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

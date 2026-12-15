@@ -1,0 +1,38 @@
+{
+  "ticker": "JNJ",
+  "date": "2026-12-14",
+  "price": 254.96,
+  "moving_averages": {
+    "ema_30w": 256.9355,
+    "ema_10w": 265.2266,
+    "ema_20d": 265.7233,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -0.77,
+    "dist_from_10w_pct": -3.87,
+    "slope_30w_pct": 0.81,
+    "slope_10w_pct": -1.22,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 10089850,
+    "ema_60w": 37367011,
+    "ratio_vs_60w": 0.27,
+    "quality": "light"
+  },
+  "ppo": -0.77,
+  "high_low_52w": {
+    "high": 288.8098,
+    "low": 196.7485,
+    "pct_from_high": -11.72,
+    "pct_from_low": 29.59
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 1,
+    "detail": "Stage 1/transition: 30w EMA turning up but price hasn't crossed above yet"
+  }
+}

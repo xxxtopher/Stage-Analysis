@@ -1,0 +1,38 @@
+{
+  "ticker": "XLV",
+  "date": "2026-12-14",
+  "price": 176.46,
+  "moving_averages": {
+    "ema_30w": 170.6161,
+    "ema_10w": 179.3634,
+    "ema_20d": 181.7745,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 3.43,
+    "dist_from_10w_pct": -1.62,
+    "slope_30w_pct": 1.92,
+    "slope_10w_pct": 0.88,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 17411093,
+    "ema_60w": 51231108,
+    "ratio_vs_60w": 0.34,
+    "quality": "light"
+  },
+  "ppo": 3.43,
+  "high_low_52w": {
+    "high": 192.32,
+    "low": 140.8077,
+    "pct_from_high": -8.25,
+    "pct_from_low": 25.32
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

@@ -1,34 +1,34 @@
 {
   "ORCL": {
     "ticker": "ORCL",
-    "date": "2026-12-07",
-    "price": 97.18,
+    "date": "2026-12-14",
+    "price": 106.74,
     "moving_averages": {
-      "ema_30w": 136.827,
-      "ema_10w": 114.5328,
-      "ema_20d": 106.3673,
+      "ema_30w": 134.8859,
+      "ema_10w": 113.1159,
+      "ema_20d": 105.7335,
       "price_above_30w": false,
       "price_above_10w": false,
-      "price_above_20d": false,
-      "dist_from_30w_pct": -28.98,
-      "dist_from_10w_pct": -15.15,
-      "slope_30w_pct": -7.49,
-      "slope_10w_pct": -13.36,
+      "price_above_20d": true,
+      "dist_from_30w_pct": -20.87,
+      "dist_from_10w_pct": -5.64,
+      "slope_30w_pct": -6.91,
+      "slope_10w_pct": -10.62,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 194656320,
-      "ema_60w": 143316973,
-      "ratio_vs_60w": 1.36,
-      "quality": "above_avg"
+      "current_week": 112685414,
+      "ema_60w": 141072151,
+      "ratio_vs_60w": 0.8,
+      "quality": "normal"
     },
-    "ppo": -28.98,
+    "ppo": -20.87,
     "high_low_52w": {
       "high": 248.4635,
       "low": 92.27,
-      "pct_from_high": -60.89,
-      "pct_from_low": 5.32
+      "pct_from_high": -57.04,
+      "pct_from_low": 15.68
     },
     "relative_strength": null,
     "candle_patterns": null,

@@ -1,0 +1,38 @@
+{
+  "ticker": "XLP",
+  "date": "2026-12-14",
+  "price": 88.7,
+  "moving_averages": {
+    "ema_30w": 86.4627,
+    "ema_10w": 89.343,
+    "ema_20d": 90.5763,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 2.59,
+    "dist_from_10w_pct": -0.72,
+    "slope_30w_pct": 1.52,
+    "slope_10w_pct": 1.53,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 16680970,
+    "ema_60w": 69078295,
+    "ratio_vs_60w": 0.24,
+    "quality": "light"
+  },
+  "ppo": 2.59,
+  "high_low_52w": {
+    "high": 93.75,
+    "low": 75.0638,
+    "pct_from_high": -5.39,
+    "pct_from_low": 18.17
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

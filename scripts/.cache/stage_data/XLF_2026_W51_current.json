@@ -1,0 +1,38 @@
+{
+  "ticker": "XLF",
+  "date": "2026-12-14",
+  "price": 53.03,
+  "moving_averages": {
+    "ema_30w": 55.1087,
+    "ema_10w": 55.4447,
+    "ema_20d": 55.6957,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -3.77,
+    "dist_from_10w_pct": -4.36,
+    "slope_30w_pct": 0.0,
+    "slope_10w_pct": -1.25,
+    "slope_30w_direction": "flat",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 63183243,
+    "ema_60w": 182785467,
+    "ratio_vs_60w": 0.35,
+    "quality": "light"
+  },
+  "ppo": -3.77,
+  "high_low_52w": {
+    "high": 60.04,
+    "low": 47.3361,
+    "pct_from_high": -11.68,
+    "pct_from_low": 12.03
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 3,
+    "detail": "Stage 3 top: price slipped below flat 30w EMA, watching for breakdown"
+  }
+}

@@ -1,34 +1,34 @@
 {
   "MSFT": {
     "ticker": "MSFT",
-    "date": "2026-12-07",
-    "price": 439.91,
+    "date": "2026-12-14",
+    "price": 427.798,
     "moving_averages": {
-      "ema_30w": 474.6716,
-      "ema_10w": 485.6235,
-      "ema_20d": 477.7258,
+      "ema_30w": 471.6475,
+      "ema_10w": 475.1098,
+      "ema_20d": 468.6996,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": false,
-      "dist_from_30w_pct": -7.32,
-      "dist_from_10w_pct": -9.41,
-      "slope_30w_pct": -0.6,
-      "slope_10w_pct": -5.57,
+      "dist_from_30w_pct": -9.3,
+      "dist_from_10w_pct": -9.96,
+      "slope_30w_pct": -1.32,
+      "slope_10w_pct": -6.63,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 154716737,
-      "ema_60w": 141339362,
-      "ratio_vs_60w": 1.09,
-      "quality": "normal"
+      "current_week": 33433225,
+      "ema_60w": 136359818,
+      "ratio_vs_60w": 0.25,
+      "quality": "light"
     },
-    "ppo": -7.32,
+    "ppo": -9.3,
     "high_low_52w": {
       "high": 558.072,
       "low": 347.8719,
-      "pct_from_high": -21.17,
-      "pct_from_low": 26.46
+      "pct_from_high": -23.34,
+      "pct_from_low": 22.98
     },
     "relative_strength": null,
     "candle_patterns": null,

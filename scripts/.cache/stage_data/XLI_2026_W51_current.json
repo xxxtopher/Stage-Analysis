@@ -1,0 +1,38 @@
+{
+  "ticker": "XLI",
+  "date": "2026-12-14",
+  "price": 161.27,
+  "moving_averages": {
+    "ema_30w": 168.7827,
+    "ema_10w": 165.5563,
+    "ema_20d": 165.5838,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -4.45,
+    "dist_from_10w_pct": -2.59,
+    "slope_30w_pct": -0.67,
+    "slope_10w_pct": -0.62,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 10513659,
+    "ema_60w": 42014513,
+    "ratio_vs_60w": 0.25,
+    "quality": "light"
+  },
+  "ppo": -4.45,
+  "high_low_52w": {
+    "high": 187.6856,
+    "low": 153.7532,
+    "pct_from_high": -14.07,
+    "pct_from_low": 4.89
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+  }
+}
