@@ -28,11 +28,11 @@
   },
   {
     "date": "2026-12-15",
-    "stage1": 7,
-    "stage2": 60,
-    "stage3": 6,
+    "stage1": 6,
+    "stage2": 59,
+    "stage3": 8,
     "stage4": 107,
     "total": 180,
-    "spy": 693.72
+    "spy": NaN
   }
 ]

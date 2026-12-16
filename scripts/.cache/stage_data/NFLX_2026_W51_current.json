@@ -1,33 +1,33 @@
 {
   "ticker": "NFLX",
   "date": "2026-12-14",
-  "price": 58.17,
+  "price": 58.57,
   "moving_averages": {
-    "ema_30w": 71.0374,
-    "ema_10w": 62.2794,
-    "ema_20d": 60.2654,
+    "ema_30w": 71.0633,
+    "ema_10w": 62.3521,
+    "ema_20d": 60.4864,
     "price_above_30w": false,
     "price_above_10w": false,
     "price_above_20d": false,
-    "dist_from_30w_pct": -18.11,
-    "dist_from_10w_pct": -6.6,
-    "slope_30w_pct": -4.65,
-    "slope_10w_pct": -4.98,
+    "dist_from_30w_pct": -17.58,
+    "dist_from_10w_pct": -6.07,
+    "slope_30w_pct": -4.62,
+    "slope_10w_pct": -4.87,
     "slope_30w_direction": "falling",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 56611043,
-    "ema_60w": 189764298,
-    "ratio_vs_60w": 0.3,
+    "current_week": 87962969,
+    "ema_60w": 189708895,
+    "ratio_vs_60w": 0.46,
     "quality": "light"
   },
-  "ppo": -18.11,
+  "ppo": -17.58,
   "high_low_52w": {
     "high": 108.95,
     "low": 56.56,
-    "pct_from_high": -46.61,
-    "pct_from_low": 2.85
+    "pct_from_high": -46.24,
+    "pct_from_low": 3.55
   },
   "relative_strength": null,
   "candle_patterns": null,

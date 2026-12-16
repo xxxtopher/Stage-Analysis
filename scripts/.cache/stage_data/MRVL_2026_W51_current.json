@@ -1,38 +1,36 @@
 {
   "ticker": "MRVL",
   "date": "2026-12-14",
-  "price": 151.79,
+  "price": 149.16,
   "moving_averages": {
-    "ema_30w": 185.3276,
-    "ema_10w": 167.3903,
-    "ema_20d": 152.5234,
+    "ema_30w": 185.158,
+    "ema_10w": 166.9121,
+    "ema_20d": 152.6005,
     "price_above_30w": false,
     "price_above_10w": false,
     "price_above_20d": false,
-    "dist_from_30w_pct": -18.1,
-    "dist_from_10w_pct": -9.32,
-    "slope_30w_pct": -5.72,
-    "slope_10w_pct": -11.92,
+    "dist_from_30w_pct": -19.44,
+    "dist_from_10w_pct": -10.64,
+    "slope_30w_pct": -5.81,
+    "slope_10w_pct": -12.17,
     "slope_30w_direction": "falling",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 27050949,
-    "ema_60w": 124023960,
-    "ratio_vs_60w": 0.22,
+    "current_week": 41068834,
+    "ema_60w": 124237856,
+    "ratio_vs_60w": 0.33,
     "quality": "light"
   },
-  "ppo": -18.1,
+  "ppo": -19.44,
   "high_low_52w": {
     "high": 329.7266,
     "low": 70.6218,
-    "pct_from_high": -53.96,
-    "pct_from_low": 114.93
+    "pct_from_high": -54.76,
+    "pct_from_low": 111.21
   },
   "relative_strength": null,
-  "candle_patterns": [
-    "doji"
-  ],
+  "candle_patterns": null,
   "stage": {
     "current": 4,
     "detail": "Stage 4 decline: extended, price >30% from 52w high"
