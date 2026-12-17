@@ -2,11 +2,11 @@
   "MSFT": {
     "ticker": "MSFT",
     "date": "2026-12-14",
-    "price": 422.28,
+    "price": 422.29,
     "moving_averages": {
-      "ema_30w": 471.2915,
-      "ema_10w": 474.1065,
-      "ema_20d": 473.008,
+      "ema_30w": 471.2921,
+      "ema_10w": 474.1083,
+      "ema_20d": 468.1767,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": false,
@@ -18,9 +18,9 @@
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 57662385,
-      "ema_60w": 136550232,
-      "ratio_vs_60w": 0.42,
+      "current_week": 89103229,
+      "ema_60w": 136880736,
+      "ratio_vs_60w": 0.65,
       "quality": "light"
     },
     "ppo": -10.4,

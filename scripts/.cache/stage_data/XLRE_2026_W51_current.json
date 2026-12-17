@@ -1,33 +1,33 @@
 {
   "ticker": "XLRE",
   "date": "2026-12-14",
-  "price": 43.51,
+  "price": 43.76,
   "moving_averages": {
-    "ema_30w": 43.1903,
-    "ema_10w": 43.477,
-    "ema_20d": 43.7189,
+    "ema_30w": 43.2065,
+    "ema_10w": 43.5225,
+    "ema_20d": 43.699,
     "price_above_30w": true,
     "price_above_10w": true,
-    "price_above_20d": false,
-    "dist_from_30w_pct": 0.74,
-    "dist_from_10w_pct": 0.08,
-    "slope_30w_pct": 0.49,
-    "slope_10w_pct": 1.0,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 1.28,
+    "dist_from_10w_pct": 0.55,
+    "slope_30w_pct": 0.52,
+    "slope_10w_pct": 1.11,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 13336877,
-    "ema_60w": 31625286,
-    "ratio_vs_60w": 0.42,
+    "current_week": 20093940,
+    "ema_60w": 31614627,
+    "ratio_vs_60w": 0.64,
     "quality": "light"
   },
-  "ppo": 0.74,
+  "ppo": 1.28,
   "high_low_52w": {
     "high": 46.0672,
     "low": 38.7905,
-    "pct_from_high": -5.55,
-    "pct_from_low": 12.17
+    "pct_from_high": -5.01,
+    "pct_from_low": 12.81
   },
   "relative_strength": null,
   "candle_patterns": null,
