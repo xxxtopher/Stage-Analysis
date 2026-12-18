@@ -2,36 +2,38 @@
   "NVDA": {
     "ticker": "NVDA",
     "date": "2026-12-14",
-    "price": 123.28,
+    "price": 137.77,
     "moving_averages": {
-      "ema_30w": 184.5412,
-      "ema_10w": 157.5513,
-      "ema_20d": 143.2032,
+      "ema_30w": 185.476,
+      "ema_10w": 160.1858,
+      "ema_20d": 141.3058,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": false,
-      "dist_from_30w_pct": -33.2,
-      "dist_from_10w_pct": -21.75,
-      "slope_30w_pct": -7.7,
-      "slope_10w_pct": -16.26,
+      "dist_from_30w_pct": -25.72,
+      "dist_from_10w_pct": -13.99,
+      "slope_30w_pct": -7.23,
+      "slope_10w_pct": -14.86,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 822138755,
-      "ema_60w": 876050193,
-      "ratio_vs_60w": 0.94,
-      "quality": "normal"
+      "current_week": 1212108745,
+      "ema_60w": 881374128,
+      "ratio_vs_60w": 1.38,
+      "quality": "above_avg"
     },
-    "ppo": -33.2,
+    "ppo": -25.72,
     "high_low_52w": {
       "high": 242.9816,
       "low": 118.25,
-      "pct_from_high": -49.26,
-      "pct_from_low": 4.25
+      "pct_from_high": -43.3,
+      "pct_from_low": 16.51
     },
     "relative_strength": null,
-    "candle_patterns": null,
+    "candle_patterns": [
+      "bullish_engulfing"
+    ],
     "stage": {
       "current": 4,
       "detail": "Stage 4 decline: extended, price >30% from 52w high"

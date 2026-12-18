@@ -1,33 +1,33 @@
 {
   "ticker": "JNJ",
   "date": "2026-12-14",
-  "price": 253.5,
+  "price": 252.92,
   "moving_averages": {
-    "ema_30w": 256.8413,
-    "ema_10w": 264.9612,
-    "ema_20d": 265.7909,
+    "ema_30w": 256.8038,
+    "ema_10w": 264.8557,
+    "ema_20d": 264.6203,
     "price_above_30w": false,
     "price_above_10w": false,
     "price_above_20d": false,
-    "dist_from_30w_pct": -1.3,
-    "dist_from_10w_pct": -4.33,
-    "slope_30w_pct": 0.78,
-    "slope_10w_pct": -1.32,
+    "dist_from_30w_pct": -1.51,
+    "dist_from_10w_pct": -4.51,
+    "slope_30w_pct": 0.76,
+    "slope_10w_pct": -1.36,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 27725903,
-    "ema_60w": 37370487,
-    "ratio_vs_60w": 0.74,
+    "current_week": 36087471,
+    "ema_60w": 37324953,
+    "ratio_vs_60w": 0.97,
     "quality": "normal"
   },
-  "ppo": -1.3,
+  "ppo": -1.51,
   "high_low_52w": {
     "high": 288.8098,
     "low": 196.7485,
-    "pct_from_high": -12.23,
-    "pct_from_low": 28.84
+    "pct_from_high": -12.43,
+    "pct_from_low": 28.55
   },
   "relative_strength": null,
   "candle_patterns": null,

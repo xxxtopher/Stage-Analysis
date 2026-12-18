@@ -2,36 +2,38 @@
   "QCOM": {
     "ticker": "QCOM",
     "date": "2026-12-14",
-    "price": 157.21,
+    "price": 168.01,
     "moving_averages": {
-      "ema_30w": 169.2036,
-      "ema_10w": 164.4816,
-      "ema_20d": 160.1568,
+      "ema_30w": 169.9003,
+      "ema_10w": 166.4452,
+      "ema_20d": 159.8762,
       "price_above_30w": false,
-      "price_above_10w": false,
-      "price_above_20d": false,
-      "dist_from_30w_pct": -7.09,
-      "dist_from_10w_pct": -4.42,
-      "slope_30w_pct": -1.16,
-      "slope_10w_pct": -2.08,
+      "price_above_10w": true,
+      "price_above_20d": true,
+      "dist_from_30w_pct": -1.11,
+      "dist_from_10w_pct": 0.94,
+      "slope_30w_pct": -0.75,
+      "slope_10w_pct": -0.91,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 31381501,
-      "ema_60w": 62726487,
-      "ratio_vs_60w": 0.5,
-      "quality": "light"
+      "current_week": 45009554,
+      "ema_60w": 62916931,
+      "ratio_vs_60w": 0.72,
+      "quality": "normal"
     },
-    "ppo": -7.09,
+    "ppo": -1.11,
     "high_low_52w": {
-      "high": 256.1394,
+      "high": 256.1395,
       "low": 120.2156,
-      "pct_from_high": -38.62,
-      "pct_from_low": 30.77
+      "pct_from_high": -34.41,
+      "pct_from_low": 39.76
     },
     "relative_strength": null,
-    "candle_patterns": null,
+    "candle_patterns": [
+      "bullish_engulfing"
+    ],
     "stage": {
       "current": 4,
       "detail": "Stage 4 decline: extended, price >30% from 52w high"

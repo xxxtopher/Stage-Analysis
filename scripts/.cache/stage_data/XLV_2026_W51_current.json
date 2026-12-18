@@ -1,36 +1,38 @@
 {
   "ticker": "XLV",
   "date": "2026-12-14",
-  "price": 176.34,
+  "price": 177.8,
   "moving_averages": {
-    "ema_30w": 170.6084,
-    "ema_10w": 179.3416,
-    "ema_20d": 181.7202,
+    "ema_30w": 170.7025,
+    "ema_10w": 179.607,
+    "ema_20d": 181.2078,
     "price_above_30w": true,
     "price_above_10w": false,
     "price_above_20d": false,
-    "dist_from_30w_pct": 3.36,
-    "dist_from_10w_pct": -1.67,
-    "slope_30w_pct": 1.92,
-    "slope_10w_pct": 0.87,
+    "dist_from_30w_pct": 4.16,
+    "dist_from_10w_pct": -1.01,
+    "slope_30w_pct": 1.97,
+    "slope_10w_pct": 1.02,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 41050460,
-    "ema_60w": 51233488,
-    "ratio_vs_60w": 0.8,
+    "current_week": 52395153,
+    "ema_60w": 51301879,
+    "ratio_vs_60w": 1.02,
     "quality": "normal"
   },
-  "ppo": 3.36,
+  "ppo": 4.16,
   "high_low_52w": {
     "high": 192.32,
     "low": 140.8077,
-    "pct_from_high": -8.31,
-    "pct_from_low": 25.23
+    "pct_from_high": -7.55,
+    "pct_from_low": 26.27
   },
   "relative_strength": null,
-  "candle_patterns": null,
+  "candle_patterns": [
+    "hammer"
+  ],
   "stage": {
     "current": 2,
     "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"

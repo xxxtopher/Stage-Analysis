@@ -2,36 +2,38 @@
   "INTC": {
     "ticker": "INTC",
     "date": "2026-12-14",
-    "price": 53.65,
+    "price": 58.59,
     "moving_averages": {
-      "ema_30w": 78.5343,
-      "ema_10w": 65.105,
-      "ema_20d": 57.7418,
+      "ema_30w": 78.853,
+      "ema_10w": 66.0032,
+      "ema_20d": 57.3521,
       "price_above_30w": false,
       "price_above_10w": false,
-      "price_above_20d": false,
-      "dist_from_30w_pct": -31.69,
-      "dist_from_10w_pct": -17.59,
-      "slope_30w_pct": -8.09,
-      "slope_10w_pct": -15.15,
+      "price_above_20d": true,
+      "dist_from_30w_pct": -25.7,
+      "dist_from_10w_pct": -11.23,
+      "slope_30w_pct": -7.72,
+      "slope_10w_pct": -13.98,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 284058575,
-      "ema_60w": 535427292,
-      "ratio_vs_60w": 0.53,
-      "quality": "light"
+      "current_week": 399206397,
+      "ema_60w": 537601431,
+      "ratio_vs_60w": 0.74,
+      "quality": "normal"
     },
-    "ppo": -31.69,
+    "ppo": -25.7,
     "high_low_52w": {
       "high": 142.35,
       "low": 34.95,
-      "pct_from_high": -62.31,
-      "pct_from_low": 53.51
+      "pct_from_high": -58.84,
+      "pct_from_low": 67.64
     },
     "relative_strength": null,
-    "candle_patterns": null,
+    "candle_patterns": [
+      "bullish_engulfing"
+    ],
     "stage": {
       "current": 4,
       "detail": "Stage 4 decline: extended, price >30% from 52w high"
