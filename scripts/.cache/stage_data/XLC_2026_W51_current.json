@@ -1,39 +1,36 @@
 {
   "ticker": "XLC",
   "date": "2026-12-14",
-  "price": 111.12,
+  "price": 113.99,
   "moving_averages": {
-    "ema_30w": 109.2976,
-    "ema_10w": 108.2145,
-    "ema_20d": 108.4763,
+    "ema_30w": 109.4865,
+    "ema_10w": 108.7363,
+    "ema_20d": 108.7281,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 1.67,
-    "dist_from_10w_pct": 2.68,
-    "slope_30w_pct": 0.06,
-    "slope_10w_pct": 1.77,
+    "dist_from_30w_pct": 4.11,
+    "dist_from_10w_pct": 4.83,
+    "slope_30w_pct": 0.23,
+    "slope_10w_pct": 2.26,
     "slope_30w_direction": "flat",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 25902716,
-    "ema_60w": 29557440,
-    "ratio_vs_60w": 0.88,
+    "current_week": 32276169,
+    "ema_60w": 30272773,
+    "ratio_vs_60w": 1.07,
     "quality": "normal"
   },
-  "ppo": 1.67,
+  "ppo": 4.11,
   "high_low_52w": {
     "high": 119.3173,
     "low": 99.325,
-    "pct_from_high": -6.87,
-    "pct_from_low": 11.88
+    "pct_from_high": -4.46,
+    "pct_from_low": 14.76
   },
   "relative_strength": null,
-  "candle_patterns": [
-    "doji",
-    "hammer"
-  ],
+  "candle_patterns": null,
   "stage": {
     "current": 3,
     "detail": "Stage 3 top: 30w EMA losing slope, watch for rollover"

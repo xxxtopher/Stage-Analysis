@@ -2,39 +2,39 @@
   "SNOW": {
     "ticker": "SNOW",
     "date": "2026-12-14",
-    "price": 285.05,
+    "price": 294.88,
     "moving_averages": {
-      "ema_30w": 280.8556,
-      "ema_10w": 288.639,
-      "ema_20d": 284.4233,
+      "ema_30w": 281.494,
+      "ema_10w": 290.4263,
+      "ema_20d": 284.483,
       "price_above_30w": true,
-      "price_above_10w": false,
+      "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 1.49,
-      "dist_from_10w_pct": -1.24,
-      "slope_30w_pct": -0.11,
-      "slope_10w_pct": -3.61,
+      "dist_from_30w_pct": 4.76,
+      "dist_from_10w_pct": 1.53,
+      "slope_30w_pct": 0.12,
+      "slope_10w_pct": -3.01,
       "slope_30w_direction": "flat",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 21522947,
-      "ema_60w": 27561212,
-      "ratio_vs_60w": 0.78,
+      "current_week": 27591148,
+      "ema_60w": 28218400,
+      "ratio_vs_60w": 0.98,
       "quality": "normal"
     },
-    "ppo": 1.49,
+    "ppo": 4.76,
     "high_low_52w": {
       "high": 384.56,
       "low": 118.3,
-      "pct_from_high": -25.88,
-      "pct_from_low": 140.96
+      "pct_from_high": -23.32,
+      "pct_from_low": 149.26
     },
     "relative_strength": null,
     "candle_patterns": null,
     "stage": {
       "current": 3,
-      "detail": "Stage 3 top: price broke below 10w EMA, 30w EMA flattening"
+      "detail": "Stage 3 top: 30w EMA flattening, momentum waning"
     }
   }
 }
