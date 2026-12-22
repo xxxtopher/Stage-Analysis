@@ -1,0 +1,40 @@
+{
+  "ticker": "WMT",
+  "date": "2026-12-21",
+  "price": 121.66,
+  "moving_averages": {
+    "ema_30w": 118.6758,
+    "ema_10w": 122.7451,
+    "ema_20d": 123.8475,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 2.51,
+    "dist_from_10w_pct": -0.88,
+    "slope_30w_pct": 1.23,
+    "slope_10w_pct": 0.38,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 19210600,
+    "ema_60w": 107673517,
+    "ratio_vs_60w": 0.18,
+    "quality": "light"
+  },
+  "ppo": 2.51,
+  "high_low_52w": {
+    "high": 134.5689,
+    "low": 101.9467,
+    "pct_from_high": -9.59,
+    "pct_from_low": 19.34
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "doji"
+  ],
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
+  }
+}

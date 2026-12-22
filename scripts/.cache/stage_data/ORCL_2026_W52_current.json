@@ -1,0 +1,38 @@
+{
+  "ticker": "ORCL",
+  "date": "2026-12-21",
+  "price": 120.98,
+  "moving_averages": {
+    "ema_30w": 134.8431,
+    "ema_10w": 116.5868,
+    "ema_20d": 110.1399,
+    "price_above_30w": false,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -10.28,
+    "dist_from_10w_pct": 3.77,
+    "slope_30w_pct": -5.37,
+    "slope_10w_pct": -5.23,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 27067300,
+    "ema_60w": 146187924,
+    "ratio_vs_60w": 0.19,
+    "quality": "light"
+  },
+  "ppo": -10.28,
+  "high_low_52w": {
+    "high": 248.4635,
+    "low": 92.27,
+    "pct_from_high": -51.31,
+    "pct_from_low": 31.12
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

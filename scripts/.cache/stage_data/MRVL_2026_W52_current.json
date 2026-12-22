@@ -1,0 +1,40 @@
+{
+  "ticker": "MRVL",
+  "date": "2026-12-21",
+  "price": 174.9,
+  "moving_averages": {
+    "ema_30w": 186.0669,
+    "ema_10w": 172.2381,
+    "ema_20d": 158.792,
+    "price_above_30w": false,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -6.0,
+    "dist_from_10w_pct": 1.55,
+    "slope_30w_pct": -3.57,
+    "slope_10w_pct": -4.86,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 16113600,
+    "ema_60w": 123788529,
+    "ratio_vs_60w": 0.13,
+    "quality": "light"
+  },
+  "ppo": -6.0,
+  "high_low_52w": {
+    "high": 329.7266,
+    "low": 70.6218,
+    "pct_from_high": -46.96,
+    "pct_from_low": 147.66
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "doji"
+  ],
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: extended, price >30% from 52w high"
+  }
+}

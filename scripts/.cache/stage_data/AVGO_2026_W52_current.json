@@ -1,0 +1,38 @@
+{
+  "ticker": "AVGO",
+  "date": "2026-12-21",
+  "price": 399.79,
+  "moving_averages": {
+    "ema_30w": 353.5136,
+    "ema_10w": 352.1726,
+    "ema_20d": 348.763,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 13.09,
+    "dist_from_10w_pct": 13.52,
+    "slope_30w_pct": 1.15,
+    "slope_10w_pct": 7.16,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 28925500,
+    "ema_60w": 127131273,
+    "ratio_vs_60w": 0.23,
+    "quality": "light"
+  },
+  "ppo": 13.09,
+  "high_low_52w": {
+    "high": 492.4112,
+    "low": 277.4882,
+    "pct_from_high": -18.81,
+    "pct_from_low": 44.07
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}

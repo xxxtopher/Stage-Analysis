@@ -1,0 +1,38 @@
+{
+  "ticker": "XOM",
+  "date": "2026-12-21",
+  "price": 155.9,
+  "moving_averages": {
+    "ema_30w": 157.6781,
+    "ema_10w": 160.5378,
+    "ema_20d": 157.2187,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -1.13,
+    "dist_from_10w_pct": -2.89,
+    "slope_30w_pct": -0.3,
+    "slope_10w_pct": -3.45,
+    "slope_30w_direction": "falling",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 13446700,
+    "ema_60w": 74831997,
+    "ratio_vs_60w": 0.18,
+    "quality": "light"
+  },
+  "ppo": -1.13,
+  "high_low_52w": {
+    "high": 187.3177,
+    "low": 115.2168,
+    "pct_from_high": -16.77,
+    "pct_from_low": 35.31
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 4,
+    "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+  }
+}

@@ -1,37 +1,39 @@
 {
   "AMZN": {
     "ticker": "AMZN",
-    "date": "2026-12-14",
-    "price": 264.38,
+    "date": "2026-12-21",
+    "price": 269.62,
     "moving_averages": {
-      "ema_30w": 251.8551,
-      "ema_10w": 255.6195,
-      "ema_20d": 255.4067,
+      "ema_30w": 253.0012,
+      "ema_10w": 258.1651,
+      "ema_20d": 257.5335,
       "price_above_30w": true,
       "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 4.97,
-      "dist_from_10w_pct": 3.43,
-      "slope_30w_pct": 0.58,
-      "slope_10w_pct": 0.73,
+      "dist_from_30w_pct": 6.57,
+      "dist_from_10w_pct": 4.44,
+      "slope_30w_pct": 0.94,
+      "slope_10w_pct": 1.71,
       "slope_30w_direction": "rising",
       "slope_10w_direction": "rising"
     },
     "volume": {
-      "current_week": 262615687,
-      "ema_60w": 215467677,
-      "ratio_vs_60w": 1.22,
-      "quality": "normal"
+      "current_week": 41440100,
+      "ema_60w": 209767367,
+      "ratio_vs_60w": 0.2,
+      "quality": "light"
     },
-    "ppo": 4.97,
+    "ppo": 6.57,
     "high_low_52w": {
       "high": 287.2,
       "low": 196.0,
-      "pct_from_high": -7.95,
-      "pct_from_low": 34.89
+      "pct_from_high": -6.12,
+      "pct_from_low": 37.56
     },
     "relative_strength": null,
-    "candle_patterns": null,
+    "candle_patterns": [
+      "gap_up"
+    ],
     "stage": {
       "current": 2,
       "detail": "Stage 2 advance: price above rising 10w and 30w EMA"

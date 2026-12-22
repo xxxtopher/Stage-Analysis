@@ -1,0 +1,38 @@
+{
+  "ticker": "XLB",
+  "date": "2026-12-21",
+  "price": 48.85,
+  "moving_averages": {
+    "ema_30w": 50.1196,
+    "ema_10w": 50.022,
+    "ema_20d": 49.6453,
+    "price_above_30w": false,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -2.53,
+    "dist_from_10w_pct": -2.34,
+    "slope_30w_pct": -0.28,
+    "slope_10w_pct": -1.27,
+    "slope_30w_direction": "flat",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 9214400,
+    "ema_60w": 57956067,
+    "ratio_vs_60w": 0.16,
+    "quality": "light"
+  },
+  "ppo": -2.53,
+  "high_low_52w": {
+    "high": 54.1826,
+    "low": 44.3299,
+    "pct_from_high": -9.84,
+    "pct_from_low": 10.2
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 3,
+    "detail": "Stage 3 top: price slipped below flat 30w EMA, watching for breakdown"
+  }
+}

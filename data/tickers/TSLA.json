@@ -1,34 +1,34 @@
 {
   "TSLA": {
     "ticker": "TSLA",
-    "date": "2026-12-14",
-    "price": 393.33,
+    "date": "2026-12-21",
+    "price": 391.54,
     "moving_averages": {
-      "ema_30w": 377.0779,
-      "ema_10w": 378.3371,
-      "ema_20d": 375.9323,
+      "ema_30w": 378.0109,
+      "ema_10w": 380.7376,
+      "ema_20d": 378.9178,
       "price_above_30w": true,
       "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 4.31,
-      "dist_from_10w_pct": 3.96,
-      "slope_30w_pct": 0.86,
-      "slope_10w_pct": 2.71,
+      "dist_from_30w_pct": 3.58,
+      "dist_from_10w_pct": 2.84,
+      "slope_30w_pct": 0.66,
+      "slope_10w_pct": 1.77,
       "slope_30w_direction": "rising",
       "slope_10w_direction": "rising"
     },
     "volume": {
-      "current_week": 186449395,
-      "ema_60w": 248768888,
-      "ratio_vs_60w": 0.75,
-      "quality": "normal"
+      "current_week": 27044200,
+      "ema_60w": 241506631,
+      "ratio_vs_60w": 0.11,
+      "quality": "light"
     },
-    "ppo": 4.31,
+    "ppo": 3.58,
     "high_low_52w": {
-      "high": 498.83,
+      "high": 469.4,
       "low": 297.38,
-      "pct_from_high": -21.15,
-      "pct_from_low": 32.27
+      "pct_from_high": -16.59,
+      "pct_from_low": 31.66
     },
     "relative_strength": null,
     "candle_patterns": null,

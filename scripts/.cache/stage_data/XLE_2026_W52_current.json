@@ -1,0 +1,38 @@
+{
+  "ticker": "XLE",
+  "date": "2026-12-21",
+  "price": 60.55,
+  "moving_averages": {
+    "ema_30w": 60.3696,
+    "ema_10w": 61.5408,
+    "ema_20d": 60.375,
+    "price_above_30w": true,
+    "price_above_10w": false,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 0.3,
+    "dist_from_10w_pct": -1.61,
+    "slope_30w_pct": -0.06,
+    "slope_10w_pct": -2.63,
+    "slope_30w_direction": "flat",
+    "slope_10w_direction": "falling"
+  },
+  "volume": {
+    "current_week": 31377600,
+    "ema_60w": 169289915,
+    "ratio_vs_60w": 0.19,
+    "quality": "light"
+  },
+  "ppo": 0.3,
+  "high_low_52w": {
+    "high": 69.6851,
+    "low": 43.1415,
+    "pct_from_high": -13.11,
+    "pct_from_low": 40.35
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 3,
+    "detail": "Stage 3 top: price broke below 10w EMA, 30w EMA flattening"
+  }
+}
