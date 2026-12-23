@@ -16,7 +16,7 @@
           "price": 48.85,
           "ema_20d": 49.64,
           "above_20dema": false,
-          "ema_20d_slope_pct": -1.857,
+          "ema_20d_slope_pct": -1.855,
           "ema_20d_slope_dir": "falling",
           "above_rising_20dema": false
         },
@@ -26,7 +26,7 @@
           "price": 115.23,
           "ema_20d": 109.48,
           "above_20dema": true,
-          "ema_20d_slope_pct": 1.243,
+          "ema_20d_slope_pct": 1.241,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -56,7 +56,7 @@
           "price": 166.75,
           "ema_20d": 164.56,
           "above_20dema": true,
-          "ema_20d_slope_pct": -0.556,
+          "ema_20d_slope_pct": -0.555,
           "ema_20d_slope_dir": "falling",
           "above_rising_20dema": false
         },
@@ -66,7 +66,7 @@
           "price": 168.59,
           "ema_20d": 161.89,
           "above_20dema": true,
-          "ema_20d_slope_pct": 0.395,
+          "ema_20d_slope_pct": 0.396,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -76,7 +76,7 @@
           "price": 87.26,
           "ema_20d": 88.87,
           "above_20dema": false,
-          "ema_20d_slope_pct": -1.106,
+          "ema_20d_slope_pct": -1.105,
           "ema_20d_slope_dir": "falling",
           "above_rising_20dema": false
         },
@@ -86,7 +86,7 @@
           "price": 43.94,
           "ema_20d": 43.43,
           "above_20dema": true,
-          "ema_20d_slope_pct": 0.323,
+          "ema_20d_slope_pct": 0.324,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -96,7 +96,7 @@
           "price": 42.84,
           "ema_20d": 42.7,
           "above_20dema": true,
-          "ema_20d_slope_pct": -0.649,
+          "ema_20d_slope_pct": -0.648,
           "ema_20d_slope_dir": "falling",
           "above_rising_20dema": false
         },
@@ -104,9 +104,9 @@
           "ticker": "XLV",
           "name": "Health Care",
           "price": 178.06,
-          "ema_20d": 179.71,
+          "ema_20d": 179.72,
           "above_20dema": false,
-          "ema_20d_slope_pct": -1.04,
+          "ema_20d_slope_pct": -1.041,
           "ema_20d_slope_dir": "falling",
           "above_rising_20dema": false
         },
