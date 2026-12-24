@@ -1,37 +1,37 @@
 {
   "ticker": "XLP",
   "date": "2026-12-21",
-  "price": 87.96,
+  "price": 88.37,
   "moving_averages": {
-    "ema_30w": 85.7779,
-    "ema_10w": 88.4257,
-    "ema_20d": 88.8715,
+    "ema_30w": 85.8043,
+    "ema_10w": 88.5002,
+    "ema_20d": 88.7847,
     "price_above_30w": true,
     "price_above_10w": false,
     "price_above_20d": false,
-    "dist_from_30w_pct": 2.54,
-    "dist_from_10w_pct": -0.53,
-    "slope_30w_pct": 1.15,
-    "slope_10w_pct": 0.53,
+    "dist_from_30w_pct": 2.99,
+    "dist_from_10w_pct": -0.15,
+    "slope_30w_pct": 1.19,
+    "slope_10w_pct": 0.62,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 27662977,
-    "ema_60w": 69291906,
-    "ratio_vs_60w": 0.4,
+    "current_week": 35184027,
+    "ema_60w": 69240445,
+    "ratio_vs_60w": 0.51,
     "quality": "light"
   },
-  "ppo": 2.54,
+  "ppo": 2.99,
   "high_low_52w": {
     "high": 92.8129,
     "low": 74.3135,
-    "pct_from_high": -5.23,
-    "pct_from_low": 18.36
+    "pct_from_high": -4.79,
+    "pct_from_low": 18.92
   },
   "relative_strength": null,
   "candle_patterns": [
-    "doji"
+    "hammer"
   ],
   "stage": {
     "current": 2,

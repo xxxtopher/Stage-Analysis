@@ -1,33 +1,33 @@
 {
   "ticker": "XLK",
   "date": "2026-12-21",
-  "price": 164.74,
+  "price": 166.81,
   "moving_averages": {
-    "ema_30w": 171.1753,
-    "ema_10w": 166.9259,
-    "ema_20d": 161.8742,
+    "ema_30w": 171.3089,
+    "ema_10w": 167.3023,
+    "ema_20d": 162.1471,
     "price_above_30w": false,
     "price_above_10w": false,
     "price_above_20d": true,
-    "dist_from_30w_pct": -3.76,
-    "dist_from_10w_pct": -1.31,
-    "slope_30w_pct": -1.53,
-    "slope_10w_pct": -2.88,
+    "dist_from_30w_pct": -2.63,
+    "dist_from_10w_pct": -0.29,
+    "slope_30w_pct": -1.45,
+    "slope_10w_pct": -2.66,
     "slope_30w_direction": "falling",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 21006281,
-    "ema_60w": 58744654,
-    "ratio_vs_60w": 0.36,
+    "current_week": 27726264,
+    "ema_60w": 58599657,
+    "ratio_vs_60w": 0.47,
     "quality": "light"
   },
-  "ppo": -3.76,
+  "ppo": -2.63,
   "high_low_52w": {
     "high": 202.9408,
     "low": 126.1894,
-    "pct_from_high": -18.82,
-    "pct_from_low": 30.55
+    "pct_from_high": -17.8,
+    "pct_from_low": 32.19
   },
   "relative_strength": null,
   "candle_patterns": null,
