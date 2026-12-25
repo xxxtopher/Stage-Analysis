@@ -2,33 +2,33 @@
   "GOOGL": {
     "ticker": "GOOGL",
     "date": "2026-12-21",
-    "price": 289.42,
+    "price": 292.91,
     "moving_averages": {
-      "ema_30w": 312.3706,
-      "ema_10w": 290.8051,
-      "ema_20d": 281.7346,
+      "ema_30w": 312.5957,
+      "ema_10w": 291.4396,
+      "ema_20d": 282.4666,
       "price_above_30w": false,
-      "price_above_10w": false,
+      "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": -7.35,
-      "dist_from_10w_pct": -0.48,
-      "slope_30w_pct": -2.91,
-      "slope_10w_pct": -3.5,
+      "dist_from_30w_pct": -6.3,
+      "dist_from_10w_pct": 0.5,
+      "slope_30w_pct": -2.84,
+      "slope_10w_pct": -3.29,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 78021658,
-      "ema_60w": 154212160,
-      "ratio_vs_60w": 0.51,
+      "current_week": 93161148,
+      "ema_60w": 153747370,
+      "ratio_vs_60w": 0.61,
       "quality": "light"
     },
-    "ppo": -7.35,
+    "ppo": -6.3,
     "high_low_52w": {
       "high": 407.7892,
       "low": 259.0,
-      "pct_from_high": -29.03,
-      "pct_from_low": 11.75
+      "pct_from_high": -28.17,
+      "pct_from_low": 13.09
     },
     "relative_strength": null,
     "candle_patterns": [
@@ -36,7 +36,7 @@
     ],
     "stage": {
       "current": 4,
-      "detail": "Stage 4 decline: below both 10w and 30w EMA, 30w EMA falling"
+      "detail": "Stage 4 decline: below 30w EMA which is falling, bouncing near 10w"
     }
   }
 }

@@ -1,33 +1,33 @@
 {
   "ticker": "IBM",
   "date": "2026-12-21",
-  "price": 280.08,
+  "price": 284.53,
   "moving_averages": {
-    "ema_30w": 249.9351,
-    "ema_10w": 259.8853,
-    "ema_20d": 267.0376,
+    "ema_30w": 250.2222,
+    "ema_10w": 260.6944,
+    "ema_20d": 268.2797,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 12.06,
-    "dist_from_10w_pct": 7.77,
-    "slope_30w_pct": 3.28,
-    "slope_10w_pct": 8.48,
+    "dist_from_30w_pct": 13.71,
+    "dist_from_10w_pct": 9.14,
+    "slope_30w_pct": 3.4,
+    "slope_10w_pct": 8.81,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 13318913,
-    "ema_60w": 31025165,
-    "ratio_vs_60w": 0.43,
+    "current_week": 15043187,
+    "ema_60w": 30952609,
+    "ratio_vs_60w": 0.49,
     "quality": "light"
   },
-  "ppo": 12.06,
+  "ppo": 13.71,
   "high_low_52w": {
     "high": 327.8254,
     "low": 196.4132,
-    "pct_from_high": -14.56,
-    "pct_from_low": 42.6
+    "pct_from_high": -13.21,
+    "pct_from_low": 44.86
   },
   "relative_strength": null,
   "candle_patterns": null,
