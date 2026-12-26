@@ -3,9 +3,9 @@
   "date": "2026-12-21",
   "price": 298.45,
   "moving_averages": {
-    "ema_30w": 282.5879,
+    "ema_30w": 282.5973,
     "ema_10w": 291.8852,
-    "ema_20d": 287.8633,
+    "ema_20d": 288.8716,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
@@ -17,9 +17,9 @@
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 10551766,
-    "ema_60w": 27137585,
-    "ratio_vs_60w": 0.39,
+    "current_week": 11904866,
+    "ema_60w": 28229364,
+    "ratio_vs_60w": 0.42,
     "quality": "light"
   },
   "ppo": 5.61,
