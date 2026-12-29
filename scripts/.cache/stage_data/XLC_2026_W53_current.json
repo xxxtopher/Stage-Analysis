@@ -1,0 +1,40 @@
+{
+  "ticker": "XLC",
+  "date": "2026-12-28",
+  "price": 117.0,
+  "moving_averages": {
+    "ema_30w": 110.179,
+    "ema_10w": 111.3857,
+    "ema_20d": 111.9662,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 6.19,
+    "dist_from_10w_pct": 5.04,
+    "slope_30w_pct": 1.36,
+    "slope_10w_pct": 4.62,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 4679100,
+    "ema_60w": 29443375,
+    "ratio_vs_60w": 0.16,
+    "quality": "light"
+  },
+  "ppo": 6.19,
+  "high_low_52w": {
+    "high": 118.9311,
+    "low": 99.0035,
+    "pct_from_high": -1.62,
+    "pct_from_low": 18.18
+  },
+  "relative_strength": null,
+  "candle_patterns": [
+    "doji"
+  ],
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: strong uptrend, near 52w high"
+  }
+}

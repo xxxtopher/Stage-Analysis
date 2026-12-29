@@ -1,0 +1,38 @@
+{
+  "ticker": "XLRE",
+  "date": "2026-12-28",
+  "price": 45.18,
+  "moving_averages": {
+    "ema_30w": 43.1184,
+    "ema_10w": 43.8532,
+    "ema_20d": 43.902,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 4.78,
+    "dist_from_10w_pct": 3.03,
+    "slope_30w_pct": 0.92,
+    "slope_10w_pct": 1.92,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 3869000,
+    "ema_60w": 31104437,
+    "ratio_vs_60w": 0.12,
+    "quality": "light"
+  },
+  "ppo": 4.78,
+  "high_low_52w": {
+    "high": 45.6232,
+    "low": 38.5858,
+    "pct_from_high": -0.97,
+    "pct_from_low": 17.09
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: strong uptrend, near 52w high"
+  }
+}

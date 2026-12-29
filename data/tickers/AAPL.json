@@ -1,39 +1,37 @@
 {
   "AAPL": {
     "ticker": "AAPL",
-    "date": "2026-12-21",
-    "price": 345.67,
+    "date": "2026-12-28",
+    "price": 343.76,
     "moving_averages": {
-      "ema_30w": 326.6769,
-      "ema_10w": 342.8458,
-      "ema_20d": 342.0369,
+      "ema_30w": 327.779,
+      "ema_10w": 343.012,
+      "ema_20d": 342.2011,
       "price_above_30w": true,
       "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 5.81,
-      "dist_from_10w_pct": 0.82,
-      "slope_30w_pct": 1.45,
-      "slope_10w_pct": -0.29,
+      "dist_from_30w_pct": 4.88,
+      "dist_from_10w_pct": 0.22,
+      "slope_30w_pct": 1.31,
+      "slope_10w_pct": -0.35,
       "slope_30w_direction": "rising",
-      "slope_10w_direction": "flat"
+      "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 121921327,
-      "ema_60w": 236128864,
-      "ratio_vs_60w": 0.52,
+      "current_week": 22979000,
+      "ema_60w": 225347199,
+      "ratio_vs_60w": 0.1,
       "quality": "light"
     },
-    "ppo": 5.81,
+    "ppo": 4.88,
     "high_low_52w": {
       "high": 360.83,
       "low": 242.5749,
-      "pct_from_high": -4.2,
-      "pct_from_low": 42.5
+      "pct_from_high": -4.73,
+      "pct_from_low": 41.71
     },
     "relative_strength": null,
-    "candle_patterns": [
-      "bullish_engulfing"
-    ],
+    "candle_patterns": null,
     "stage": {
       "current": 2,
       "detail": "Stage 2 advance: strong uptrend, near 52w high"

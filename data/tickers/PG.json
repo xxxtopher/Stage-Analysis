@@ -1,39 +1,37 @@
 {
   "PG": {
     "ticker": "PG",
-    "date": "2026-12-21",
-    "price": 176.49,
+    "date": "2026-12-28",
+    "price": 175.35,
     "moving_averages": {
-      "ema_30w": 158.3455,
-      "ema_10w": 169.2173,
-      "ema_20d": 173.2639,
+      "ema_30w": 159.4425,
+      "ema_10w": 170.3323,
+      "ema_20d": 173.4626,
       "price_above_30w": true,
       "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 11.46,
-      "dist_from_10w_pct": 4.3,
-      "slope_30w_pct": 3.31,
-      "slope_10w_pct": 4.42,
+      "dist_from_30w_pct": 9.98,
+      "dist_from_10w_pct": 2.95,
+      "slope_30w_pct": 3.05,
+      "slope_10w_pct": 3.5,
       "slope_30w_direction": "rising",
       "slope_10w_direction": "rising"
     },
     "volume": {
-      "current_week": 24892356,
-      "ema_60w": 44221952,
-      "ratio_vs_60w": 0.56,
+      "current_week": 6007800,
+      "ema_60w": 42573649,
+      "ratio_vs_60w": 0.14,
       "quality": "light"
     },
-    "ppo": 11.46,
+    "ppo": 9.98,
     "high_low_52w": {
       "high": 178.24,
       "low": 133.7382,
-      "pct_from_high": -0.98,
-      "pct_from_low": 31.97
+      "pct_from_high": -1.62,
+      "pct_from_low": 31.11
     },
     "relative_strength": null,
-    "candle_patterns": [
-      "bullish_engulfing"
-    ],
+    "candle_patterns": null,
     "stage": {
       "current": 2,
       "detail": "Stage 2 advance: strong uptrend, near 52w high"

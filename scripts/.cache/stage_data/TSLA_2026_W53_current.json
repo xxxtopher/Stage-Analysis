@@ -1,0 +1,38 @@
+{
+  "ticker": "TSLA",
+  "date": "2026-12-28",
+  "price": 385.83,
+  "moving_averages": {
+    "ema_30w": 378.6325,
+    "ema_10w": 381.958,
+    "ema_20d": 382.9458,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 1.9,
+    "dist_from_10w_pct": 1.01,
+    "slope_30w_pct": 0.22,
+    "slope_10w_pct": 0.32,
+    "slope_30w_direction": "flat",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 21882400,
+    "ema_60w": 237404523,
+    "ratio_vs_60w": 0.09,
+    "quality": "light"
+  },
+  "ppo": 1.9,
+  "high_low_52w": {
+    "high": 457.55,
+    "low": 297.38,
+    "pct_from_high": -15.67,
+    "pct_from_low": 29.74
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 3,
+    "detail": "Stage 3 top: 30w EMA flattening, momentum waning"
+  }
+}

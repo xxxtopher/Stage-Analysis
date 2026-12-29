@@ -1,0 +1,38 @@
+{
+  "ticker": "CRWD",
+  "date": "2026-12-28",
+  "price": 259.28,
+  "moving_averages": {
+    "ema_30w": 219.6313,
+    "ema_10w": 246.0832,
+    "ema_20d": 246.2874,
+    "price_above_30w": true,
+    "price_above_10w": true,
+    "price_above_20d": true,
+    "dist_from_30w_pct": 18.05,
+    "dist_from_10w_pct": 5.36,
+    "slope_30w_pct": 4.73,
+    "slope_10w_pct": 3.82,
+    "slope_30w_direction": "rising",
+    "slope_10w_direction": "rising"
+  },
+  "volume": {
+    "current_week": 4845900,
+    "ema_60w": 55206095,
+    "ratio_vs_60w": 0.09,
+    "quality": "light"
+  },
+  "ppo": 18.05,
+  "high_low_52w": {
+    "high": 286.99,
+    "low": 85.68,
+    "pct_from_high": -9.66,
+    "pct_from_low": 202.61
+  },
+  "relative_strength": null,
+  "candle_patterns": null,
+  "stage": {
+    "current": 2,
+    "detail": "Stage 2 advance: price above rising 10w and 30w EMA"
+  }
+}
