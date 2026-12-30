@@ -2,33 +2,33 @@
   "AMZN": {
     "ticker": "AMZN",
     "date": "2026-12-28",
-    "price": 274.04,
+    "price": 273.99,
     "moving_averages": {
-      "ema_30w": 254.639,
-      "ema_10w": 261.7342,
-      "ema_20d": 262.846,
+      "ema_30w": 254.6357,
+      "ema_10w": 261.7251,
+      "ema_20d": 262.8461,
       "price_above_30w": true,
       "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 7.62,
-      "dist_from_10w_pct": 4.7,
+      "dist_from_30w_pct": 7.6,
+      "dist_from_10w_pct": 4.69,
       "slope_30w_pct": 1.49,
       "slope_10w_pct": 3.06,
       "slope_30w_direction": "rising",
       "slope_10w_direction": "rising"
     },
     "volume": {
-      "current_week": 21291700,
-      "ema_60w": 206061886,
-      "ratio_vs_60w": 0.1,
+      "current_week": 39986111,
+      "ema_60w": 205191694,
+      "ratio_vs_60w": 0.19,
       "quality": "light"
     },
-    "ppo": 7.62,
+    "ppo": 7.6,
     "high_low_52w": {
       "high": 287.2,
       "low": 196.0,
-      "pct_from_high": -4.58,
-      "pct_from_low": 39.82
+      "pct_from_high": -4.6,
+      "pct_from_low": 39.79
     },
     "relative_strength": null,
     "candle_patterns": null,

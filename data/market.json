@@ -16,7 +16,7 @@
           "price": 49.87,
           "ema_20d": 49.59,
           "above_20dema": true,
-          "ema_20d_slope_pct": -0.266,
+          "ema_20d_slope_pct": -0.265,
           "ema_20d_slope_dir": "falling",
           "above_rising_20dema": false
         },
@@ -26,7 +26,7 @@
           "price": 117.0,
           "ema_20d": 111.96,
           "above_20dema": true,
-          "ema_20d_slope_pct": 2.84,
+          "ema_20d_slope_pct": 2.842,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -36,7 +36,7 @@
           "price": 62.3,
           "ema_20d": 60.87,
           "above_20dema": true,
-          "ema_20d_slope_pct": 0.857,
+          "ema_20d_slope_pct": 0.854,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -56,7 +56,7 @@
           "price": 169.66,
           "ema_20d": 165.93,
           "above_20dema": true,
-          "ema_20d_slope_pct": 0.975,
+          "ema_20d_slope_pct": 0.974,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -64,9 +64,9 @@
           "ticker": "XLK",
           "name": "Technology",
           "price": 167.34,
-          "ema_20d": 163.48,
+          "ema_20d": 163.49,
           "above_20dema": true,
-          "ema_20d_slope_pct": 1.425,
+          "ema_20d_slope_pct": 1.423,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -74,7 +74,7 @@
           "ticker": "XLP",
           "name": "Consumer Staples",
           "price": 89.29,
-          "ema_20d": 88.82,
+          "ema_20d": 88.81,
           "above_20dema": true,
           "ema_20d_slope_pct": -0.245,
           "ema_20d_slope_dir": "falling",
@@ -86,7 +86,7 @@
           "price": 45.18,
           "ema_20d": 43.9,
           "above_20dema": true,
-          "ema_20d_slope_pct": 1.202,
+          "ema_20d_slope_pct": 1.203,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -96,7 +96,7 @@
           "price": 43.63,
           "ema_20d": 42.95,
           "above_20dema": true,
-          "ema_20d_slope_pct": 0.625,
+          "ema_20d_slope_pct": 0.624,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
@@ -106,7 +106,7 @@
           "price": 181.35,
           "ema_20d": 179.94,
           "above_20dema": true,
-          "ema_20d_slope_pct": 0.031,
+          "ema_20d_slope_pct": 0.033,
           "ema_20d_slope_dir": "flat",
           "above_rising_20dema": false
         },

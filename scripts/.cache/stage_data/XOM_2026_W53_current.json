@@ -1,37 +1,36 @@
 {
   "ticker": "XOM",
   "date": "2026-12-28",
-  "price": 161.4,
+  "price": 162.84,
   "moving_averages": {
-    "ema_30w": 158.1733,
-    "ema_10w": 161.3283,
+    "ema_30w": 158.2662,
+    "ema_10w": 161.5901,
     "ema_20d": 158.1256,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 2.04,
-    "dist_from_10w_pct": 0.04,
-    "slope_30w_pct": -0.15,
-    "slope_10w_pct": -2.55,
+    "dist_from_30w_pct": 2.89,
+    "dist_from_10w_pct": 0.77,
+    "slope_30w_pct": -0.1,
+    "slope_10w_pct": -2.39,
     "slope_30w_direction": "flat",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 10271200,
-    "ema_60w": 73529802,
-    "ratio_vs_60w": 0.14,
+    "current_week": 20208625,
+    "ema_60w": 73289933,
+    "ratio_vs_60w": 0.28,
     "quality": "light"
   },
-  "ppo": 2.04,
+  "ppo": 2.89,
   "high_low_52w": {
     "high": 187.3177,
     "low": 115.2168,
-    "pct_from_high": -13.84,
-    "pct_from_low": 40.08
+    "pct_from_high": -13.07,
+    "pct_from_low": 41.33
   },
   "relative_strength": null,
   "candle_patterns": [
-    "doji",
     "gap_up"
   ],
   "stage": {
