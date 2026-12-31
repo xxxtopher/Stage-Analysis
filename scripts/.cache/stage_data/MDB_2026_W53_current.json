@@ -1,38 +1,36 @@
 {
   "ticker": "MDB",
   "date": "2026-12-28",
-  "price": 279.66,
+  "price": 285.37,
   "moving_averages": {
-    "ema_30w": 324.1294,
-    "ema_10w": 295.9949,
-    "ema_20d": 280.4415,
+    "ema_30w": 324.4978,
+    "ema_10w": 297.0331,
+    "ema_20d": 280.3671,
     "price_above_30w": false,
     "price_above_10w": false,
-    "price_above_20d": false,
-    "dist_from_30w_pct": -13.72,
-    "dist_from_10w_pct": -5.52,
-    "slope_30w_pct": -4.7,
-    "slope_10w_pct": -8.62,
+    "price_above_20d": true,
+    "dist_from_30w_pct": -12.06,
+    "dist_from_10w_pct": -3.93,
+    "slope_30w_pct": -4.59,
+    "slope_10w_pct": -8.3,
     "slope_30w_direction": "falling",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 1605621,
-    "ema_60w": 9276226,
-    "ratio_vs_60w": 0.17,
+    "current_week": 2596110,
+    "ema_60w": 9248028,
+    "ratio_vs_60w": 0.28,
     "quality": "light"
   },
-  "ppo": -13.72,
+  "ppo": -12.06,
   "high_low_52w": {
     "high": 473.1,
     "low": 215.68,
-    "pct_from_high": -40.89,
-    "pct_from_low": 29.66
+    "pct_from_high": -39.68,
+    "pct_from_low": 32.31
   },
   "relative_strength": null,
-  "candle_patterns": [
-    "doji"
-  ],
+  "candle_patterns": null,
   "stage": {
     "current": 4,
     "detail": "Stage 4 decline: extended, price >30% from 52w high"

@@ -115,5 +115,14 @@
     "stage4": 105,
     "total": 180,
     "spy": NaN
+  },
+  {
+    "date": "2026-12-30",
+    "stage1": 4,
+    "stage2": 61,
+    "stage3": 11,
+    "stage4": 104,
+    "total": 180,
+    "spy": NaN
   }
 ]

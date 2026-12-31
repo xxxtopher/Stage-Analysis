@@ -1,38 +1,38 @@
 {
   "ticker": "XLP",
   "date": "2026-12-28",
-  "price": 89.24,
+  "price": 88.1,
   "moving_averages": {
-    "ema_30w": 86.0658,
-    "ema_10w": 88.7299,
-    "ema_20d": 88.8199,
+    "ema_30w": 85.9923,
+    "ema_10w": 88.5227,
+    "ema_20d": 88.8599,
     "price_above_30w": true,
-    "price_above_10w": true,
-    "price_above_20d": true,
-    "dist_from_30w_pct": 3.69,
-    "dist_from_10w_pct": 0.57,
-    "slope_30w_pct": 0.96,
-    "slope_10w_pct": 0.11,
+    "price_above_10w": false,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 2.45,
+    "dist_from_10w_pct": -0.48,
+    "slope_30w_pct": 0.88,
+    "slope_10w_pct": -0.13,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "flat"
   },
   "volume": {
-    "current_week": 14166593,
-    "ema_60w": 68036198,
-    "ratio_vs_60w": 0.21,
+    "current_week": 22292229,
+    "ema_60w": 67939025,
+    "ratio_vs_60w": 0.33,
     "quality": "light"
   },
-  "ppo": 3.69,
+  "ppo": 2.45,
   "high_low_52w": {
     "high": 92.8129,
     "low": 74.3135,
-    "pct_from_high": -3.85,
-    "pct_from_low": 20.09
+    "pct_from_high": -5.08,
+    "pct_from_low": 18.55
   },
   "relative_strength": null,
   "candle_patterns": null,
   "stage": {
     "current": 2,
-    "detail": "Stage 2 advance: strong uptrend, near 52w high"
+    "detail": "Stage 2 advance: pullback to 10w EMA within uptrend"
   }
 }

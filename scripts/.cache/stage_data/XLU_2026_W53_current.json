@@ -1,33 +1,33 @@
 {
   "ticker": "XLU",
   "date": "2026-12-28",
-  "price": 43.59,
+  "price": 43.0,
   "moving_averages": {
-    "ema_30w": 42.8286,
-    "ema_10w": 42.9245,
-    "ema_20d": 42.9552,
+    "ema_30w": 42.7905,
+    "ema_10w": 42.8172,
+    "ema_20d": 43.0156,
     "price_above_30w": true,
     "price_above_10w": true,
-    "price_above_20d": true,
-    "dist_from_30w_pct": 1.78,
-    "dist_from_10w_pct": 1.55,
-    "slope_30w_pct": 0.05,
-    "slope_10w_pct": 0.28,
+    "price_above_20d": false,
+    "dist_from_30w_pct": 0.49,
+    "dist_from_10w_pct": 0.43,
+    "slope_30w_pct": -0.04,
+    "slope_10w_pct": 0.03,
     "slope_30w_direction": "flat",
     "slope_10w_direction": "flat"
   },
   "volume": {
-    "current_week": 20230812,
-    "ema_60w": 108561707,
-    "ratio_vs_60w": 0.19,
+    "current_week": 32461673,
+    "ema_60w": 108280458,
+    "ratio_vs_60w": 0.3,
     "quality": "light"
   },
-  "ppo": 1.78,
+  "ppo": 0.49,
   "high_low_52w": {
     "high": 46.6779,
     "low": 38.7121,
-    "pct_from_high": -6.62,
-    "pct_from_low": 12.6
+    "pct_from_high": -7.88,
+    "pct_from_low": 11.08
   },
   "relative_strength": null,
   "candle_patterns": null,

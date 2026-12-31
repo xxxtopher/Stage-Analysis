@@ -2,36 +2,38 @@
   "JNJ": {
     "ticker": "JNJ",
     "date": "2026-12-28",
-    "price": 259.8,
+    "price": 257.93,
     "moving_averages": {
-      "ema_30w": 257.1278,
-      "ema_10w": 263.0258,
-      "ema_20d": 260.2596,
+      "ema_30w": 257.0072,
+      "ema_10w": 262.6858,
+      "ema_20d": 260.2159,
       "price_above_30w": true,
       "price_above_10w": false,
       "price_above_20d": false,
-      "dist_from_30w_pct": 1.04,
-      "dist_from_10w_pct": -1.23,
-      "slope_30w_pct": 0.06,
-      "slope_10w_pct": -2.41,
+      "dist_from_30w_pct": 0.36,
+      "dist_from_10w_pct": -1.81,
+      "slope_30w_pct": 0.01,
+      "slope_10w_pct": -2.53,
       "slope_30w_direction": "flat",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 8329300,
-      "ema_60w": 36642596,
-      "ratio_vs_60w": 0.23,
+      "current_week": 12063175,
+      "ema_60w": 36509799,
+      "ratio_vs_60w": 0.33,
       "quality": "light"
     },
-    "ppo": 1.04,
+    "ppo": 0.36,
     "high_low_52w": {
       "high": 288.8098,
       "low": 196.7485,
-      "pct_from_high": -10.04,
-      "pct_from_low": 32.05
+      "pct_from_high": -10.69,
+      "pct_from_low": 31.1
     },
     "relative_strength": null,
-    "candle_patterns": null,
+    "candle_patterns": [
+      "doji"
+    ],
     "stage": {
       "current": 3,
       "detail": "Stage 3 top: price broke below 10w EMA, 30w EMA flattening"
