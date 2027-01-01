@@ -2,33 +2,33 @@
   "CRM": {
     "ticker": "CRM",
     "date": "2026-12-28",
-    "price": 152.95,
+    "price": 152.53,
     "moving_averages": {
-      "ema_30w": 196.9031,
-      "ema_10w": 179.6681,
-      "ema_20d": 167.315,
+      "ema_30w": 196.876,
+      "ema_10w": 179.5917,
+      "ema_20d": 165.9469,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": false,
-      "dist_from_30w_pct": -22.32,
-      "dist_from_10w_pct": -14.87,
-      "slope_30w_pct": -5.76,
-      "slope_10w_pct": -13.45,
+      "dist_from_30w_pct": -22.52,
+      "dist_from_10w_pct": -15.07,
+      "slope_30w_pct": -5.77,
+      "slope_10w_pct": -13.48,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 19690994,
-      "ema_60w": 51506727,
-      "ratio_vs_60w": 0.38,
+      "current_week": 25437802,
+      "ema_60w": 51424426,
+      "ratio_vs_60w": 0.49,
       "quality": "light"
     },
-    "ppo": -22.32,
+    "ppo": -22.52,
     "high_low_52w": {
       "high": 267.0472,
       "low": 145.6531,
-      "pct_from_high": -42.73,
-      "pct_from_low": 5.01
+      "pct_from_high": -42.88,
+      "pct_from_low": 4.72
     },
     "relative_strength": null,
     "candle_patterns": null,

@@ -1,38 +1,36 @@
 {
   "ticker": "AMZN",
   "date": "2026-12-28",
-  "price": 271.84,
+  "price": 270.02,
   "moving_averages": {
-    "ema_30w": 254.497,
-    "ema_10w": 261.3342,
-    "ema_20d": 263.9074,
+    "ema_30w": 254.3796,
+    "ema_10w": 261.0033,
+    "ema_20d": 264.6629,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 6.81,
-    "dist_from_10w_pct": 4.02,
-    "slope_30w_pct": 1.43,
-    "slope_10w_pct": 2.9,
+    "dist_from_30w_pct": 6.15,
+    "dist_from_10w_pct": 3.45,
+    "slope_30w_pct": 1.39,
+    "slope_10w_pct": 2.77,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 64339834,
-    "ema_60w": 205059669,
-    "ratio_vs_60w": 0.31,
+    "current_week": 90103019,
+    "ema_60w": 204762410,
+    "ratio_vs_60w": 0.44,
     "quality": "light"
   },
-  "ppo": 6.81,
+  "ppo": 6.15,
   "high_low_52w": {
     "high": 287.2,
     "low": 196.0,
-    "pct_from_high": -5.35,
-    "pct_from_low": 38.69
+    "pct_from_high": -5.98,
+    "pct_from_low": 37.77
   },
   "relative_strength": null,
-  "candle_patterns": [
-    "doji"
-  ],
+  "candle_patterns": null,
   "stage": {
     "current": 2,
     "detail": "Stage 2 advance: price above rising 10w and 30w EMA"

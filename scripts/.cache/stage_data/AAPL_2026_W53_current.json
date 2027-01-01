@@ -1,33 +1,33 @@
 {
   "ticker": "AAPL",
   "date": "2026-12-28",
-  "price": 339.98,
+  "price": 337.33,
   "moving_averages": {
-    "ema_30w": 327.5352,
-    "ema_10w": 342.3247,
-    "ema_20d": 342.3153,
+    "ema_30w": 327.3642,
+    "ema_10w": 341.8429,
+    "ema_20d": 342.0929,
     "price_above_30w": true,
     "price_above_10w": false,
     "price_above_20d": false,
-    "dist_from_30w_pct": 3.8,
-    "dist_from_10w_pct": -0.68,
-    "slope_30w_pct": 1.24,
-    "slope_10w_pct": -0.55,
+    "dist_from_30w_pct": 3.04,
+    "dist_from_10w_pct": -1.32,
+    "slope_30w_pct": 1.18,
+    "slope_10w_pct": -0.69,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 71127420,
-    "ema_60w": 222603707,
-    "ratio_vs_60w": 0.32,
+    "current_week": 97696085,
+    "ema_60w": 221489870,
+    "ratio_vs_60w": 0.44,
     "quality": "light"
   },
-  "ppo": 3.8,
+  "ppo": 3.04,
   "high_low_52w": {
     "high": 360.83,
     "low": 242.5749,
-    "pct_from_high": -5.78,
-    "pct_from_low": 40.15
+    "pct_from_high": -6.51,
+    "pct_from_low": 39.06
   },
   "relative_strength": null,
   "candle_patterns": null,

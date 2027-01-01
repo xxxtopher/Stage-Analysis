@@ -2,36 +2,38 @@
   "TSLA": {
     "ticker": "TSLA",
     "date": "2026-12-28",
-    "price": 387.54,
+    "price": 389.99,
     "moving_averages": {
-      "ema_30w": 378.7428,
-      "ema_10w": 382.2689,
-      "ema_20d": 383.0692,
+      "ema_30w": 378.9009,
+      "ema_10w": 382.7144,
+      "ema_20d": 383.495,
       "price_above_30w": true,
       "price_above_10w": true,
       "price_above_20d": true,
-      "dist_from_30w_pct": 2.32,
-      "dist_from_10w_pct": 1.38,
-      "slope_30w_pct": 0.25,
-      "slope_10w_pct": 0.4,
+      "dist_from_30w_pct": 2.93,
+      "dist_from_10w_pct": 1.9,
+      "slope_30w_pct": 0.29,
+      "slope_10w_pct": 0.52,
       "slope_30w_direction": "flat",
       "slope_10w_direction": "rising"
     },
     "volume": {
-      "current_week": 57130677,
-      "ema_60w": 234389622,
-      "ratio_vs_60w": 0.24,
+      "current_week": 81462897,
+      "ema_60w": 231689114,
+      "ratio_vs_60w": 0.35,
       "quality": "light"
     },
-    "ppo": 2.32,
+    "ppo": 2.93,
     "high_low_52w": {
       "high": 457.55,
       "low": 297.38,
-      "pct_from_high": -15.3,
-      "pct_from_low": 30.32
+      "pct_from_high": -14.77,
+      "pct_from_low": 31.14
     },
     "relative_strength": null,
-    "candle_patterns": null,
+    "candle_patterns": [
+      "doji"
+    ],
     "stage": {
       "current": 3,
       "detail": "Stage 3 top: 30w EMA flattening, momentum waning"

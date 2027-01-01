@@ -2,38 +2,36 @@
   "DELL": {
     "ticker": "DELL",
     "date": "2026-12-28",
-    "price": 359.36,
+    "price": 357.6,
     "moving_averages": {
-      "ema_30w": 378.0059,
-      "ema_10w": 365.9831,
-      "ema_20d": 346.8318,
+      "ema_30w": 377.8923,
+      "ema_10w": 365.6631,
+      "ema_20d": 348.0249,
       "price_above_30w": false,
       "price_above_10w": false,
       "price_above_20d": true,
-      "dist_from_30w_pct": -4.93,
-      "dist_from_10w_pct": -1.81,
-      "slope_30w_pct": -2.4,
-      "slope_10w_pct": -4.97,
+      "dist_from_30w_pct": -5.37,
+      "dist_from_10w_pct": -2.21,
+      "slope_30w_pct": -2.43,
+      "slope_10w_pct": -5.05,
       "slope_30w_direction": "falling",
       "slope_10w_direction": "falling"
     },
     "volume": {
-      "current_week": 11074427,
-      "ema_60w": 36988049,
-      "ratio_vs_60w": 0.3,
+      "current_week": 15022215,
+      "ema_60w": 36833868,
+      "ratio_vs_60w": 0.41,
       "quality": "light"
     },
-    "ppo": -4.93,
+    "ppo": -5.37,
     "high_low_52w": {
       "high": 594.6862,
       "low": 109.547,
-      "pct_from_high": -39.57,
-      "pct_from_low": 228.04
+      "pct_from_high": -39.87,
+      "pct_from_low": 226.44
     },
     "relative_strength": null,
-    "candle_patterns": [
-      "doji"
-    ],
+    "candle_patterns": null,
     "stage": {
       "current": 4,
       "detail": "Stage 4 decline: extended, price >30% from 52w high"

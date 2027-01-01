@@ -1,40 +1,38 @@
 {
   "ticker": "AMD",
   "date": "2026-12-28",
-  "price": 473.05,
+  "price": 466.37,
   "moving_averages": {
-    "ema_30w": 469.5535,
-    "ema_10w": 478.6676,
-    "ema_20d": 469.8109,
-    "price_above_30w": true,
+    "ema_30w": 469.1226,
+    "ema_10w": 477.4531,
+    "ema_20d": 470.1194,
+    "price_above_30w": false,
     "price_above_10w": false,
-    "price_above_20d": true,
-    "dist_from_30w_pct": 0.74,
-    "dist_from_10w_pct": -1.17,
-    "slope_30w_pct": 0.21,
-    "slope_10w_pct": -1.07,
+    "price_above_20d": false,
+    "dist_from_30w_pct": -0.59,
+    "dist_from_10w_pct": -2.32,
+    "slope_30w_pct": 0.12,
+    "slope_10w_pct": -1.32,
     "slope_30w_direction": "flat",
     "slope_10w_direction": "falling"
   },
   "volume": {
-    "current_week": 38610913,
-    "ema_60w": 153818951,
-    "ratio_vs_60w": 0.25,
+    "current_week": 54457014,
+    "ema_60w": 153276152,
+    "ratio_vs_60w": 0.36,
     "quality": "light"
   },
-  "ppo": 0.74,
+  "ppo": -0.59,
   "high_low_52w": {
     "high": 658.52,
     "low": 188.22,
-    "pct_from_high": -28.16,
-    "pct_from_low": 151.33
+    "pct_from_high": -29.18,
+    "pct_from_low": 147.78
   },
   "relative_strength": null,
-  "candle_patterns": [
-    "doji"
-  ],
+  "candle_patterns": null,
   "stage": {
-    "current": 3,
-    "detail": "Stage 3 top: price broke below 10w EMA, 30w EMA flattening"
+    "current": 1,
+    "detail": "Stage 1 base: price consolidating around flat 30w EMA after decline"
   }
 }

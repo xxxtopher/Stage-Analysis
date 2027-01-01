@@ -1,33 +1,33 @@
 {
   "ticker": "CRWD",
   "date": "2026-12-28",
-  "price": 272.1,
+  "price": 269.57,
   "moving_averages": {
-    "ema_30w": 220.4584,
-    "ema_10w": 248.4141,
-    "ema_20d": 247.8915,
+    "ema_30w": 220.2952,
+    "ema_10w": 247.9541,
+    "ema_20d": 250.1971,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 23.42,
-    "dist_from_10w_pct": 9.53,
-    "slope_30w_pct": 5.13,
-    "slope_10w_pct": 4.8,
+    "dist_from_30w_pct": 22.37,
+    "dist_from_10w_pct": 8.72,
+    "slope_30w_pct": 5.05,
+    "slope_10w_pct": 4.61,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 21931143,
-    "ema_60w": 53979309,
-    "ratio_vs_60w": 0.41,
+    "current_week": 30292713,
+    "ema_60w": 53856145,
+    "ratio_vs_60w": 0.56,
     "quality": "light"
   },
-  "ppo": 23.42,
+  "ppo": 22.37,
   "high_low_52w": {
     "high": 286.99,
     "low": 85.68,
-    "pct_from_high": -5.19,
-    "pct_from_low": 217.58
+    "pct_from_high": -6.07,
+    "pct_from_low": 214.62
   },
   "relative_strength": null,
   "candle_patterns": null,

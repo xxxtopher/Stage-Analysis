@@ -1,33 +1,33 @@
 {
   "ticker": "V",
   "date": "2026-12-28",
-  "price": 443.11,
+  "price": 434.24,
   "moving_averages": {
-    "ema_30w": 392.4166,
-    "ema_10w": 425.4755,
-    "ema_20d": 433.2059,
+    "ema_30w": 391.8443,
+    "ema_10w": 423.8628,
+    "ema_20d": 434.1491,
     "price_above_30w": true,
     "price_above_10w": true,
     "price_above_20d": true,
-    "dist_from_30w_pct": 12.92,
-    "dist_from_10w_pct": 4.14,
-    "slope_30w_pct": 3.64,
-    "slope_10w_pct": 3.92,
+    "dist_from_30w_pct": 10.82,
+    "dist_from_10w_pct": 2.45,
+    "slope_30w_pct": 3.49,
+    "slope_10w_pct": 3.53,
     "slope_30w_direction": "rising",
     "slope_10w_direction": "rising"
   },
   "volume": {
-    "current_week": 10712530,
-    "ema_60w": 32298623,
-    "ratio_vs_60w": 0.33,
+    "current_week": 17865619,
+    "ema_60w": 32244948,
+    "ratio_vs_60w": 0.55,
     "quality": "light"
   },
-  "ppo": 12.92,
+  "ppo": 10.82,
   "high_low_52w": {
     "high": 448.63,
     "low": 292.1973,
-    "pct_from_high": -1.23,
-    "pct_from_low": 51.65
+    "pct_from_high": -3.21,
+    "pct_from_low": 48.61
   },
   "relative_strength": null,
   "candle_patterns": null,
