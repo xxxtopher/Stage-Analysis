@@ -4,121 +4,121 @@
     "description": "S&P 500 sector breadth: 11 sector SPDRs above/below rising 20dema",
     "scan": {
       "total_tickers": 11,
-      "above_20dema": 8,
-      "above_rising_20dema": 8,
-      "pct_above_20dema": 72.7,
-      "pct_above_rising_20dema": 72.7,
-      "breadth": "strong",
+      "above_20dema": 2,
+      "above_rising_20dema": 2,
+      "pct_above_20dema": 18.2,
+      "pct_above_rising_20dema": 18.2,
+      "breadth": "oversold",
       "tickers": [
         {
           "ticker": "XLB",
           "name": "Materials",
-          "price": 49.13,
-          "ema_20d": 49.58,
+          "price": 48.92,
+          "ema_20d": 49.52,
           "above_20dema": false,
-          "ema_20d_slope_pct": 0.022,
+          "ema_20d_slope_pct": -0.055,
           "ema_20d_slope_dir": "flat",
           "above_rising_20dema": false
         },
         {
           "ticker": "XLC",
           "name": "Communication Services",
-          "price": 114.5,
-          "ema_20d": 112.56,
+          "price": 113.92,
+          "ema_20d": 112.69,
           "above_20dema": true,
-          "ema_20d_slope_pct": 2.21,
+          "ema_20d_slope_pct": 1.756,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
         {
           "ticker": "XLE",
           "name": "Energy",
-          "price": 62.67,
-          "ema_20d": 61.24,
+          "price": 62.74,
+          "ema_20d": 61.38,
           "above_20dema": true,
-          "ema_20d_slope_pct": 1.253,
+          "ema_20d_slope_pct": 1.32,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": true
         },
         {
           "ticker": "XLF",
           "name": "Financials",
-          "price": 55.43,
-          "ema_20d": 55.36,
-          "above_20dema": true,
-          "ema_20d_slope_pct": 0.515,
+          "price": 54.9,
+          "ema_20d": 55.31,
+          "above_20dema": false,
+          "ema_20d_slope_pct": 0.358,
           "ema_20d_slope_dir": "rising",
-          "above_rising_20dema": true
+          "above_rising_20dema": false
         },
         {
           "ticker": "XLI",
           "name": "Industrials",
-          "price": 167.89,
-          "ema_20d": 166.4,
-          "above_20dema": true,
-          "ema_20d_slope_pct": 1.002,
+          "price": 165.39,
+          "ema_20d": 166.3,
+          "above_20dema": false,
+          "ema_20d_slope_pct": 0.721,
           "ema_20d_slope_dir": "rising",
-          "above_rising_20dema": true
+          "above_rising_20dema": false
         },
         {
           "ticker": "XLK",
           "name": "Technology",
-          "price": 165.25,
-          "ema_20d": 163.9,
-          "above_20dema": true,
-          "ema_20d_slope_pct": 1.064,
+          "price": 162.99,
+          "ema_20d": 163.82,
+          "above_20dema": false,
+          "ema_20d_slope_pct": 0.736,
           "ema_20d_slope_dir": "rising",
-          "above_rising_20dema": true
+          "above_rising_20dema": false
         },
         {
           "ticker": "XLP",
           "name": "Consumer Staples",
-          "price": 88.1,
-          "ema_20d": 88.78,
+          "price": 87.88,
+          "ema_20d": 88.7,
           "above_20dema": false,
-          "ema_20d_slope_pct": 0.005,
+          "ema_20d_slope_pct": -0.048,
           "ema_20d_slope_dir": "flat",
           "above_rising_20dema": false
         },
         {
           "ticker": "XLRE",
           "name": "Real Estate",
-          "price": 44.29,
-          "ema_20d": 44.02,
-          "above_20dema": true,
-          "ema_20d_slope_pct": 1.177,
+          "price": 43.7,
+          "ema_20d": 43.99,
+          "above_20dema": false,
+          "ema_20d_slope_pct": 0.857,
           "ema_20d_slope_dir": "rising",
-          "above_rising_20dema": true
+          "above_rising_20dema": false
         },
         {
           "ticker": "XLU",
           "name": "Utilities",
-          "price": 43.0,
-          "ema_20d": 43.01,
+          "price": 42.62,
+          "ema_20d": 42.98,
           "above_20dema": false,
-          "ema_20d_slope_pct": 0.64,
+          "ema_20d_slope_pct": 0.416,
           "ema_20d_slope_dir": "rising",
           "above_rising_20dema": false
         },
         {
           "ticker": "XLV",
           "name": "Health Care",
-          "price": 180.7,
-          "ema_20d": 180.16,
-          "above_20dema": true,
-          "ema_20d_slope_pct": 0.316,
+          "price": 179.66,
+          "ema_20d": 180.12,
+          "above_20dema": false,
+          "ema_20d_slope_pct": 0.28,
           "ema_20d_slope_dir": "rising",
-          "above_rising_20dema": true
+          "above_rising_20dema": false
         },
         {
           "ticker": "XLY",
           "name": "Consumer Discretionary",
-          "price": 117.68,
-          "ema_20d": 117.35,
-          "above_20dema": true,
-          "ema_20d_slope_pct": 0.563,
+          "price": 116.83,
+          "ema_20d": 117.3,
+          "above_20dema": false,
+          "ema_20d_slope_pct": 0.382,
           "ema_20d_slope_dir": "rising",
-          "above_rising_20dema": true
+          "above_rising_20dema": false
         }
       ]
     }
